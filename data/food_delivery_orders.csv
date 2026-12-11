@@ -1,0 +1,1201 @@
+order_id,order_date,order_time,customer_id,city,area,restaurant,cuisine,order_status,payment_method,subtotal,discount,delivery_fee,tax,order_value,delivery_minutes,distance_km,prep_minutes,rating
+FD00001,2025-11-24,11:01,C0259,Chennai,Anna Nagar,Green Bowl,Healthy,Refunded,UPI,320.8,0.0,49,16.04,385.84,42,2.0,27,4
+FD00002,2025-10-15,13:45,C0175,Chennai,OMR,Taco Town,Mexican,Delivered,Debit Card,318.56,47.78,29,13.54,313.32,74,9.9,34,5
+FD00003,2025-03-21,13:48,C0194,Bengaluru,Indiranagar,Wok Express,Chinese,Cancelled,UPI,447.74,22.39,29,21.27,475.62,57,9.9,18,5
+FD00004,2025-10-10,14:53,C0120,Chennai,OMR,Dosa Corner,South Indian,Refunded,UPI,607.66,0.0,19,30.38,657.04,49,9.5,17,5
+FD00005,2025-07-14,14:29,C0126,Chennai,Anna Nagar,Pizza Planet,Italian,Delivered,Credit Card,439.85,0.0,49,21.99,510.84,72,11.3,32,3
+FD00006,2025-08-25,16:17,C0109,Chennai,OMR,Green Bowl,Healthy,Delivered,Debit Card,694.54,0.0,25,34.73,754.27,53,4.5,35,4
+FD00007,2025-04-19,20:31,C0113,Hyderabad,Banjara Hills,Pizza Planet,Italian,Cancelled,Credit Card,354.55,0.0,49,17.73,421.28,39,3.9,27,4
+FD00008,2025-09-18,17:05,C0271,Pune,Kothrud,Pizza Planet,Italian,Delivered,Debit Card,648.23,64.82,39,29.17,651.58,42,5.2,22,5
+FD00009,2025-10-11,10:43,C0135,Chennai,Adyar,Wrap & Roll,Fast Food,Delivered,Credit Card,856.68,42.83,49,40.69,903.54,36,4.2,13,5
+FD00010,2025-09-17,11:55,C0272,Chennai,Anna Nagar,Wrap & Roll,Fast Food,Delivered,UPI,551.21,0.0,25,27.56,603.77,53,2.8,34,5
+FD00011,2025-11-03,15:31,C0036,Pune,Kothrud,Dosa Corner,South Indian,Delivered,Credit Card,851.76,42.59,25,40.46,874.63,61,10.7,17,4
+FD00012,2025-03-07,20:30,C0160,Delhi,Saket,Burger Barn,Fast Food,Delivered,Cash,567.42,85.11,35,24.12,541.43,64,9.3,27,5
+FD00013,2025-12-10,20:23,C0324,Hyderabad,Kukatpally,The Biryani Co.,Indian,Delivered,UPI,238.01,0.0,19,11.9,268.91,43,7.5,10,2
+FD00014,2025-04-28,11:57,C0293,Pune,Viman Nagar,Wok Express,Chinese,Delivered,Cash,556.47,27.82,49,26.43,604.08,50,6.9,16,5
+FD00015,2025-05-05,22:30,C0051,Hyderabad,Madhapur,Wok Express,Chinese,Delivered,UPI,218.51,21.85,29,9.83,235.49,50,6.1,23,5
+FD00016,2025-07-26,21:21,C0039,Pune,Hinjawadi,Green Bowl,Healthy,Delivered,Cash,294.07,29.41,25,13.23,302.89,30,4.1,15,4
+FD00017,2025-10-09,11:03,C0002,Chennai,OMR,Spice Route,Indian,Delivered,Cash,924.89,0.0,25,46.24,996.13,61,6.3,25,3
+FD00018,2025-05-16,22:50,C0030,Hyderabad,Kondapur,Taco Town,Mexican,Refunded,UPI,704.24,105.64,49,29.93,677.53,35,2.7,25,4
+FD00019,2025-06-10,10:03,C0121,Delhi,Karol Bagh,Pasta House,Italian,Delivered,Cash,884.7,132.71,25,37.6,814.59,44,1.9,26,5
+FD00020,2025-03-03,19:15,C0105,Delhi,Lajpat Nagar,Spice Route,Indian,Cancelled,Debit Card,641.7,64.17,49,28.88,655.41,65,6.8,28,5
+FD00021,2025-05-03,14:25,C0136,Mumbai,Powai,The Biryani Co.,Indian,Delivered,Credit Card,396.1,0.0,19,19.81,434.91,77,12.0,29,4
+FD00022,2025-06-28,11:56,C0271,Mumbai,Powai,Burger Barn,Fast Food,Delivered,UPI,267.77,40.17,49,11.38,287.98,74,11.8,29,5
+FD00023,2025-12-08,18:19,C0325,Chennai,Adyar,Pizza Planet,Italian,Cancelled,Debit Card,354.22,0.0,49,17.71,420.93,30,4.0,14,3
+FD00024,2025-09-16,17:16,C0135,Pune,Kothrud,Wrap & Roll,Fast Food,Delivered,Credit Card,483.1,24.16,19,22.95,500.89,54,9.5,20,5
+FD00025,2025-08-15,18:45,C0021,Hyderabad,Kukatpally,Spice Route,Indian,Delivered,Debit Card,230.62,0.0,39,11.53,281.15,55,7.4,21,4
+FD00026,2025-04-18,20:15,C0084,Chennai,Adyar,Dosa Corner,South Indian,Refunded,Credit Card,771.89,77.19,39,34.74,768.44,60,11.2,14,4
+FD00027,2025-07-31,10:11,C0103,Chennai,Anna Nagar,Taco Town,Mexican,Delivered,Cash,789.81,0.0,29,39.49,858.3,70,8.7,35,4
+FD00028,2025-06-29,14:52,C0329,Mumbai,Bandra,Spice Route,Indian,Delivered,Cash,674.63,67.46,29,30.36,666.53,58,11.6,12,4
+FD00029,2025-12-14,18:21,C0262,Pune,Kothrud,Burger Barn,Fast Food,Delivered,UPI,284.64,14.23,19,13.52,302.93,56,5.8,29,5
+FD00030,2025-07-17,19:12,C0101,Bengaluru,Indiranagar,Cafe Mocha,Cafe,Refunded,Debit Card,493.21,73.98,39,20.96,479.19,73,11.3,33,5
+FD00031,2025-08-09,11:42,C0066,Bengaluru,Jayanagar,Dosa Corner,South Indian,Delivered,Credit Card,677.34,0.0,49,33.87,760.21,45,4.4,26,4
+FD00032,2025-08-04,20:24,C0297,Chennai,Velachery,Sushi Street,Japanese,Delivered,Debit Card,600.98,60.1,39,27.04,606.92,44,4.2,19,4
+FD00033,2025-08-27,17:28,C0121,Chennai,Velachery,Pasta House,Italian,Delivered,Debit Card,523.28,0.0,49,26.16,598.44,46,6.7,19,5
+FD00034,2025-04-26,22:12,C0100,Mumbai,Andheri,Spice Route,Indian,Delivered,Cash,338.32,33.83,39,15.22,358.71,47,5.6,24,5
+FD00035,2025-09-11,16:15,C0069,Mumbai,Andheri,Wok Express,Chinese,Refunded,Cash,770.52,0.0,25,38.53,834.05,44,6.1,26,3
+FD00036,2025-12-08,18:35,C0244,Delhi,Rohini,The Biryani Co.,Indian,Cancelled,Cash,636.25,95.44,35,27.04,602.85,63,10.9,24,5
+FD00037,2025-05-13,22:15,C0042,Chennai,Anna Nagar,Pasta House,Italian,Delivered,Credit Card,532.52,0.0,29,26.63,588.15,49,8.8,12,5
+FD00038,2025-03-19,13:24,C0216,Chennai,Velachery,Cafe Mocha,Cafe,Delivered,Cash,313.3,31.33,35,14.1,331.07,60,6.1,27,2
+FD00039,2025-10-27,21:01,C0250,Delhi,Karol Bagh,The Biryani Co.,Indian,Delivered,Credit Card,144.78,7.24,29,6.88,173.42,53,6.9,23,5
+FD00040,2025-05-20,16:31,C0274,Pune,Baner,Dosa Corner,South Indian,Delivered,UPI,681.79,68.18,49,30.68,693.29,58,11.1,24,5
+FD00041,2025-07-21,19:36,C0195,Chennai,Adyar,Wok Express,Chinese,Delivered,Debit Card,660.63,0.0,35,33.03,728.66,30,3.9,11,4
+FD00042,2025-08-04,14:53,C0021,Pune,Baner,Spice Route,Indian,Delivered,UPI,746.71,0.0,29,37.34,813.05,50,1.8,30,5
+FD00043,2025-05-07,13:53,C0311,Pune,Wakad,Pizza Planet,Italian,Delivered,UPI,333.22,33.32,49,15.0,363.9,68,11.4,28,4
+FD00044,2025-03-25,14:06,C0322,Delhi,Dwarka,Burger Barn,Fast Food,Refunded,Credit Card,606.4,60.64,35,27.29,608.05,32,1.8,16,5
+FD00045,2025-02-22,21:49,C0216,Bengaluru,Jayanagar,Wok Express,Chinese,Delivered,Cash,784.94,117.74,19,33.36,719.56,50,5.7,27,4
+FD00046,2025-02-24,16:23,C0276,Chennai,T Nagar,Cafe Mocha,Cafe,Cancelled,Cash,263.92,0.0,49,13.2,326.12,56,4.0,30,5
+FD00047,2025-08-27,16:52,C0015,Chennai,OMR,Burger Barn,Fast Food,Delivered,Cash,401.07,0.0,19,20.05,440.12,38,3.7,24,4
+FD00048,2025-06-16,12:31,C0044,Mumbai,Powai,Burger Barn,Fast Food,Delivered,Credit Card,415.67,62.35,49,17.67,419.99,42,1.1,27,5
+FD00049,2025-07-28,17:35,C0243,Mumbai,Dadar,Wrap & Roll,Fast Food,Delivered,Debit Card,716.59,71.66,19,32.25,696.18,38,3.4,19,5
+FD00050,2025-08-06,21:35,C0275,Bengaluru,Koramangala,Cafe Mocha,Cafe,Delivered,Credit Card,507.53,25.38,29,24.11,535.26,46,8.9,13,4
+FD00051,2025-04-09,13:47,C0274,Hyderabad,Kondapur,Cafe Mocha,Cafe,Delivered,Credit Card,617.57,92.64,39,26.25,590.18,52,10.2,13,4
+FD00052,2025-05-21,10:03,C0175,Delhi,Rohini,Cafe Mocha,Cafe,Delivered,Credit Card,904.71,90.47,19,40.71,873.95,55,4.1,28,4
+FD00053,2025-01-27,14:55,C0128,Hyderabad,Gachibowli,Wok Express,Chinese,Refunded,UPI,464.57,0.0,39,23.23,526.8,50,1.6,31,4
+FD00054,2025-10-13,22:26,C0220,Delhi,Lajpat Nagar,Sushi Street,Japanese,Delivered,Debit Card,322.81,48.42,35,13.72,323.11,52,4.3,24,5
+FD00055,2025-10-19,19:03,C0353,Delhi,Dwarka,Green Bowl,Healthy,Delivered,Cash,646.67,32.33,49,30.72,694.06,33,3.6,15,4
+FD00056,2025-05-30,10:14,C0339,Bengaluru,Koramangala,Cafe Mocha,Cafe,Delivered,Credit Card,836.28,0.0,49,41.81,927.09,56,9.7,18,5
+FD00057,2025-08-06,11:34,C0064,Mumbai,Bandra,Burger Barn,Fast Food,Delivered,Cash,809.57,0.0,19,40.48,869.05,58,4.4,35,4
+FD00058,2025-12-19,14:44,C0310,Hyderabad,Kondapur,Pasta House,Italian,Cancelled,Debit Card,577.39,57.74,19,25.98,564.63,47,10.8,11,5
+FD00059,2025-01-14,11:14,C0093,Chennai,OMR,Sushi Street,Japanese,Delivered,Cash,910.14,45.51,39,43.23,946.86,65,9.3,34,5
+FD00060,2025-11-22,17:05,C0206,Hyderabad,Kondapur,Taco Town,Mexican,Delivered,UPI,409.98,0.0,25,20.5,455.48,60,8.6,23,4
+FD00061,2025-08-21,11:20,C0319,Bengaluru,Koramangala,Wok Express,Chinese,Delivered,Cash,925.85,92.59,39,41.66,913.92,71,10.6,31,5
+FD00062,2025-11-17,17:48,C0312,Pune,Hinjawadi,Burger Barn,Fast Food,Refunded,Credit Card,584.87,29.24,35,27.78,618.41,42,2.3,25,5
+FD00063,2025-12-30,12:19,C0140,Delhi,Dwarka,Pasta House,Italian,Delivered,Cash,470.47,0.0,19,23.52,512.99,54,8.1,13,4
+FD00064,2025-09-05,17:15,C0213,Hyderabad,Kukatpally,Pizza Planet,Italian,Refunded,Debit Card,450.7,67.6,39,19.16,441.26,65,10.5,14,4
+FD00065,2025-09-17,14:52,C0279,Pune,Viman Nagar,Cafe Mocha,Cafe,Refunded,Cash,381.83,57.27,39,16.23,379.79,61,10.5,25,4
+FD00066,2025-08-22,15:55,C0196,Mumbai,Bandra,Sushi Street,Japanese,Delivered,Cash,450.21,45.02,19,20.26,444.45,63,6.2,33,5
+FD00067,2025-12-06,22:52,C0234,Chennai,Velachery,The Biryani Co.,Indian,Cancelled,UPI,921.51,0.0,39,46.08,1006.59,66,10.6,20,5
+FD00068,2025-03-15,16:55,C0169,Chennai,Velachery,Wok Express,Chinese,Cancelled,Cash,520.29,26.01,29,24.71,547.99,54,5.4,32,2
+FD00069,2025-06-12,20:45,C0325,Hyderabad,Kukatpally,Spice Route,Indian,Refunded,UPI,640.14,0.0,49,32.01,721.15,65,12.0,19,3
+FD00070,2025-08-16,12:44,C0211,Bengaluru,Indiranagar,Spice Route,Indian,Delivered,Credit Card,402.74,0.0,29,20.14,451.88,43,5.7,21,4
+FD00071,2025-03-29,12:05,C0239,Delhi,Karol Bagh,Sushi Street,Japanese,Delivered,Debit Card,693.34,69.33,39,31.2,694.21,45,6.1,17,1
+FD00072,2025-12-13,18:10,C0102,Pune,Baner,Dosa Corner,South Indian,Delivered,Cash,940.0,47.0,49,44.65,986.65,57,3.8,32,5
+FD00073,2025-09-05,11:15,C0026,Hyderabad,Kukatpally,Dosa Corner,South Indian,Refunded,Cash,605.6,30.28,19,28.77,623.09,37,4.0,22,5
+FD00074,2025-05-27,22:51,C0349,Mumbai,Borivali,Dosa Corner,South Indian,Delivered,Credit Card,317.39,0.0,39,15.87,372.26,66,9.3,31,5
+FD00075,2025-11-18,11:57,C0103,Chennai,Adyar,Burger Barn,Fast Food,Delivered,Credit Card,778.77,0.0,39,38.94,856.71,54,2.4,33,4
+FD00076,2025-10-04,15:33,C0039,Delhi,Rohini,Pizza Planet,Italian,Refunded,Credit Card,348.15,34.81,29,15.67,358.01,57,9.8,20,4
+FD00077,2025-04-26,20:46,C0196,Chennai,T Nagar,Pasta House,Italian,Delivered,Debit Card,436.28,43.63,19,19.63,431.28,39,2.4,27,4
+FD00078,2025-02-25,20:14,C0238,Hyderabad,Gachibowli,Sushi Street,Japanese,Cancelled,Debit Card,856.23,128.43,29,36.39,793.19,57,8.1,17,5
+FD00079,2025-11-29,16:07,C0357,Mumbai,Andheri,Spice Route,Indian,Delivered,Cash,386.54,38.65,19,17.39,384.28,63,10.8,17,5
+FD00080,2025-10-28,21:46,C0228,Mumbai,Dadar,Wrap & Roll,Fast Food,Delivered,Cash,220.21,22.02,39,9.91,247.1,36,1.4,18,4
+FD00081,2025-05-01,15:06,C0340,Chennai,Anna Nagar,Pasta House,Italian,Delivered,Credit Card,870.37,43.52,19,41.34,887.19,44,3.1,18,4
+FD00082,2025-11-25,20:38,C0301,Pune,Kothrud,Dosa Corner,South Indian,Delivered,Credit Card,337.29,0.0,39,16.86,393.15,59,10.1,12,5
+FD00083,2025-04-30,15:49,C0184,Mumbai,Borivali,Spice Route,Indian,Cancelled,Credit Card,364.59,0.0,25,18.23,407.82,65,9.8,18,3
+FD00084,2025-10-29,15:01,C0186,Mumbai,Powai,Spice Route,Indian,Delivered,UPI,242.67,24.27,39,10.92,268.32,54,1.7,33,4
+FD00085,2025-08-20,18:14,C0352,Delhi,Dwarka,Cafe Mocha,Cafe,Delivered,UPI,774.41,116.16,29,32.91,720.16,80,11.6,30,4
+FD00086,2025-09-09,21:58,C0167,Hyderabad,Gachibowli,Wok Express,Chinese,Delivered,Cash,400.91,0.0,19,20.05,439.96,54,7.9,18,5
+FD00087,2025-11-02,18:18,C0212,Hyderabad,Kukatpally,Sushi Street,Japanese,Refunded,Debit Card,488.46,0.0,49,24.42,561.88,69,7.1,34,5
+FD00088,2025-08-21,16:26,C0044,Chennai,Adyar,Dosa Corner,South Indian,Delivered,UPI,485.68,24.28,29,23.07,513.47,71,11.2,31,2
+FD00089,2025-08-10,11:47,C0217,Chennai,Anna Nagar,Pizza Planet,Italian,Cancelled,UPI,590.66,88.6,39,25.1,566.16,47,8.4,20,5
+FD00090,2025-05-28,19:19,C0285,Bengaluru,Indiranagar,Sushi Street,Japanese,Delivered,Debit Card,551.0,0.0,49,27.55,627.55,63,10.3,17,4
+FD00091,2025-02-28,22:17,C0015,Delhi,Saket,Taco Town,Mexican,Refunded,Credit Card,824.58,123.69,39,35.04,774.93,56,7.1,30,5
+FD00092,2025-05-20,21:48,C0016,Bengaluru,Koramangala,Dosa Corner,South Indian,Refunded,UPI,144.95,0.0,39,7.25,191.2,33,1.8,22,5
+FD00093,2025-09-29,13:24,C0317,Hyderabad,Banjara Hills,Dosa Corner,South Indian,Delivered,UPI,267.5,13.38,49,12.71,315.83,70,11.4,34,3
+FD00094,2025-12-12,11:17,C0057,Hyderabad,Banjara Hills,The Biryani Co.,Indian,Delivered,Debit Card,631.73,63.17,29,28.43,625.99,58,6.6,34,4
+FD00095,2025-12-14,20:37,C0131,Hyderabad,Kukatpally,Wrap & Roll,Fast Food,Cancelled,Debit Card,389.82,0.0,35,19.49,444.31,23,1.1,11,3
+FD00096,2025-06-17,11:00,C0182,Hyderabad,Banjara Hills,Pizza Planet,Italian,Delivered,UPI,244.64,36.7,49,10.4,267.34,61,7.1,26,5
+FD00097,2025-07-23,21:02,C0167,Hyderabad,Gachibowli,The Biryani Co.,Indian,Delivered,Credit Card,886.14,44.31,39,42.09,922.92,52,5.4,28,4
+FD00098,2025-11-13,17:53,C0159,Chennai,Anna Nagar,Wok Express,Chinese,Delivered,Debit Card,493.74,0.0,25,24.69,543.43,51,5.4,28,2
+FD00099,2025-04-24,15:49,C0121,Mumbai,Andheri,Pasta House,Italian,Delivered,UPI,652.91,97.94,39,27.75,621.72,57,4.8,34,5
+FD00100,2025-03-16,14:12,C0297,Mumbai,Borivali,Pizza Planet,Italian,Refunded,Cash,755.77,0.0,25,37.79,818.56,44,6.1,25,5
+FD00101,2025-12-15,19:41,C0181,Chennai,OMR,Dosa Corner,South Indian,Delivered,UPI,840.04,42.0,25,39.9,862.94,35,6.2,12,5
+FD00102,2025-06-08,17:28,C0298,Pune,Kothrud,Dosa Corner,South Indian,Delivered,UPI,813.67,0.0,49,40.68,903.35,55,7.5,29,4
+FD00103,2025-08-19,22:36,C0259,Chennai,Velachery,Dosa Corner,South Indian,Delivered,Credit Card,630.05,94.51,25,26.78,587.32,44,2.1,24,5
+FD00104,2025-01-21,13:45,C0348,Hyderabad,Banjara Hills,Pasta House,Italian,Delivered,UPI,563.43,0.0,29,28.17,620.6,42,5.3,19,5
+FD00105,2025-11-20,20:21,C0042,Pune,Viman Nagar,Wok Express,Chinese,Delivered,Credit Card,591.95,59.2,29,26.64,588.39,81,10.4,33,3
+FD00106,2025-06-29,14:41,C0066,Chennai,T Nagar,Pizza Planet,Italian,Cancelled,UPI,621.98,0.0,29,31.1,682.08,55,8.1,22,4
+FD00107,2025-11-27,20:27,C0052,Delhi,Rohini,Spice Route,Indian,Delivered,UPI,433.7,0.0,25,21.69,480.39,63,6.3,34,2
+FD00108,2025-12-05,15:56,C0225,Delhi,Saket,Sushi Street,Japanese,Refunded,UPI,445.14,0.0,25,22.26,492.4,70,7.9,34,5
+FD00109,2025-07-30,15:43,C0189,Chennai,Velachery,The Biryani Co.,Indian,Cancelled,Cash,634.58,63.46,25,28.56,624.68,42,4.4,17,5
+FD00110,2025-08-25,22:18,C0247,Hyderabad,Kukatpally,Pasta House,Italian,Cancelled,Debit Card,479.12,0.0,25,23.96,528.08,51,10.6,14,2
+FD00111,2025-10-11,11:45,C0231,Delhi,Dwarka,Burger Barn,Fast Food,Delivered,Debit Card,207.94,0.0,29,10.4,247.34,33,2.6,26,4
+FD00112,2025-01-14,16:03,C0333,Hyderabad,Kukatpally,Dosa Corner,South Indian,Delivered,Debit Card,330.98,0.0,29,16.55,376.53,38,4.5,10,3
+FD00113,2025-03-16,12:02,C0312,Bengaluru,HSR Layout,Cafe Mocha,Cafe,Cancelled,Cash,813.2,81.32,35,36.59,803.47,56,11.0,10,3
+FD00114,2025-02-26,22:18,C0256,Mumbai,Powai,Wok Express,Chinese,Cancelled,UPI,178.68,17.87,49,8.04,217.85,40,1.7,24,5
+FD00115,2025-11-20,18:36,C0035,Mumbai,Bandra,Burger Barn,Fast Food,Delivered,UPI,487.68,73.15,29,20.73,464.26,54,5.6,28,5
+FD00116,2025-07-19,17:02,C0054,Chennai,T Nagar,Dosa Corner,South Indian,Delivered,Debit Card,345.46,0.0,29,17.27,391.73,40,3.7,21,5
+FD00117,2025-03-10,10:22,C0019,Delhi,Rohini,Wrap & Roll,Fast Food,Delivered,Debit Card,281.82,28.18,49,12.68,315.32,54,3.0,30,5
+FD00118,2025-04-14,10:50,C0098,Mumbai,Andheri,Dosa Corner,South Indian,Cancelled,Debit Card,896.03,134.4,35,38.08,834.71,52,3.8,25,5
+FD00119,2025-07-02,22:03,C0355,Chennai,Anna Nagar,Burger Barn,Fast Food,Delivered,Cash,240.82,12.04,35,11.44,275.22,65,5.8,33,3
+FD00120,2025-07-08,22:33,C0168,Bengaluru,Indiranagar,Cafe Mocha,Cafe,Delivered,Debit Card,483.84,48.38,39,21.77,496.23,48,4.2,27,3
+FD00121,2025-06-06,17:38,C0030,Chennai,T Nagar,Pizza Planet,Italian,Delivered,UPI,698.71,34.94,35,33.19,731.96,64,10.6,33,4
+FD00122,2025-12-10,20:25,C0035,Bengaluru,Jayanagar,Cafe Mocha,Cafe,Cancelled,Credit Card,690.32,0.0,25,34.52,749.84,84,9.6,31,1
+FD00123,2025-11-27,15:23,C0333,Hyderabad,Kukatpally,Spice Route,Indian,Delivered,Debit Card,630.13,63.01,29,28.36,624.48,57,9.4,24,4
+FD00124,2025-05-08,11:01,C0314,Chennai,Velachery,The Biryani Co.,Indian,Delivered,Debit Card,559.37,83.91,19,23.77,518.23,53,3.9,34,4
+FD00125,2025-12-22,17:12,C0154,Pune,Hinjawadi,Wok Express,Chinese,Refunded,Credit Card,506.15,50.62,19,22.78,497.31,53,8.3,20,4
+FD00126,2025-12-31,21:59,C0284,Chennai,Velachery,Dosa Corner,South Indian,Delivered,Debit Card,552.09,0.0,25,27.6,604.69,50,9.7,17,1
+FD00127,2025-08-28,22:35,C0163,Mumbai,Borivali,Wok Express,Chinese,Refunded,UPI,193.26,19.33,49,8.7,231.63,57,6.8,25,2
+FD00128,2025-08-19,17:43,C0258,Delhi,Rohini,Pizza Planet,Italian,Cancelled,UPI,851.15,127.67,49,36.17,808.65,44,9.4,15,3
+FD00129,2025-03-05,18:09,C0065,Bengaluru,Whitefield,Pizza Planet,Italian,Cancelled,Debit Card,401.36,0.0,29,20.07,450.43,60,10.3,19,5
+FD00130,2025-11-11,18:05,C0289,Delhi,Saket,Sushi Street,Japanese,Refunded,UPI,902.7,0.0,25,45.14,972.84,73,8.9,29,5
+FD00131,2025-01-15,11:02,C0155,Chennai,OMR,Burger Barn,Fast Food,Cancelled,Cash,667.42,100.11,35,28.37,630.68,49,1.3,30,5
+FD00132,2025-05-06,22:51,C0311,Chennai,T Nagar,Burger Barn,Fast Food,Delivered,Credit Card,507.37,0.0,25,25.37,557.74,48,6.3,23,3
+FD00133,2025-06-10,21:20,C0050,Chennai,Anna Nagar,Taco Town,Mexican,Cancelled,UPI,245.92,12.3,39,11.68,284.3,33,4.5,13,4
+FD00134,2025-05-29,16:55,C0256,Delhi,Karol Bagh,Green Bowl,Healthy,Cancelled,Cash,919.78,0.0,29,45.99,994.77,57,4.4,33,5
+FD00135,2025-09-13,14:31,C0345,Pune,Kothrud,Taco Town,Mexican,Cancelled,Cash,549.41,0.0,25,27.47,601.88,34,1.5,21,5
+FD00136,2025-05-27,18:00,C0100,Pune,Baner,Pizza Planet,Italian,Delivered,Debit Card,854.79,42.74,35,40.6,887.65,44,5.4,11,5
+FD00137,2025-10-11,14:04,C0174,Hyderabad,Kukatpally,The Biryani Co.,Indian,Refunded,Debit Card,759.17,37.96,39,36.06,796.27,51,2.3,29,5
+FD00138,2025-03-15,13:38,C0077,Delhi,Karol Bagh,Pasta House,Italian,Refunded,Credit Card,172.61,0.0,25,8.63,206.24,59,9.8,20,5
+FD00139,2025-06-17,19:20,C0009,Mumbai,Dadar,Sushi Street,Japanese,Delivered,Debit Card,738.85,36.94,39,35.1,776.01,59,10.1,26,4
+FD00140,2025-06-19,20:07,C0297,Hyderabad,Kukatpally,Burger Barn,Fast Food,Delivered,Credit Card,785.37,0.0,39,39.27,863.64,61,11.6,18,5
+FD00141,2025-01-27,19:30,C0161,Mumbai,Borivali,Wrap & Roll,Fast Food,Refunded,Cash,724.16,72.42,25,32.59,709.33,33,1.3,17,1
+FD00142,2025-03-19,16:44,C0288,Mumbai,Dadar,Pasta House,Italian,Refunded,Debit Card,767.73,76.77,49,34.55,774.51,47,8.8,11,5
+FD00143,2025-12-06,17:33,C0136,Hyderabad,Kondapur,Pizza Planet,Italian,Cancelled,Cash,512.33,76.85,29,21.77,486.25,61,8.4,21,5
+FD00144,2025-04-09,13:17,C0246,Delhi,Rohini,Green Bowl,Healthy,Refunded,Debit Card,902.6,45.13,29,42.87,929.34,46,8.6,16,4
+FD00145,2025-10-14,22:46,C0041,Bengaluru,Koramangala,Wok Express,Chinese,Delivered,Debit Card,604.52,90.68,35,25.69,574.53,67,11.5,21,4
+FD00146,2025-08-15,20:16,C0301,Chennai,T Nagar,Green Bowl,Healthy,Cancelled,Credit Card,303.68,45.55,29,12.91,300.04,50,4.0,32,3
+FD00147,2025-05-05,10:42,C0081,Delhi,Saket,Wrap & Roll,Fast Food,Delivered,Cash,328.6,0.0,35,16.43,380.03,59,6.2,32,5
+FD00148,2025-12-01,17:30,C0020,Chennai,Velachery,Burger Barn,Fast Food,Refunded,Credit Card,400.15,0.0,19,20.01,439.16,46,3.6,28,5
+FD00149,2025-08-02,12:59,C0329,Pune,Baner,The Biryani Co.,Indian,Delivered,Cash,290.91,14.55,19,13.82,309.18,62,7.2,19,4
+FD00150,2025-03-10,18:29,C0152,Bengaluru,Whitefield,Wok Express,Chinese,Delivered,Credit Card,407.85,40.79,49,18.35,434.41,60,3.0,32,5
+FD00151,2025-03-31,19:54,C0134,Chennai,T Nagar,Taco Town,Mexican,Refunded,Cash,557.38,0.0,35,27.87,620.25,35,3.0,13,4
+FD00152,2025-05-01,17:48,C0342,Bengaluru,Koramangala,Burger Barn,Fast Food,Delivered,UPI,611.79,91.77,19,26.0,565.02,58,5.0,30,4
+FD00153,2025-08-27,14:10,C0311,Hyderabad,Kukatpally,Cafe Mocha,Cafe,Delivered,Debit Card,763.57,0.0,49,38.18,850.75,55,7.8,21,3
+FD00154,2025-08-01,21:35,C0186,Hyderabad,Kukatpally,Wrap & Roll,Fast Food,Cancelled,UPI,808.74,0.0,49,40.44,898.18,53,1.9,35,4
+FD00155,2025-10-16,11:03,C0262,Delhi,Lajpat Nagar,Green Bowl,Healthy,Delivered,Cash,603.89,0.0,25,30.19,659.08,50,5.9,26,4
+FD00156,2025-01-29,17:08,C0131,Delhi,Karol Bagh,The Biryani Co.,Indian,Refunded,UPI,596.77,89.52,35,25.36,567.61,51,4.4,35,1
+FD00157,2025-04-22,19:04,C0331,Pune,Baner,Dosa Corner,South Indian,Delivered,Cash,707.31,106.1,19,30.06,650.27,32,1.3,25,5
+FD00158,2025-07-11,16:28,C0202,Hyderabad,Banjara Hills,Wok Express,Chinese,Refunded,Credit Card,693.01,103.95,25,29.45,643.51,43,2.3,21,5
+FD00159,2025-04-25,10:48,C0058,Pune,Viman Nagar,The Biryani Co.,Indian,Cancelled,UPI,685.53,102.83,35,29.13,646.83,62,10.1,22,4
+FD00160,2025-12-05,16:39,C0126,Pune,Hinjawadi,Green Bowl,Healthy,Delivered,UPI,194.51,29.18,19,8.27,192.6,69,8.4,29,5
+FD00161,2025-07-25,17:14,C0155,Delhi,Saket,Spice Route,Indian,Refunded,Credit Card,253.51,12.68,25,12.04,277.87,45,4.5,28,4
+FD00162,2025-12-05,18:14,C0025,Hyderabad,Kondapur,Burger Barn,Fast Food,Delivered,Debit Card,189.38,28.41,49,8.05,218.02,61,8.5,30,5
+FD00163,2025-11-26,20:24,C0074,Delhi,Rohini,Cafe Mocha,Cafe,Delivered,Cash,477.22,0.0,29,23.86,530.08,43,9.3,15,4
+FD00164,2025-01-30,18:26,C0190,Hyderabad,Kukatpally,Pasta House,Italian,Delivered,UPI,248.62,0.0,29,12.43,290.05,56,8.1,20,5
+FD00165,2025-10-02,21:53,C0246,Mumbai,Andheri,Burger Barn,Fast Food,Delivered,Credit Card,445.51,66.83,39,18.93,436.61,32,3.1,12,5
+FD00166,2025-06-20,14:58,C0204,Pune,Hinjawadi,Green Bowl,Healthy,Delivered,Credit Card,919.28,0.0,49,45.96,1014.24,45,8.7,17,5
+FD00167,2025-10-10,15:49,C0241,Bengaluru,HSR Layout,The Biryani Co.,Indian,Delivered,Debit Card,572.26,28.61,29,27.18,599.83,49,6.6,21,5
+FD00168,2025-04-15,15:20,C0214,Hyderabad,Gachibowli,Sushi Street,Japanese,Delivered,Debit Card,839.91,0.0,19,42.0,900.91,71,11.3,27,5
+FD00169,2025-03-20,13:21,C0252,Mumbai,Dadar,Sushi Street,Japanese,Refunded,Cash,815.02,81.5,39,36.68,809.2,56,4.7,31,5
+FD00170,2025-03-28,21:50,C0039,Bengaluru,Whitefield,Pizza Planet,Italian,Cancelled,UPI,723.45,72.35,25,32.55,708.65,69,11.5,30,5
+FD00171,2025-01-04,16:08,C0248,Chennai,Velachery,Wok Express,Chinese,Cancelled,Cash,712.81,0.0,25,35.64,773.45,44,5.1,24,5
+FD00172,2025-01-09,10:34,C0221,Delhi,Karol Bagh,Spice Route,Indian,Delivered,Credit Card,153.55,7.68,39,7.29,192.16,34,6.5,10,5
+FD00173,2025-02-24,11:33,C0357,Mumbai,Bandra,Green Bowl,Healthy,Delivered,Credit Card,642.02,32.1,29,30.5,669.42,58,5.4,35,5
+FD00174,2025-06-03,20:52,C0043,Pune,Kothrud,Wok Express,Chinese,Delivered,Cash,468.28,46.83,39,21.07,481.52,49,8.0,11,5
+FD00175,2025-08-11,20:50,C0144,Bengaluru,Jayanagar,Wok Express,Chinese,Delivered,UPI,864.78,0.0,25,43.24,933.02,73,10.8,32,2
+FD00176,2025-04-02,15:01,C0200,Mumbai,Borivali,Pizza Planet,Italian,Delivered,Debit Card,749.33,74.93,19,33.72,727.12,47,7.2,15,5
+FD00177,2025-07-16,22:47,C0305,Mumbai,Andheri,Pasta House,Italian,Delivered,Cash,743.82,37.19,19,35.33,760.96,50,3.6,23,5
+FD00178,2025-06-17,10:40,C0044,Bengaluru,HSR Layout,The Biryani Co.,Indian,Delivered,Debit Card,324.79,48.72,35,13.8,324.87,54,8.5,15,5
+FD00179,2025-05-07,21:04,C0139,Pune,Viman Nagar,Pizza Planet,Italian,Delivered,UPI,447.8,0.0,49,22.39,519.19,55,5.0,20,4
+FD00180,2025-03-09,11:11,C0307,Hyderabad,Banjara Hills,Pasta House,Italian,Delivered,Debit Card,589.34,58.93,19,26.52,575.93,43,4.9,12,3
+FD00181,2025-07-17,10:18,C0253,Hyderabad,Banjara Hills,Wok Express,Chinese,Cancelled,Credit Card,727.12,109.07,25,30.9,673.95,43,2.9,26,4
+FD00182,2025-02-02,12:27,C0316,Bengaluru,HSR Layout,Burger Barn,Fast Food,Delivered,Credit Card,532.23,0.0,29,26.61,587.84,56,8.9,17,4
+FD00183,2025-08-23,11:08,C0070,Bengaluru,Indiranagar,Taco Town,Mexican,Delivered,Debit Card,409.1,61.37,35,17.39,400.12,52,4.7,24,5
+FD00184,2025-06-14,19:44,C0295,Mumbai,Dadar,Dosa Corner,South Indian,Delivered,Credit Card,283.89,28.39,29,12.78,297.28,60,8.6,33,4
+FD00185,2025-06-16,16:17,C0108,Hyderabad,Kondapur,Wok Express,Chinese,Cancelled,Cash,894.97,0.0,39,44.75,978.72,39,8.5,15,4
+FD00186,2025-05-30,21:04,C0038,Hyderabad,Banjara Hills,Pizza Planet,Italian,Refunded,Cash,653.0,0.0,29,32.65,714.65,47,8.9,14,5
+FD00187,2025-11-03,17:37,C0044,Hyderabad,Kukatpally,Pasta House,Italian,Delivered,UPI,888.03,88.8,39,39.96,878.19,77,11.7,35,5
+FD00188,2025-05-08,20:42,C0221,Bengaluru,Whitefield,Wrap & Roll,Fast Food,Refunded,UPI,636.27,95.44,49,27.04,616.87,47,5.4,30,5
+FD00189,2025-01-06,11:16,C0257,Mumbai,Borivali,Cafe Mocha,Cafe,Cancelled,Credit Card,560.23,84.03,49,23.81,549.01,38,5.9,17,5
+FD00190,2025-06-26,10:30,C0106,Pune,Viman Nagar,Taco Town,Mexican,Refunded,Cash,885.64,0.0,19,44.28,948.92,44,4.8,14,4
+FD00191,2025-06-28,17:06,C0125,Hyderabad,Banjara Hills,Dosa Corner,South Indian,Delivered,Credit Card,194.41,0.0,49,9.72,253.13,46,10.3,10,3
+FD00192,2025-10-10,12:21,C0015,Delhi,Karol Bagh,The Biryani Co.,Indian,Delivered,Credit Card,327.8,32.78,49,14.75,358.77,43,8.0,15,4
+FD00193,2025-08-19,19:27,C0235,Hyderabad,Gachibowli,Cafe Mocha,Cafe,Delivered,UPI,313.98,15.7,49,14.91,362.19,47,2.1,28,4
+FD00194,2025-05-15,20:55,C0235,Hyderabad,Kukatpally,Wrap & Roll,Fast Food,Delivered,Credit Card,393.86,39.39,39,17.72,411.19,43,2.3,28,4
+FD00195,2025-12-11,21:51,C0215,Bengaluru,Jayanagar,Sushi Street,Japanese,Delivered,Credit Card,208.65,0.0,29,10.43,248.08,43,4.4,17,5
+FD00196,2025-10-22,16:27,C0231,Mumbai,Dadar,Wrap & Roll,Fast Food,Delivered,UPI,575.28,0.0,39,28.76,643.04,55,4.2,25,3
+FD00197,2025-07-03,10:31,C0043,Mumbai,Bandra,Taco Town,Mexican,Delivered,UPI,920.7,138.1,49,39.13,870.73,50,8.5,23,4
+FD00198,2025-04-23,14:02,C0058,Bengaluru,Whitefield,Pasta House,Italian,Refunded,UPI,373.82,37.38,39,16.82,392.26,77,9.4,34,5
+FD00199,2025-05-18,22:34,C0017,Bengaluru,Jayanagar,Spice Route,Indian,Delivered,Cash,755.6,75.56,39,34.0,753.04,43,2.1,23,4
+FD00200,2025-05-15,15:55,C0313,Pune,Baner,Wok Express,Chinese,Refunded,Cash,768.26,0.0,25,38.41,831.67,56,8.6,28,5
+FD00201,2025-03-26,19:08,C0264,Mumbai,Bandra,Spice Route,Indian,Cancelled,UPI,601.76,90.26,29,25.58,566.08,50,2.9,27,5
+FD00202,2025-03-11,22:50,C0127,Hyderabad,Gachibowli,Burger Barn,Fast Food,Delivered,Cash,842.31,0.0,49,42.12,933.43,34,2.6,17,4
+FD00203,2025-09-08,12:36,C0189,Chennai,Anna Nagar,Wrap & Roll,Fast Food,Refunded,Cash,475.52,47.55,19,21.4,468.37,82,10.7,35,4
+FD00204,2025-09-07,15:37,C0109,Pune,Kothrud,Cafe Mocha,Cafe,Cancelled,Cash,927.44,46.37,19,44.05,944.12,46,3.4,22,4
+FD00205,2025-05-18,15:53,C0009,Bengaluru,Koramangala,Pasta House,Italian,Delivered,UPI,608.13,91.22,35,25.85,577.76,76,9.4,31,5
+FD00206,2025-03-22,17:29,C0048,Pune,Baner,Green Bowl,Healthy,Delivered,Debit Card,946.51,0.0,49,47.33,1042.84,59,10.6,15,5
+FD00207,2025-05-09,11:23,C0245,Chennai,Velachery,Spice Route,Indian,Refunded,UPI,461.04,23.05,49,21.9,508.89,50,3.6,34,1
+FD00208,2025-03-09,19:14,C0197,Delhi,Karol Bagh,Spice Route,Indian,Delivered,UPI,146.53,7.33,19,6.96,165.16,43,2.5,32,2
+FD00209,2025-02-22,11:20,C0180,Bengaluru,Koramangala,Pizza Planet,Italian,Refunded,Credit Card,450.0,0.0,49,22.5,521.5,23,1.8,14,3
+FD00210,2025-11-18,21:09,C0197,Hyderabad,Kukatpally,Wrap & Roll,Fast Food,Delivered,Debit Card,498.33,0.0,19,24.92,542.25,49,9.3,14,5
+FD00211,2025-08-08,15:50,C0338,Mumbai,Bandra,Burger Barn,Fast Food,Cancelled,Debit Card,662.14,0.0,39,33.11,734.25,63,8.9,29,1
+FD00212,2025-04-16,18:38,C0305,Delhi,Saket,Cafe Mocha,Cafe,Delivered,UPI,457.32,0.0,25,22.87,505.19,50,2.2,22,4
+FD00213,2025-09-28,10:23,C0009,Bengaluru,Whitefield,Taco Town,Mexican,Delivered,UPI,837.26,125.59,35,35.58,782.25,63,8.5,27,5
+FD00214,2025-01-08,14:13,C0276,Pune,Kothrud,Taco Town,Mexican,Delivered,Credit Card,550.35,82.55,35,23.39,526.19,46,5.4,32,5
+FD00215,2025-05-23,11:19,C0159,Pune,Wakad,Green Bowl,Healthy,Delivered,Cash,929.19,0.0,39,46.46,1014.65,55,7.5,22,5
+FD00216,2025-05-03,10:15,C0062,Pune,Baner,Wok Express,Chinese,Delivered,UPI,507.23,76.08,19,21.56,471.71,61,9.2,31,5
+FD00217,2025-12-29,12:44,C0061,Pune,Hinjawadi,The Biryani Co.,Indian,Refunded,UPI,911.94,136.79,39,38.76,852.91,42,2.8,18,4
+FD00218,2025-06-21,22:27,C0256,Bengaluru,Jayanagar,Wok Express,Chinese,Delivered,Credit Card,352.99,52.95,49,15.0,364.04,59,6.0,25,4
+FD00219,2025-07-08,12:16,C0197,Pune,Wakad,Wrap & Roll,Fast Food,Cancelled,Credit Card,725.45,0.0,49,36.27,810.72,27,1.5,10,4
+FD00220,2025-04-02,10:35,C0062,Chennai,T Nagar,Green Bowl,Healthy,Delivered,UPI,400.66,40.07,49,18.03,427.62,55,10.1,18,5
+FD00221,2025-04-02,13:51,C0156,Delhi,Dwarka,Taco Town,Mexican,Delivered,Credit Card,195.83,19.58,29,8.81,214.06,31,2.0,20,4
+FD00222,2025-08-26,15:37,C0326,Hyderabad,Madhapur,Cafe Mocha,Cafe,Delivered,UPI,869.36,0.0,25,43.47,937.83,38,1.3,23,5
+FD00223,2025-06-21,10:48,C0144,Chennai,T Nagar,Cafe Mocha,Cafe,Cancelled,UPI,729.04,0.0,25,36.45,790.49,57,5.6,17,3
+FD00224,2025-01-23,13:57,C0202,Delhi,Karol Bagh,Cafe Mocha,Cafe,Delivered,UPI,865.42,86.54,49,38.94,866.82,41,2.1,28,3
+FD00225,2025-10-31,19:03,C0070,Hyderabad,Madhapur,Green Bowl,Healthy,Refunded,UPI,376.26,18.81,35,17.87,410.32,53,4.6,33,5
+FD00226,2025-03-21,11:10,C0062,Hyderabad,Banjara Hills,Dosa Corner,South Indian,Delivered,UPI,469.28,70.39,29,19.94,447.83,48,4.4,24,4
+FD00227,2025-03-22,22:43,C0134,Bengaluru,Jayanagar,Spice Route,Indian,Delivered,Credit Card,314.17,15.71,25,14.92,338.38,49,3.7,32,5
+FD00228,2025-01-16,16:54,C0032,Hyderabad,Kukatpally,Cafe Mocha,Cafe,Delivered,Credit Card,585.6,0.0,35,29.28,649.88,79,9.7,35,3
+FD00229,2025-03-08,13:52,C0331,Hyderabad,Kondapur,Wrap & Roll,Fast Food,Cancelled,Cash,650.54,0.0,39,32.53,722.07,77,11.1,18,3
+FD00230,2025-03-07,11:57,C0016,Bengaluru,Indiranagar,Spice Route,Indian,Cancelled,Cash,903.25,0.0,25,45.16,973.41,71,10.0,23,4
+FD00231,2025-12-16,16:11,C0282,Bengaluru,Whitefield,Pizza Planet,Italian,Delivered,Cash,362.74,36.27,25,16.32,367.79,63,7.8,29,4
+FD00232,2025-02-01,11:17,C0196,Hyderabad,Madhapur,Taco Town,Mexican,Refunded,Debit Card,301.56,45.23,25,12.82,294.15,70,7.0,35,1
+FD00233,2025-09-03,18:50,C0030,Hyderabad,Kondapur,Sushi Street,Japanese,Delivered,Cash,546.94,54.69,29,24.61,545.86,36,4.5,10,5
+FD00234,2025-09-29,15:49,C0113,Delhi,Saket,Pizza Planet,Italian,Cancelled,Cash,221.11,0.0,29,11.06,261.17,89,11.1,35,2
+FD00235,2025-07-01,12:11,C0097,Mumbai,Borivali,Dosa Corner,South Indian,Delivered,Cash,793.03,39.65,39,37.67,830.05,74,8.7,32,5
+FD00236,2025-10-05,14:11,C0315,Hyderabad,Gachibowli,Wok Express,Chinese,Delivered,Credit Card,185.5,27.82,25,7.88,190.56,53,6.3,26,4
+FD00237,2025-03-08,15:45,C0340,Mumbai,Powai,Spice Route,Indian,Delivered,Cash,157.75,23.66,49,6.7,189.79,46,2.2,34,2
+FD00238,2025-10-28,11:21,C0288,Bengaluru,Koramangala,Pizza Planet,Italian,Delivered,Debit Card,930.45,93.05,49,41.87,928.27,53,4.5,30,5
+FD00239,2025-04-25,20:37,C0291,Mumbai,Dadar,Burger Barn,Fast Food,Delivered,UPI,734.54,36.73,25,34.89,757.7,44,1.0,33,5
+FD00240,2025-04-04,19:20,C0164,Delhi,Saket,Wrap & Roll,Fast Food,Delivered,Credit Card,598.1,59.81,25,26.91,590.2,42,1.9,33,4
+FD00241,2025-11-22,11:52,C0225,Chennai,Anna Nagar,The Biryani Co.,Indian,Refunded,Cash,149.23,0.0,25,7.46,181.69,39,4.9,12,2
+FD00242,2025-03-27,16:31,C0038,Hyderabad,Kondapur,Pasta House,Italian,Refunded,UPI,444.03,44.4,39,19.98,458.61,62,8.6,34,3
+FD00243,2025-05-31,10:20,C0315,Bengaluru,Indiranagar,Wok Express,Chinese,Refunded,Cash,416.86,41.69,25,18.76,418.93,45,7.0,12,5
+FD00244,2025-12-27,10:27,C0357,Chennai,Velachery,Sushi Street,Japanese,Delivered,Debit Card,860.7,0.0,19,43.04,922.74,39,3.3,20,3
+FD00245,2025-12-05,14:19,C0308,Mumbai,Andheri,Spice Route,Indian,Delivered,Cash,458.25,68.74,35,19.48,443.99,32,5.0,11,5
+FD00246,2025-04-13,11:01,C0339,Mumbai,Bandra,Wrap & Roll,Fast Food,Delivered,Debit Card,376.37,0.0,35,18.82,430.19,60,9.6,19,4
+FD00247,2025-02-16,20:34,C0032,Hyderabad,Madhapur,Dosa Corner,South Indian,Delivered,Credit Card,857.25,42.86,25,40.72,880.11,29,3.9,11,4
+FD00248,2025-12-23,20:06,C0215,Pune,Viman Nagar,Pasta House,Italian,Cancelled,Cash,475.33,71.3,25,20.2,449.23,52,10.2,11,5
+FD00249,2025-10-21,13:30,C0230,Bengaluru,Indiranagar,Taco Town,Mexican,Cancelled,Credit Card,871.25,0.0,39,43.56,953.81,62,9.8,26,3
+FD00250,2025-03-27,13:51,C0035,Mumbai,Bandra,Spice Route,Indian,Refunded,UPI,482.93,48.29,25,21.73,481.37,48,10.2,14,4
+FD00251,2025-07-18,18:25,C0302,Delhi,Rohini,Burger Barn,Fast Food,Cancelled,UPI,560.95,0.0,49,28.05,638.0,54,6.7,28,3
+FD00252,2025-02-24,19:49,C0020,Pune,Viman Nagar,Pasta House,Italian,Delivered,Credit Card,852.91,85.29,29,38.38,835.0,61,6.3,30,5
+FD00253,2025-05-22,16:09,C0011,Delhi,Lajpat Nagar,Wrap & Roll,Fast Food,Delivered,Debit Card,701.87,0.0,35,35.09,771.96,52,3.6,32,5
+FD00254,2025-06-05,14:17,C0097,Hyderabad,Gachibowli,Green Bowl,Healthy,Delivered,Cash,248.85,24.89,29,11.2,264.16,49,5.6,33,5
+FD00255,2025-04-19,16:47,C0292,Hyderabad,Kukatpally,Dosa Corner,South Indian,Delivered,UPI,805.02,120.75,25,34.21,743.48,48,8.8,19,5
+FD00256,2025-03-30,13:56,C0259,Mumbai,Andheri,Green Bowl,Healthy,Refunded,Cash,166.79,0.0,29,8.34,204.13,43,4.0,16,5
+FD00257,2025-11-22,11:43,C0353,Pune,Hinjawadi,Dosa Corner,South Indian,Delivered,UPI,535.92,53.59,25,24.12,531.45,54,7.1,28,4
+FD00258,2025-05-26,10:24,C0210,Pune,Hinjawadi,Sushi Street,Japanese,Refunded,UPI,771.66,0.0,25,38.58,835.24,60,8.5,17,4
+FD00259,2025-12-16,10:30,C0193,Mumbai,Bandra,Sushi Street,Japanese,Cancelled,Debit Card,788.7,0.0,29,39.44,857.14,77,11.4,35,4
+FD00260,2025-08-24,14:13,C0192,Hyderabad,Kondapur,Wrap & Roll,Fast Food,Cancelled,Debit Card,561.72,84.26,35,23.87,536.33,19,1.1,13,5
+FD00261,2025-06-02,20:06,C0124,Hyderabad,Gachibowli,Dosa Corner,South Indian,Delivered,UPI,940.57,47.03,29,44.68,967.22,70,8.8,30,3
+FD00262,2025-11-04,16:42,C0299,Bengaluru,Whitefield,Cafe Mocha,Cafe,Delivered,Credit Card,160.62,16.06,29,7.23,180.79,47,5.5,23,5
+FD00263,2025-06-25,21:45,C0066,Mumbai,Borivali,Wrap & Roll,Fast Food,Delivered,Debit Card,775.77,38.79,39,36.85,812.83,58,10.2,15,3
+FD00264,2025-10-14,22:58,C0191,Mumbai,Powai,Wrap & Roll,Fast Food,Refunded,Debit Card,212.33,10.62,25,10.09,236.8,44,5.6,19,5
+FD00265,2025-10-27,14:29,C0272,Pune,Baner,Spice Route,Indian,Cancelled,Debit Card,841.78,126.27,39,35.78,790.29,41,6.2,12,5
+FD00266,2025-07-31,10:55,C0042,Mumbai,Bandra,Green Bowl,Healthy,Delivered,Cash,417.56,62.63,35,17.75,407.68,64,10.5,20,3
+FD00267,2025-06-20,20:11,C0223,Bengaluru,Indiranagar,Spice Route,Indian,Cancelled,Cash,506.16,0.0,25,25.31,556.47,54,2.7,34,3
+FD00268,2025-07-26,16:30,C0347,Hyderabad,Gachibowli,Spice Route,Indian,Delivered,UPI,572.36,28.62,19,27.19,589.93,66,10.2,34,3
+FD00269,2025-11-17,21:15,C0267,Mumbai,Powai,Burger Barn,Fast Food,Cancelled,Debit Card,244.43,24.44,39,11.0,269.99,39,2.8,19,4
+FD00270,2025-08-11,20:08,C0109,Bengaluru,HSR Layout,Dosa Corner,South Indian,Delivered,UPI,747.59,0.0,35,37.38,819.97,34,3.5,17,5
+FD00271,2025-10-29,18:10,C0056,Pune,Viman Nagar,Cafe Mocha,Cafe,Refunded,UPI,666.94,0.0,35,33.35,735.29,52,9.5,18,2
+FD00272,2025-01-25,21:07,C0005,Hyderabad,Banjara Hills,Taco Town,Mexican,Refunded,Debit Card,240.11,12.01,35,11.41,274.51,29,3.3,14,5
+FD00273,2025-08-04,20:06,C0102,Chennai,OMR,Burger Barn,Fast Food,Delivered,Credit Card,644.47,0.0,35,32.22,711.69,65,8.9,26,3
+FD00274,2025-05-15,18:12,C0002,Bengaluru,HSR Layout,Burger Barn,Fast Food,Delivered,UPI,269.9,40.48,35,11.47,275.89,78,11.3,32,4
+FD00275,2025-12-10,11:58,C0152,Pune,Wakad,Wrap & Roll,Fast Food,Delivered,Debit Card,540.22,0.0,39,27.01,606.23,76,9.0,33,4
+FD00276,2025-08-26,10:06,C0024,Mumbai,Andheri,Burger Barn,Fast Food,Refunded,UPI,431.77,21.59,35,20.51,465.69,25,2.0,13,5
+FD00277,2025-03-12,20:41,C0234,Mumbai,Powai,Dosa Corner,South Indian,Refunded,Debit Card,864.57,129.69,29,36.74,800.62,36,5.1,12,4
+FD00278,2025-07-17,21:54,C0082,Hyderabad,Banjara Hills,Wrap & Roll,Fast Food,Delivered,UPI,857.76,0.0,19,42.89,919.65,71,9.0,32,5
+FD00279,2025-08-02,19:30,C0250,Delhi,Karol Bagh,Pizza Planet,Italian,Delivered,UPI,635.17,31.76,39,30.17,672.58,72,10.7,31,4
+FD00280,2025-07-30,17:02,C0343,Pune,Viman Nagar,Wrap & Roll,Fast Food,Cancelled,Debit Card,394.53,59.18,49,16.77,401.12,54,7.2,33,5
+FD00281,2025-09-23,18:44,C0314,Chennai,OMR,Wok Express,Chinese,Delivered,UPI,490.61,0.0,35,24.53,550.14,59,8.4,31,5
+FD00282,2025-01-06,20:59,C0026,Mumbai,Borivali,The Biryani Co.,Indian,Delivered,Credit Card,830.02,0.0,19,41.5,890.52,47,3.6,20,5
+FD00283,2025-10-09,20:24,C0053,Hyderabad,Madhapur,Wok Express,Chinese,Delivered,Cash,511.87,76.78,35,21.75,491.84,57,5.9,25,5
+FD00284,2025-07-31,10:35,C0234,Delhi,Dwarka,Wok Express,Chinese,Delivered,Debit Card,781.34,117.2,49,33.21,746.35,62,7.2,26,5
+FD00285,2025-07-06,10:52,C0114,Mumbai,Dadar,Dosa Corner,South Indian,Delivered,UPI,593.72,89.06,39,25.23,568.89,66,8.2,32,5
+FD00286,2025-06-24,15:53,C0210,Chennai,Anna Nagar,Pasta House,Italian,Delivered,UPI,562.81,0.0,19,28.14,609.95,40,2.5,25,5
+FD00287,2025-05-11,19:12,C0064,Mumbai,Andheri,Taco Town,Mexican,Delivered,Cash,314.63,0.0,49,15.73,379.36,58,9.3,13,5
+FD00288,2025-08-23,20:37,C0091,Delhi,Saket,The Biryani Co.,Indian,Delivered,Credit Card,143.51,0.0,39,7.18,189.69,59,6.3,28,4
+FD00289,2025-03-07,11:24,C0151,Chennai,OMR,Sushi Street,Japanese,Delivered,Cash,854.98,128.25,35,36.34,798.07,73,11.1,29,5
+FD00290,2025-03-10,12:26,C0103,Delhi,Lajpat Nagar,Burger Barn,Fast Food,Refunded,Credit Card,822.89,123.43,29,34.97,763.43,73,11.3,33,5
+FD00291,2025-11-16,21:18,C0299,Chennai,Anna Nagar,Wrap & Roll,Fast Food,Cancelled,Cash,247.46,0.0,39,12.37,298.83,64,8.0,32,5
+FD00292,2025-12-12,21:57,C0103,Delhi,Rohini,Taco Town,Mexican,Delivered,Debit Card,794.73,119.21,19,33.78,728.3,32,2.6,22,5
+FD00293,2025-03-24,14:43,C0288,Bengaluru,Whitefield,Spice Route,Indian,Cancelled,Credit Card,699.38,34.97,25,33.22,722.63,29,4.9,11,5
+FD00294,2025-11-28,18:24,C0161,Mumbai,Borivali,Cafe Mocha,Cafe,Delivered,UPI,372.99,0.0,35,18.65,426.64,70,11.5,23,5
+FD00295,2025-01-07,21:16,C0091,Mumbai,Borivali,The Biryani Co.,Indian,Cancelled,UPI,812.29,40.61,39,38.58,849.26,68,7.6,33,4
+FD00296,2025-04-06,12:47,C0003,Delhi,Dwarka,Taco Town,Mexican,Delivered,Debit Card,172.91,8.65,39,8.21,211.47,20,2.8,14,5
+FD00297,2025-08-27,21:59,C0038,Mumbai,Andheri,Pizza Planet,Italian,Refunded,Debit Card,892.19,133.83,19,37.92,815.28,67,10.3,29,5
+FD00298,2025-09-27,13:11,C0340,Delhi,Dwarka,Pasta House,Italian,Delivered,Debit Card,269.09,40.36,39,11.44,279.17,45,4.8,12,5
+FD00299,2025-06-19,15:18,C0319,Mumbai,Borivali,Pasta House,Italian,Delivered,Credit Card,524.63,78.69,49,22.3,517.24,38,8.4,13,5
+FD00300,2025-01-21,20:56,C0192,Bengaluru,HSR Layout,Wok Express,Chinese,Delivered,Cash,452.56,67.88,49,19.23,452.91,57,11.0,10,5
+FD00301,2025-09-07,10:18,C0351,Chennai,Velachery,Dosa Corner,South Indian,Cancelled,Cash,556.25,0.0,25,27.81,609.06,47,1.1,27,5
+FD00302,2025-02-23,13:34,C0020,Chennai,T Nagar,Wrap & Roll,Fast Food,Refunded,UPI,801.57,0.0,49,40.08,890.65,31,1.3,14,5
+FD00303,2025-02-07,10:11,C0061,Bengaluru,Jayanagar,Wok Express,Chinese,Delivered,UPI,605.72,0.0,29,30.29,665.01,46,6.0,22,4
+FD00304,2025-11-25,21:39,C0311,Pune,Wakad,Spice Route,Indian,Cancelled,UPI,707.71,0.0,29,35.39,772.1,38,4.2,13,5
+FD00305,2025-05-25,22:59,C0152,Hyderabad,Banjara Hills,Taco Town,Mexican,Delivered,Credit Card,805.92,0.0,35,40.3,881.22,47,3.4,27,5
+FD00306,2025-06-02,20:56,C0276,Chennai,Anna Nagar,Spice Route,Indian,Delivered,UPI,588.35,88.25,25,25.01,550.11,15,1.1,11,5
+FD00307,2025-06-06,13:47,C0291,Chennai,Anna Nagar,Green Bowl,Healthy,Delivered,UPI,474.25,71.14,25,20.16,448.27,37,3.4,15,3
+FD00308,2025-10-09,17:41,C0183,Delhi,Dwarka,Burger Barn,Fast Food,Delivered,Credit Card,684.07,34.2,19,32.49,701.36,62,7.4,33,5
+FD00309,2025-12-10,20:15,C0291,Pune,Viman Nagar,Sushi Street,Japanese,Delivered,Debit Card,196.55,0.0,29,9.83,235.38,44,4.6,24,3
+FD00310,2025-06-11,16:10,C0246,Pune,Viman Nagar,Green Bowl,Healthy,Delivered,Cash,776.38,77.64,29,34.94,762.68,43,8.5,14,4
+FD00311,2025-08-17,15:49,C0039,Bengaluru,HSR Layout,Pasta House,Italian,Delivered,UPI,228.15,34.22,19,9.7,222.63,59,10.8,14,5
+FD00312,2025-09-17,20:01,C0242,Delhi,Lajpat Nagar,Taco Town,Mexican,Cancelled,Credit Card,763.05,0.0,19,38.15,820.2,57,7.0,18,5
+FD00313,2025-07-07,16:14,C0315,Delhi,Rohini,Pizza Planet,Italian,Delivered,Credit Card,516.41,77.46,19,21.95,479.9,45,6.5,21,5
+FD00314,2025-09-21,12:28,C0250,Mumbai,Bandra,Sushi Street,Japanese,Refunded,Credit Card,908.46,0.0,49,45.42,1002.88,61,11.3,25,2
+FD00315,2025-02-02,14:23,C0267,Mumbai,Andheri,Wrap & Roll,Fast Food,Delivered,Debit Card,307.49,15.37,35,14.61,341.73,73,10.7,24,3
+FD00316,2025-05-15,19:34,C0115,Delhi,Saket,Taco Town,Mexican,Refunded,Cash,669.48,33.47,39,31.8,706.81,44,6.7,12,4
+FD00317,2025-06-30,15:31,C0186,Hyderabad,Kukatpally,Spice Route,Indian,Delivered,UPI,546.49,0.0,35,27.32,608.81,30,1.8,17,3
+FD00318,2025-12-05,13:26,C0125,Bengaluru,Indiranagar,The Biryani Co.,Indian,Cancelled,UPI,686.94,68.69,25,30.91,674.16,47,8.1,15,4
+FD00319,2025-03-07,19:37,C0289,Mumbai,Bandra,Wrap & Roll,Fast Food,Delivered,UPI,555.24,83.29,25,23.6,520.55,42,3.8,15,5
+FD00320,2025-12-05,14:05,C0094,Mumbai,Dadar,Sushi Street,Japanese,Delivered,Debit Card,944.15,94.42,25,42.49,917.22,67,7.6,23,5
+FD00321,2025-03-27,21:43,C0215,Bengaluru,HSR Layout,Sushi Street,Japanese,Delivered,Credit Card,618.38,0.0,35,30.92,684.3,34,2.2,14,4
+FD00322,2025-11-07,11:11,C0309,Hyderabad,Kukatpally,Sushi Street,Japanese,Delivered,UPI,171.62,25.74,39,7.29,192.17,50,6.3,12,3
+FD00323,2025-12-14,20:27,C0357,Delhi,Karol Bagh,Dosa Corner,South Indian,Delivered,UPI,848.61,127.29,35,36.07,792.39,64,6.3,35,5
+FD00324,2025-08-06,12:16,C0004,Hyderabad,Madhapur,Wok Express,Chinese,Delivered,UPI,369.45,55.42,35,15.7,364.73,25,1.1,16,5
+FD00325,2025-09-24,10:24,C0290,Chennai,Velachery,Cafe Mocha,Cafe,Delivered,Debit Card,791.47,79.15,29,35.62,776.94,38,5.7,14,5
+FD00326,2025-11-10,14:43,C0158,Hyderabad,Madhapur,Taco Town,Mexican,Delivered,Debit Card,587.21,88.08,35,24.96,559.09,51,7.2,21,4
+FD00327,2025-12-28,16:47,C0027,Mumbai,Andheri,Cafe Mocha,Cafe,Delivered,Credit Card,326.11,0.0,19,16.31,361.42,49,5.4,26,5
+FD00328,2025-07-19,20:00,C0020,Pune,Hinjawadi,The Biryani Co.,Indian,Delivered,Cash,889.95,89.0,19,40.05,860.0,44,3.4,18,2
+FD00329,2025-07-25,19:41,C0147,Delhi,Rohini,Cafe Mocha,Cafe,Refunded,Credit Card,920.46,0.0,25,46.02,991.48,55,5.8,25,5
+FD00330,2025-01-18,22:38,C0081,Delhi,Lajpat Nagar,Cafe Mocha,Cafe,Delivered,UPI,327.65,0.0,49,16.38,393.03,49,3.6,21,1
+FD00331,2025-05-22,22:25,C0299,Bengaluru,HSR Layout,Taco Town,Mexican,Refunded,Debit Card,614.72,92.21,19,26.13,567.64,51,1.8,32,5
+FD00332,2025-06-27,14:14,C0038,Delhi,Saket,The Biryani Co.,Indian,Delivered,Debit Card,893.07,133.96,19,37.96,816.07,44,5.5,15,3
+FD00333,2025-06-24,11:51,C0235,Delhi,Rohini,Pasta House,Italian,Refunded,Cash,798.65,119.8,29,33.94,741.79,61,11.6,24,5
+FD00334,2025-10-28,10:30,C0181,Pune,Viman Nagar,Wok Express,Chinese,Refunded,UPI,449.97,0.0,49,22.5,521.47,53,9.8,17,4
+FD00335,2025-12-25,14:15,C0350,Bengaluru,Indiranagar,Taco Town,Mexican,Cancelled,Credit Card,685.7,34.29,19,32.57,702.98,37,6.2,15,4
+FD00336,2025-09-13,21:12,C0041,Mumbai,Bandra,Burger Barn,Fast Food,Cancelled,Cash,307.49,0.0,25,15.37,347.86,48,2.7,21,3
+FD00337,2025-11-11,10:48,C0114,Delhi,Dwarka,The Biryani Co.,Indian,Cancelled,Credit Card,440.67,22.03,35,20.93,474.57,58,6.4,18,4
+FD00338,2025-01-28,18:51,C0358,Hyderabad,Banjara Hills,Pasta House,Italian,Refunded,Cash,166.38,8.32,35,7.9,200.96,52,2.9,34,5
+FD00339,2025-06-11,21:00,C0176,Pune,Hinjawadi,Taco Town,Mexican,Cancelled,Debit Card,610.62,30.53,29,29.0,638.09,37,3.1,18,5
+FD00340,2025-04-05,17:27,C0295,Mumbai,Dadar,Cafe Mocha,Cafe,Delivered,Credit Card,749.28,37.46,35,35.59,782.41,47,3.0,24,3
+FD00341,2025-02-21,21:17,C0323,Mumbai,Borivali,Taco Town,Mexican,Refunded,Debit Card,833.61,0.0,25,41.68,900.29,48,6.2,14,3
+FD00342,2025-09-07,14:16,C0231,Delhi,Lajpat Nagar,Spice Route,Indian,Delivered,Debit Card,462.71,0.0,19,23.14,504.85,47,6.2,18,5
+FD00343,2025-05-14,15:23,C0090,Delhi,Lajpat Nagar,Burger Barn,Fast Food,Delivered,Debit Card,418.75,41.88,19,18.84,414.71,78,11.6,31,5
+FD00344,2025-07-01,15:43,C0086,Delhi,Karol Bagh,Cafe Mocha,Cafe,Cancelled,Debit Card,502.01,0.0,35,25.1,562.11,54,6.1,19,5
+FD00345,2025-08-04,20:39,C0228,Delhi,Karol Bagh,Wok Express,Chinese,Delivered,Debit Card,204.08,10.2,25,9.69,228.57,53,8.2,20,4
+FD00346,2025-10-28,18:28,C0041,Hyderabad,Madhapur,Pizza Planet,Italian,Delivered,Credit Card,831.91,0.0,49,41.6,922.51,46,3.8,31,5
+FD00347,2025-03-27,16:06,C0200,Pune,Kothrud,The Biryani Co.,Indian,Cancelled,Debit Card,584.23,0.0,35,29.21,648.44,86,12.0,34,2
+FD00348,2025-04-28,13:47,C0167,Bengaluru,HSR Layout,Wrap & Roll,Fast Food,Delivered,Cash,242.39,36.36,25,10.3,241.33,50,8.3,11,5
+FD00349,2025-08-28,18:59,C0328,Bengaluru,Jayanagar,The Biryani Co.,Indian,Cancelled,Debit Card,249.44,37.42,25,10.6,247.62,57,6.0,29,4
+FD00350,2025-06-27,17:34,C0070,Mumbai,Andheri,The Biryani Co.,Indian,Delivered,Debit Card,389.37,38.94,29,17.52,396.95,22,1.1,19,5
+FD00351,2025-05-27,17:34,C0224,Pune,Baner,The Biryani Co.,Indian,Cancelled,Cash,382.68,38.27,29,17.22,390.63,53,9.8,17,5
+FD00352,2025-05-08,12:45,C0314,Chennai,T Nagar,Taco Town,Mexican,Refunded,Debit Card,318.68,0.0,35,15.93,369.61,46,6.7,17,5
+FD00353,2025-05-26,20:47,C0252,Delhi,Rohini,Taco Town,Mexican,Delivered,Credit Card,292.28,0.0,25,14.61,331.89,30,2.2,19,5
+FD00354,2025-06-14,10:09,C0120,Pune,Wakad,Spice Route,Indian,Delivered,UPI,290.61,0.0,29,14.53,334.14,52,8.9,14,5
+FD00355,2025-03-19,10:31,C0029,Mumbai,Powai,Taco Town,Mexican,Delivered,Debit Card,392.38,39.24,29,17.66,399.8,66,9.7,32,5
+FD00356,2025-07-20,11:34,C0198,Hyderabad,Madhapur,Green Bowl,Healthy,Delivered,Cash,865.52,43.28,35,41.11,898.35,67,11.7,13,5
+FD00357,2025-05-07,21:02,C0022,Mumbai,Dadar,Cafe Mocha,Cafe,Delivered,UPI,764.51,114.68,49,32.49,731.32,62,5.3,25,3
+FD00358,2025-05-10,17:40,C0142,Bengaluru,Whitefield,Dosa Corner,South Indian,Delivered,UPI,858.89,0.0,19,42.94,920.83,55,5.8,30,1
+FD00359,2025-07-22,22:15,C0317,Pune,Kothrud,Sushi Street,Japanese,Cancelled,Debit Card,774.61,77.46,49,34.86,781.01,42,5.1,14,3
+FD00360,2025-11-17,10:03,C0331,Bengaluru,Whitefield,Cafe Mocha,Cafe,Delivered,Debit Card,574.45,0.0,25,28.72,628.17,42,4.5,17,5
+FD00361,2025-08-13,21:12,C0096,Pune,Baner,Dosa Corner,South Indian,Delivered,Debit Card,726.76,36.34,19,34.52,743.94,57,5.8,32,3
+FD00362,2025-06-15,21:29,C0233,Bengaluru,Jayanagar,Pasta House,Italian,Delivered,UPI,269.88,40.48,25,11.47,265.87,66,10.0,19,5
+FD00363,2025-11-23,18:24,C0269,Chennai,Velachery,Spice Route,Indian,Delivered,Cash,641.99,32.1,39,30.49,679.38,53,8.9,20,4
+FD00364,2025-10-10,12:39,C0067,Bengaluru,Koramangala,Taco Town,Mexican,Cancelled,Credit Card,659.13,0.0,19,32.96,711.09,41,1.7,31,5
+FD00365,2025-01-17,13:06,C0037,Hyderabad,Madhapur,Wok Express,Chinese,Delivered,UPI,165.77,16.58,49,7.46,205.65,58,7.9,26,4
+FD00366,2025-04-17,20:31,C0316,Pune,Baner,Wrap & Roll,Fast Food,Delivered,Debit Card,189.17,28.38,49,8.04,217.83,59,9.7,21,2
+FD00367,2025-09-28,10:46,C0292,Pune,Viman Nagar,Wok Express,Chinese,Delivered,Credit Card,905.13,135.77,19,38.47,826.83,51,3.5,33,5
+FD00368,2025-10-13,21:35,C0093,Hyderabad,Gachibowli,Wrap & Roll,Fast Food,Refunded,Cash,607.02,60.7,49,27.32,622.64,67,10.7,23,3
+FD00369,2025-09-16,15:42,C0166,Mumbai,Borivali,Sushi Street,Japanese,Cancelled,Credit Card,498.84,24.94,29,23.7,526.6,55,10.3,20,5
+FD00370,2025-10-16,18:13,C0306,Hyderabad,Kukatpally,Cafe Mocha,Cafe,Delivered,UPI,345.81,34.58,35,15.56,361.79,51,9.0,10,5
+FD00371,2025-09-23,12:56,C0285,Bengaluru,Indiranagar,Burger Barn,Fast Food,Delivered,Credit Card,937.36,0.0,29,46.87,1013.23,73,10.0,34,5
+FD00372,2025-02-18,10:29,C0205,Bengaluru,Whitefield,Pizza Planet,Italian,Delivered,Credit Card,354.64,53.2,25,15.07,341.51,54,9.9,18,3
+FD00373,2025-02-09,21:20,C0029,Hyderabad,Madhapur,The Biryani Co.,Indian,Cancelled,Debit Card,808.82,121.32,19,34.38,740.88,52,4.3,30,2
+FD00374,2025-06-28,16:26,C0269,Pune,Hinjawadi,Cafe Mocha,Cafe,Refunded,UPI,668.75,100.31,19,28.42,615.86,61,8.0,34,2
+FD00375,2025-06-13,18:36,C0047,Mumbai,Powai,Pasta House,Italian,Refunded,Credit Card,705.19,0.0,19,35.26,759.45,87,12.0,33,5
+FD00376,2025-08-10,14:50,C0205,Hyderabad,Madhapur,Pizza Planet,Italian,Refunded,Cash,412.3,41.23,39,18.55,428.62,40,7.0,11,4
+FD00377,2025-12-24,12:48,C0137,Mumbai,Dadar,Pasta House,Italian,Cancelled,Cash,300.47,30.05,49,13.52,332.94,54,7.2,16,4
+FD00378,2025-06-15,20:59,C0013,Delhi,Dwarka,Wok Express,Chinese,Delivered,Debit Card,684.12,68.41,29,30.79,675.5,39,4.5,16,5
+FD00379,2025-03-28,15:39,C0125,Hyderabad,Kukatpally,Pizza Planet,Italian,Refunded,Credit Card,496.78,0.0,25,24.84,546.62,39,2.7,21,5
+FD00380,2025-05-28,10:21,C0268,Chennai,Adyar,Burger Barn,Fast Food,Delivered,Debit Card,504.55,0.0,29,25.23,558.78,62,6.9,33,3
+FD00381,2025-10-08,17:39,C0357,Chennai,Velachery,Cafe Mocha,Cafe,Cancelled,Debit Card,705.99,0.0,35,35.3,776.29,61,6.8,31,3
+FD00382,2025-01-28,17:41,C0119,Pune,Kothrud,Taco Town,Mexican,Delivered,Cash,674.9,33.74,19,32.06,692.22,62,10.5,19,5
+FD00383,2025-09-18,21:06,C0157,Bengaluru,HSR Layout,Sushi Street,Japanese,Cancelled,Debit Card,570.56,0.0,25,28.53,624.09,55,7.2,24,5
+FD00384,2025-09-08,16:47,C0142,Mumbai,Andheri,Dosa Corner,South Indian,Delivered,UPI,694.29,34.71,49,32.98,741.56,62,12.0,17,5
+FD00385,2025-11-17,14:56,C0314,Hyderabad,Gachibowli,Pasta House,Italian,Delivered,Credit Card,908.78,0.0,25,45.44,979.22,61,8.2,22,5
+FD00386,2025-08-02,13:36,C0278,Mumbai,Dadar,Burger Barn,Fast Food,Cancelled,Credit Card,876.89,43.84,35,41.65,909.7,36,3.3,14,3
+FD00387,2025-03-12,14:44,C0163,Chennai,OMR,Pizza Planet,Italian,Cancelled,Credit Card,488.35,0.0,49,24.42,561.77,27,4.5,15,3
+FD00388,2025-01-16,22:20,C0314,Hyderabad,Banjara Hills,Burger Barn,Fast Food,Delivered,Debit Card,498.83,24.94,25,23.69,522.58,26,2.4,13,1
+FD00389,2025-11-07,19:39,C0333,Mumbai,Borivali,Green Bowl,Healthy,Delivered,Debit Card,327.04,0.0,29,16.35,372.39,77,9.6,32,4
+FD00390,2025-04-05,16:31,C0344,Hyderabad,Madhapur,Pizza Planet,Italian,Delivered,Credit Card,296.54,0.0,35,14.83,346.37,70,11.5,18,4
+FD00391,2025-04-15,11:11,C0202,Hyderabad,Kukatpally,The Biryani Co.,Indian,Delivered,UPI,697.17,69.72,25,31.37,683.82,53,9.5,22,5
+FD00392,2025-09-24,11:28,C0026,Hyderabad,Gachibowli,Green Bowl,Healthy,Delivered,Credit Card,560.15,56.02,49,25.21,578.34,47,5.3,27,5
+FD00393,2025-05-30,17:25,C0257,Bengaluru,Koramangala,The Biryani Co.,Indian,Delivered,UPI,274.85,13.74,39,13.06,313.17,68,6.7,32,4
+FD00394,2025-04-03,22:37,C0104,Chennai,OMR,Pizza Planet,Italian,Delivered,Cash,458.38,22.92,35,21.77,492.23,50,6.0,15,5
+FD00395,2025-02-16,14:20,C0262,Chennai,Velachery,Cafe Mocha,Cafe,Refunded,Credit Card,733.94,0.0,19,36.7,789.64,65,8.0,24,5
+FD00396,2025-07-13,18:24,C0158,Pune,Hinjawadi,Dosa Corner,South Indian,Delivered,Debit Card,598.05,0.0,25,29.9,652.95,58,9.5,15,2
+FD00397,2025-08-17,14:40,C0253,Mumbai,Andheri,Pizza Planet,Italian,Delivered,Credit Card,917.95,0.0,39,45.9,1002.85,42,6.0,10,1
+FD00398,2025-04-22,19:42,C0322,Hyderabad,Banjara Hills,Taco Town,Mexican,Delivered,Credit Card,497.92,74.69,39,21.16,483.39,54,10.7,17,4
+FD00399,2025-01-26,12:09,C0092,Pune,Viman Nagar,Spice Route,Indian,Cancelled,Credit Card,257.75,0.0,49,12.89,319.64,53,4.3,29,4
+FD00400,2025-12-11,14:39,C0154,Chennai,OMR,Sushi Street,Japanese,Refunded,Debit Card,777.72,0.0,35,38.89,851.61,52,5.0,28,1
+FD00401,2025-07-08,16:52,C0108,Pune,Baner,Pasta House,Italian,Delivered,UPI,192.59,19.26,25,8.67,207.0,71,10.5,32,3
+FD00402,2025-02-25,19:46,C0270,Chennai,OMR,Wok Express,Chinese,Delivered,Debit Card,531.77,79.77,49,22.6,523.6,61,7.7,23,4
+FD00403,2025-03-08,19:36,C0321,Hyderabad,Kukatpally,Cafe Mocha,Cafe,Cancelled,UPI,651.8,65.18,25,29.33,640.95,54,8.8,17,1
+FD00404,2025-04-17,22:39,C0131,Hyderabad,Banjara Hills,Spice Route,Indian,Delivered,UPI,410.37,61.56,49,17.44,415.25,44,8.0,10,5
+FD00405,2025-06-07,14:32,C0174,Delhi,Rohini,Spice Route,Indian,Delivered,Cash,232.21,11.61,29,11.03,260.63,74,7.3,33,3
+FD00406,2025-08-31,22:02,C0029,Chennai,Velachery,The Biryani Co.,Indian,Delivered,Debit Card,265.86,26.59,39,11.96,290.23,60,9.6,24,4
+FD00407,2025-10-17,21:43,C0016,Bengaluru,Jayanagar,Pasta House,Italian,Delivered,Debit Card,155.16,23.27,49,6.59,187.48,79,11.1,35,3
+FD00408,2025-07-12,20:34,C0140,Mumbai,Borivali,Sushi Street,Japanese,Delivered,Cash,455.55,68.33,19,19.36,425.58,71,10.4,32,5
+FD00409,2025-02-14,17:56,C0048,Mumbai,Powai,The Biryani Co.,Indian,Cancelled,Cash,811.86,40.59,25,38.56,834.83,37,2.9,19,3
+FD00410,2025-09-17,10:51,C0051,Hyderabad,Kukatpally,Pizza Planet,Italian,Cancelled,Credit Card,294.07,29.41,49,13.23,326.89,58,9.5,19,3
+FD00411,2025-04-16,21:02,C0024,Hyderabad,Banjara Hills,Cafe Mocha,Cafe,Delivered,UPI,840.5,0.0,19,42.03,901.53,45,8.6,11,4
+FD00412,2025-09-24,22:42,C0273,Chennai,Anna Nagar,Spice Route,Indian,Delivered,Debit Card,607.82,30.39,49,28.87,655.3,38,3.2,20,4
+FD00413,2025-08-14,20:07,C0146,Bengaluru,Whitefield,Pizza Planet,Italian,Cancelled,Credit Card,361.65,0.0,39,18.08,418.73,36,2.1,26,4
+FD00414,2025-03-29,11:19,C0045,Delhi,Rohini,Pasta House,Italian,Delivered,Cash,499.35,0.0,19,24.97,543.32,44,1.6,31,4
+FD00415,2025-07-20,12:45,C0041,Delhi,Lajpat Nagar,Wrap & Roll,Fast Food,Delivered,Cash,817.3,81.73,39,36.78,811.35,46,4.7,19,5
+FD00416,2025-10-18,12:05,C0133,Chennai,T Nagar,Wok Express,Chinese,Delivered,Debit Card,509.02,50.9,35,22.91,516.03,43,2.6,17,5
+FD00417,2025-07-20,12:44,C0310,Chennai,Anna Nagar,Dosa Corner,South Indian,Delivered,Credit Card,507.16,0.0,19,25.36,551.52,35,4.9,13,5
+FD00418,2025-09-18,11:25,C0318,Chennai,Adyar,Dosa Corner,South Indian,Cancelled,Credit Card,590.48,0.0,29,29.52,649.0,51,5.4,24,4
+FD00419,2025-10-08,12:30,C0040,Hyderabad,Gachibowli,Dosa Corner,South Indian,Delivered,Cash,308.67,46.3,35,13.12,310.49,64,9.7,28,5
+FD00420,2025-02-28,19:38,C0306,Hyderabad,Kondapur,Pasta House,Italian,Delivered,Cash,219.1,21.91,25,9.86,232.05,36,1.8,22,3
+FD00421,2025-06-17,17:41,C0200,Chennai,Adyar,Wok Express,Chinese,Refunded,Cash,316.27,0.0,39,15.81,371.08,50,1.0,35,5
+FD00422,2025-04-11,13:43,C0314,Bengaluru,Koramangala,Sushi Street,Japanese,Refunded,Cash,783.42,39.17,35,37.21,816.46,69,11.9,21,5
+FD00423,2025-03-07,14:03,C0163,Bengaluru,Jayanagar,Spice Route,Indian,Delivered,Cash,140.68,21.1,29,5.98,154.56,61,10.5,19,4
+FD00424,2025-07-27,16:27,C0214,Delhi,Saket,Wrap & Roll,Fast Food,Cancelled,Credit Card,280.46,0.0,25,14.02,319.48,71,10.3,22,4
+FD00425,2025-05-28,20:08,C0213,Mumbai,Andheri,Wok Express,Chinese,Delivered,Cash,665.2,0.0,49,33.26,747.46,60,5.8,31,5
+FD00426,2025-12-23,19:59,C0310,Hyderabad,Kukatpally,Pizza Planet,Italian,Delivered,UPI,508.06,50.81,39,22.86,519.11,47,4.9,22,3
+FD00427,2025-10-23,17:54,C0298,Chennai,Velachery,Cafe Mocha,Cafe,Cancelled,Cash,546.4,54.64,39,24.59,555.35,41,1.4,21,4
+FD00428,2025-12-20,11:09,C0340,Chennai,OMR,Burger Barn,Fast Food,Cancelled,UPI,516.6,0.0,39,25.83,581.43,34,3.7,12,5
+FD00429,2025-12-17,20:34,C0181,Delhi,Rohini,Sushi Street,Japanese,Delivered,Debit Card,182.75,9.14,39,8.68,221.29,58,6.0,25,4
+FD00430,2025-05-29,12:02,C0027,Chennai,OMR,Cafe Mocha,Cafe,Delivered,Debit Card,386.3,57.95,29,16.42,373.77,55,6.2,30,3
+FD00431,2025-11-16,10:18,C0090,Hyderabad,Gachibowli,Pizza Planet,Italian,Delivered,Credit Card,549.53,27.48,29,26.1,577.15,52,4.1,29,3
+FD00432,2025-12-04,17:23,C0305,Mumbai,Powai,Cafe Mocha,Cafe,Delivered,Credit Card,331.32,0.0,39,16.57,386.89,65,11.8,20,5
+FD00433,2025-09-11,22:26,C0027,Hyderabad,Madhapur,Wrap & Roll,Fast Food,Cancelled,Credit Card,496.55,0.0,25,24.83,546.38,78,10.3,33,5
+FD00434,2025-08-26,16:30,C0075,Bengaluru,HSR Layout,Cafe Mocha,Cafe,Delivered,Cash,908.08,136.21,25,38.59,835.46,69,8.8,31,4
+FD00435,2025-01-07,14:59,C0334,Hyderabad,Banjara Hills,Wrap & Roll,Fast Food,Delivered,Debit Card,395.71,59.36,49,16.82,402.17,48,11.1,13,4
+FD00436,2025-06-21,14:17,C0100,Pune,Viman Nagar,Wrap & Roll,Fast Food,Refunded,Debit Card,613.18,61.32,49,27.59,628.45,45,9.1,17,5
+FD00437,2025-12-13,21:11,C0129,Bengaluru,Jayanagar,Spice Route,Indian,Delivered,Credit Card,684.97,0.0,19,34.25,738.22,42,6.8,13,5
+FD00438,2025-01-18,10:39,C0310,Pune,Kothrud,Sushi Street,Japanese,Refunded,Credit Card,671.85,0.0,39,33.59,744.44,45,8.8,13,3
+FD00439,2025-07-12,20:48,C0219,Chennai,OMR,Pizza Planet,Italian,Delivered,Debit Card,865.76,0.0,29,43.29,938.05,64,8.3,24,5
+FD00440,2025-05-12,12:49,C0103,Pune,Viman Nagar,Spice Route,Indian,Delivered,Cash,450.07,22.5,19,21.38,467.95,40,3.0,18,2
+FD00441,2025-04-02,20:31,C0293,Pune,Hinjawadi,Pasta House,Italian,Refunded,Debit Card,762.65,0.0,39,38.13,839.78,55,11.0,13,2
+FD00442,2025-08-17,10:57,C0201,Hyderabad,Madhapur,Wrap & Roll,Fast Food,Delivered,UPI,658.67,0.0,49,32.93,740.6,34,2.7,18,4
+FD00443,2025-09-21,21:49,C0275,Hyderabad,Banjara Hills,Taco Town,Mexican,Delivered,Debit Card,467.17,0.0,39,23.36,529.53,32,5.2,10,3
+FD00444,2025-06-20,20:19,C0149,Hyderabad,Gachibowli,Wrap & Roll,Fast Food,Cancelled,Credit Card,947.58,0.0,29,47.38,1023.96,28,1.9,20,4
+FD00445,2025-04-01,18:02,C0019,Hyderabad,Madhapur,Burger Barn,Fast Food,Refunded,Credit Card,703.66,0.0,49,35.18,787.84,54,6.4,21,3
+FD00446,2025-01-13,21:37,C0231,Mumbai,Dadar,Taco Town,Mexican,Delivered,UPI,191.02,28.65,49,8.12,219.49,52,6.9,25,5
+FD00447,2025-01-19,15:03,C0073,Bengaluru,Indiranagar,Taco Town,Mexican,Refunded,Cash,235.73,35.36,35,10.02,245.39,35,2.6,27,1
+FD00448,2025-12-01,10:30,C0050,Delhi,Dwarka,Green Bowl,Healthy,Delivered,Cash,708.05,0.0,19,35.4,762.45,39,1.5,30,4
+FD00449,2025-11-09,12:53,C0348,Delhi,Dwarka,Wok Express,Chinese,Delivered,Cash,232.49,34.87,39,9.88,246.5,43,9.8,12,5
+FD00450,2025-06-16,11:43,C0073,Delhi,Lajpat Nagar,Pizza Planet,Italian,Cancelled,Cash,400.49,0.0,19,20.02,439.51,43,4.7,15,3
+FD00451,2025-03-28,21:23,C0250,Delhi,Saket,The Biryani Co.,Indian,Delivered,UPI,337.35,50.6,19,14.34,320.09,49,9.7,13,3
+FD00452,2025-01-04,10:11,C0231,Pune,Wakad,Burger Barn,Fast Food,Delivered,Cash,477.14,47.71,49,21.47,499.9,30,2.6,16,4
+FD00453,2025-05-03,12:39,C0099,Chennai,Adyar,Sushi Street,Japanese,Delivered,UPI,285.8,28.58,39,12.86,309.08,69,10.1,30,5
+FD00454,2025-09-29,11:39,C0243,Bengaluru,Jayanagar,Pasta House,Italian,Delivered,Cash,317.61,0.0,29,15.88,362.49,38,2.2,16,3
+FD00455,2025-04-01,12:42,C0027,Pune,Kothrud,Wrap & Roll,Fast Food,Delivered,Credit Card,435.0,0.0,35,21.75,491.75,58,7.8,20,3
+FD00456,2025-03-22,22:01,C0347,Hyderabad,Kukatpally,Wok Express,Chinese,Delivered,Debit Card,197.4,0.0,49,9.87,256.27,57,7.4,28,4
+FD00457,2025-04-28,22:07,C0111,Bengaluru,Whitefield,Wok Express,Chinese,Delivered,Cash,332.07,33.21,25,14.94,338.8,31,1.8,17,4
+FD00458,2025-04-02,16:23,C0031,Mumbai,Dadar,Cafe Mocha,Cafe,Delivered,Debit Card,297.27,14.86,29,14.12,325.53,36,2.4,20,5
+FD00459,2025-03-11,11:54,C0296,Hyderabad,Banjara Hills,Taco Town,Mexican,Delivered,Credit Card,278.67,13.93,25,13.24,302.98,51,2.7,29,5
+FD00460,2025-02-14,16:54,C0127,Delhi,Karol Bagh,Green Bowl,Healthy,Delivered,Debit Card,619.18,61.92,29,27.86,614.12,48,5.7,33,5
+FD00461,2025-08-11,19:14,C0357,Delhi,Saket,Sushi Street,Japanese,Delivered,UPI,867.58,86.76,19,39.04,838.86,57,9.1,25,4
+FD00462,2025-08-20,17:15,C0047,Pune,Wakad,Spice Route,Indian,Delivered,UPI,701.46,70.15,25,31.57,687.88,44,4.3,21,5
+FD00463,2025-09-03,20:19,C0321,Mumbai,Dadar,Sushi Street,Japanese,Delivered,Cash,745.3,0.0,35,37.27,817.57,51,2.5,34,5
+FD00464,2025-12-27,20:00,C0314,Chennai,Adyar,Taco Town,Mexican,Delivered,Credit Card,863.68,43.18,39,41.03,900.53,43,5.7,19,4
+FD00465,2025-12-17,11:39,C0287,Bengaluru,Indiranagar,Pasta House,Italian,Delivered,UPI,905.71,45.29,19,43.02,922.44,44,5.0,22,3
+FD00466,2025-10-15,21:49,C0360,Mumbai,Bandra,Dosa Corner,South Indian,Delivered,Credit Card,333.29,0.0,49,16.66,398.95,74,11.3,33,5
+FD00467,2025-04-26,15:22,C0273,Bengaluru,Jayanagar,Wrap & Roll,Fast Food,Delivered,Debit Card,482.57,0.0,19,24.13,525.7,40,6.0,21,4
+FD00468,2025-08-20,19:23,C0040,Chennai,Adyar,Green Bowl,Healthy,Delivered,UPI,862.44,86.24,19,38.81,834.01,65,10.9,22,4
+FD00469,2025-03-26,14:07,C0178,Chennai,Velachery,The Biryani Co.,Indian,Refunded,Cash,261.9,0.0,39,13.09,313.99,39,4.2,10,3
+FD00470,2025-08-16,21:41,C0331,Pune,Viman Nagar,Green Bowl,Healthy,Refunded,Debit Card,190.99,0.0,39,9.55,239.54,45,5.5,20,4
+FD00471,2025-09-06,19:42,C0148,Chennai,OMR,Pasta House,Italian,Delivered,UPI,500.66,25.03,39,23.78,538.41,59,4.4,35,4
+FD00472,2025-03-17,15:18,C0342,Hyderabad,Madhapur,Sushi Street,Japanese,Delivered,Credit Card,888.55,133.28,29,37.76,822.03,52,10.2,15,5
+FD00473,2025-03-24,13:07,C0191,Pune,Viman Nagar,Sushi Street,Japanese,Delivered,Cash,242.44,12.12,29,11.52,270.84,52,7.2,16,4
+FD00474,2025-10-04,12:34,C0280,Bengaluru,Indiranagar,Spice Route,Indian,Delivered,Debit Card,467.7,46.77,25,21.05,466.98,39,2.7,20,5
+FD00475,2025-11-28,21:18,C0283,Hyderabad,Kondapur,Sushi Street,Japanese,Delivered,UPI,680.18,102.03,49,28.91,656.06,55,8.6,20,3
+FD00476,2025-06-07,10:25,C0143,Delhi,Saket,The Biryani Co.,Indian,Cancelled,Credit Card,429.49,21.47,19,20.4,447.42,39,3.1,30,5
+FD00477,2025-01-12,11:34,C0219,Hyderabad,Gachibowli,Pasta House,Italian,Cancelled,Debit Card,459.48,45.95,29,20.68,463.21,66,6.6,29,4
+FD00478,2025-07-17,15:00,C0213,Bengaluru,Koramangala,Dosa Corner,South Indian,Delivered,Cash,389.55,38.96,39,17.53,407.12,56,9.0,16,4
+FD00479,2025-05-28,12:51,C0172,Chennai,T Nagar,Cafe Mocha,Cafe,Cancelled,UPI,866.11,0.0,39,43.31,948.42,25,2.6,12,5
+FD00480,2025-10-30,22:24,C0071,Pune,Kothrud,Taco Town,Mexican,Delivered,Credit Card,657.43,32.87,35,31.23,690.79,69,6.1,27,5
+FD00481,2025-04-06,16:18,C0135,Delhi,Karol Bagh,Spice Route,Indian,Delivered,Debit Card,806.47,40.32,39,38.31,843.46,55,7.2,25,1
+FD00482,2025-11-24,20:30,C0035,Pune,Viman Nagar,Taco Town,Mexican,Delivered,Debit Card,285.29,0.0,19,14.26,318.55,56,4.0,34,5
+FD00483,2025-10-25,17:36,C0164,Hyderabad,Kondapur,Wrap & Roll,Fast Food,Cancelled,Cash,695.59,0.0,29,34.78,759.37,67,7.3,33,2
+FD00484,2025-12-21,12:22,C0264,Mumbai,Andheri,Burger Barn,Fast Food,Delivered,Credit Card,432.54,21.63,19,20.55,450.46,47,6.8,19,5
+FD00485,2025-11-18,12:48,C0074,Pune,Wakad,Pizza Planet,Italian,Delivered,UPI,580.41,29.02,49,27.57,627.96,53,8.5,18,5
+FD00486,2025-03-12,18:18,C0287,Bengaluru,HSR Layout,Taco Town,Mexican,Delivered,UPI,415.65,0.0,19,20.78,455.43,41,6.5,14,5
+FD00487,2025-08-02,17:58,C0176,Pune,Kothrud,Pizza Planet,Italian,Delivered,Credit Card,887.96,88.8,29,39.96,868.12,61,5.0,32,5
+FD00488,2025-12-30,14:01,C0041,Chennai,Adyar,Green Bowl,Healthy,Delivered,Cash,244.26,0.0,49,12.21,305.47,27,2.4,19,3
+FD00489,2025-12-20,22:50,C0130,Pune,Kothrud,Spice Route,Indian,Delivered,UPI,767.5,76.75,19,34.54,744.29,24,1.4,13,4
+FD00490,2025-02-03,14:42,C0075,Pune,Kothrud,Wok Express,Chinese,Delivered,Debit Card,885.28,0.0,39,44.26,968.54,45,8.4,15,1
+FD00491,2025-10-24,15:22,C0145,Mumbai,Borivali,Cafe Mocha,Cafe,Delivered,Credit Card,636.49,95.47,39,27.05,607.07,54,10.0,13,5
+FD00492,2025-10-03,10:46,C0055,Pune,Hinjawadi,Pasta House,Italian,Refunded,Credit Card,829.55,82.95,29,37.33,812.93,41,3.0,28,5
+FD00493,2025-07-01,16:27,C0021,Mumbai,Borivali,Green Bowl,Healthy,Delivered,UPI,470.14,23.51,19,22.33,487.96,38,6.7,13,4
+FD00494,2025-06-17,17:07,C0220,Hyderabad,Kondapur,The Biryani Co.,Indian,Delivered,Credit Card,626.32,31.32,49,29.75,673.75,48,7.1,17,4
+FD00495,2025-02-05,22:30,C0206,Chennai,Anna Nagar,Pizza Planet,Italian,Delivered,UPI,150.36,15.04,49,6.77,191.09,48,5.8,22,3
+FD00496,2025-03-28,11:23,C0298,Mumbai,Powai,Green Bowl,Healthy,Delivered,Debit Card,621.92,62.19,19,27.99,606.72,58,9.0,23,4
+FD00497,2025-11-26,16:22,C0069,Hyderabad,Kukatpally,Taco Town,Mexican,Delivered,UPI,939.89,140.98,29,39.95,867.86,66,6.0,34,4
+FD00498,2025-02-20,21:03,C0320,Pune,Baner,Wrap & Roll,Fast Food,Cancelled,UPI,161.67,0.0,35,8.08,204.75,59,4.6,31,4
+FD00499,2025-02-09,20:48,C0017,Delhi,Karol Bagh,The Biryani Co.,Indian,Cancelled,Cash,303.56,30.36,35,13.66,321.86,51,7.0,18,1
+FD00500,2025-03-02,16:28,C0085,Bengaluru,HSR Layout,The Biryani Co.,Indian,Cancelled,Cash,512.32,0.0,25,25.62,562.94,67,10.5,31,4
+FD00501,2025-08-09,12:19,C0081,Chennai,T Nagar,The Biryani Co.,Indian,Delivered,UPI,758.85,113.83,49,32.25,726.27,57,7.1,31,5
+FD00502,2025-07-20,14:31,C0188,Delhi,Karol Bagh,Sushi Street,Japanese,Delivered,Debit Card,687.96,34.4,29,32.68,715.24,41,7.5,10,3
+FD00503,2025-10-26,10:48,C0044,Chennai,Anna Nagar,Taco Town,Mexican,Delivered,UPI,218.85,10.94,29,10.4,247.31,36,1.6,21,4
+FD00504,2025-06-06,11:21,C0011,Mumbai,Andheri,Pasta House,Italian,Delivered,Cash,404.15,40.41,49,18.19,430.93,62,6.7,28,4
+FD00505,2025-10-29,10:20,C0174,Hyderabad,Kukatpally,Taco Town,Mexican,Delivered,Credit Card,401.16,0.0,35,20.06,456.22,64,8.4,32,5
+FD00506,2025-11-11,14:23,C0294,Hyderabad,Madhapur,The Biryani Co.,Indian,Delivered,Cash,654.71,0.0,39,32.74,726.45,46,3.9,19,4
+FD00507,2025-04-26,19:47,C0155,Pune,Wakad,Wok Express,Chinese,Cancelled,Debit Card,619.41,30.97,19,29.42,636.86,61,6.8,35,2
+FD00508,2025-08-10,20:34,C0010,Bengaluru,Whitefield,Taco Town,Mexican,Delivered,Credit Card,465.86,69.88,39,19.8,454.78,71,9.4,31,3
+FD00509,2025-10-23,17:13,C0124,Chennai,T Nagar,Burger Barn,Fast Food,Delivered,Credit Card,899.1,134.87,39,38.21,841.44,68,9.0,28,4
+FD00510,2025-12-17,22:19,C0083,Hyderabad,Banjara Hills,Dosa Corner,South Indian,Delivered,Debit Card,836.75,0.0,49,41.84,927.59,46,3.9,23,4
+FD00511,2025-12-18,19:15,C0104,Hyderabad,Madhapur,Wok Express,Chinese,Delivered,Credit Card,261.47,0.0,25,13.07,299.54,58,6.3,24,5
+FD00512,2025-05-20,12:01,C0043,Bengaluru,Koramangala,Wrap & Roll,Fast Food,Delivered,Debit Card,586.07,0.0,49,29.3,664.37,48,1.2,35,5
+FD00513,2025-11-05,14:55,C0341,Pune,Baner,Dosa Corner,South Indian,Refunded,Debit Card,684.05,0.0,35,34.2,753.25,29,3.6,14,3
+FD00514,2025-09-12,11:15,C0217,Delhi,Dwarka,Dosa Corner,South Indian,Delivered,Credit Card,406.72,61.01,49,17.29,412.0,70,9.2,35,4
+FD00515,2025-03-15,11:11,C0350,Mumbai,Powai,The Biryani Co.,Indian,Delivered,Credit Card,470.78,70.62,19,20.01,439.17,56,5.1,27,4
+FD00516,2025-05-23,22:59,C0028,Mumbai,Powai,The Biryani Co.,Indian,Refunded,Credit Card,719.69,35.98,19,34.19,736.9,42,1.4,29,5
+FD00517,2025-05-10,18:24,C0047,Bengaluru,Koramangala,Wrap & Roll,Fast Food,Delivered,Credit Card,238.86,0.0,35,11.94,285.8,42,11.0,10,4
+FD00518,2025-06-02,13:55,C0242,Mumbai,Dadar,Wrap & Roll,Fast Food,Delivered,Cash,396.92,39.69,19,17.86,394.09,61,10.1,12,5
+FD00519,2025-06-20,21:27,C0027,Pune,Hinjawadi,Cafe Mocha,Cafe,Delivered,Credit Card,351.39,0.0,29,17.57,397.96,62,9.0,29,5
+FD00520,2025-11-19,17:50,C0333,Chennai,Velachery,Spice Route,Indian,Cancelled,Credit Card,464.54,23.23,29,22.07,492.38,27,2.2,12,4
+FD00521,2025-11-01,20:26,C0189,Bengaluru,HSR Layout,The Biryani Co.,Indian,Delivered,Credit Card,847.54,0.0,29,42.38,918.92,62,7.5,31,2
+FD00522,2025-07-21,16:53,C0237,Delhi,Saket,Spice Route,Indian,Cancelled,Credit Card,907.97,136.2,49,38.59,859.36,54,3.5,30,2
+FD00523,2025-05-15,21:54,C0270,Mumbai,Andheri,Taco Town,Mexican,Delivered,Cash,640.58,96.09,29,27.22,600.71,60,11.5,12,1
+FD00524,2025-08-21,20:31,C0106,Pune,Hinjawadi,Cafe Mocha,Cafe,Refunded,Credit Card,304.55,15.23,29,14.47,332.79,56,5.2,25,4
+FD00525,2025-05-25,21:43,C0332,Mumbai,Dadar,Pizza Planet,Italian,Delivered,Cash,470.9,0.0,19,23.55,513.45,35,3.6,18,5
+FD00526,2025-02-13,10:30,C0038,Mumbai,Powai,Cafe Mocha,Cafe,Delivered,UPI,462.02,0.0,49,23.1,534.12,60,5.7,32,5
+FD00527,2025-10-13,10:03,C0155,Bengaluru,Whitefield,The Biryani Co.,Indian,Cancelled,Cash,875.66,131.35,49,37.22,830.53,73,9.2,32,5
+FD00528,2025-12-10,15:08,C0163,Delhi,Dwarka,Sushi Street,Japanese,Delivered,Cash,285.29,0.0,39,14.26,338.55,63,10.7,20,3
+FD00529,2025-03-14,14:07,C0136,Bengaluru,Indiranagar,Pizza Planet,Italian,Delivered,Debit Card,544.36,27.22,49,25.86,592.0,50,4.1,23,5
+FD00530,2025-08-12,12:20,C0241,Chennai,T Nagar,Pizza Planet,Italian,Delivered,Debit Card,590.1,59.01,19,26.55,576.64,24,1.6,14,3
+FD00531,2025-03-25,21:29,C0179,Hyderabad,Gachibowli,The Biryani Co.,Indian,Cancelled,UPI,173.04,8.65,49,8.22,221.61,59,6.0,25,3
+FD00532,2025-04-15,14:11,C0214,Mumbai,Borivali,Burger Barn,Fast Food,Cancelled,UPI,596.23,89.43,25,25.34,557.14,46,6.8,10,5
+FD00533,2025-05-07,22:31,C0236,Chennai,Adyar,Dosa Corner,South Indian,Delivered,Cash,161.03,0.0,35,8.05,204.08,75,11.2,28,1
+FD00534,2025-08-21,20:17,C0292,Delhi,Dwarka,Dosa Corner,South Indian,Delivered,Credit Card,925.51,138.83,35,39.33,861.01,82,12.0,33,5
+FD00535,2025-04-19,10:51,C0205,Chennai,Anna Nagar,Dosa Corner,South Indian,Cancelled,UPI,786.5,0.0,39,39.33,864.83,38,2.0,22,5
+FD00536,2025-01-11,13:10,C0159,Hyderabad,Banjara Hills,Burger Barn,Fast Food,Delivered,Credit Card,664.21,0.0,19,33.21,716.42,68,9.8,25,5
+FD00537,2025-07-03,20:06,C0096,Bengaluru,Jayanagar,Green Bowl,Healthy,Delivered,Cash,536.59,53.66,35,24.15,542.08,65,7.6,28,4
+FD00538,2025-11-19,16:05,C0323,Pune,Wakad,Dosa Corner,South Indian,Refunded,UPI,928.35,0.0,49,46.42,1023.77,53,2.7,32,4
+FD00539,2025-05-29,17:27,C0024,Pune,Baner,Burger Barn,Fast Food,Delivered,UPI,260.37,0.0,49,13.02,322.39,47,6.8,17,2
+FD00540,2025-09-19,16:26,C0059,Pune,Baner,Wrap & Roll,Fast Food,Delivered,Cash,723.45,36.17,29,34.36,750.64,45,1.9,28,4
+FD00541,2025-04-02,22:11,C0096,Hyderabad,Gachibowli,Wok Express,Chinese,Cancelled,Credit Card,477.16,23.86,29,22.67,504.97,58,6.0,33,4
+FD00542,2025-04-05,11:47,C0245,Delhi,Rohini,Wrap & Roll,Fast Food,Delivered,Cash,226.13,33.92,19,9.61,220.82,33,2.3,22,3
+FD00543,2025-12-21,16:55,C0065,Chennai,OMR,Cafe Mocha,Cafe,Delivered,Credit Card,534.25,80.14,39,22.71,515.82,65,8.4,32,4
+FD00544,2025-01-08,13:07,C0276,Pune,Hinjawadi,Spice Route,Indian,Delivered,Credit Card,309.48,0.0,49,15.47,373.95,59,10.3,23,5
+FD00545,2025-02-14,14:49,C0300,Hyderabad,Madhapur,The Biryani Co.,Indian,Delivered,Credit Card,481.72,0.0,25,24.09,530.81,75,8.7,33,5
+FD00546,2025-04-14,14:36,C0149,Hyderabad,Gachibowli,Dosa Corner,South Indian,Delivered,UPI,146.38,14.64,35,6.59,173.33,64,7.4,33,5
+FD00547,2025-09-07,16:31,C0332,Delhi,Lajpat Nagar,Cafe Mocha,Cafe,Refunded,Cash,635.31,63.53,25,28.59,625.37,38,6.8,11,2
+FD00548,2025-08-31,11:31,C0119,Delhi,Rohini,The Biryani Co.,Indian,Delivered,Credit Card,704.99,0.0,25,35.25,765.24,54,3.1,33,4
+FD00549,2025-10-28,20:21,C0319,Delhi,Karol Bagh,Pizza Planet,Italian,Refunded,Credit Card,855.37,85.54,35,38.49,843.32,70,9.1,30,5
+FD00550,2025-05-25,21:47,C0253,Pune,Baner,Pizza Planet,Italian,Delivered,Debit Card,280.37,0.0,39,14.02,333.39,44,9.7,13,5
+FD00551,2025-05-01,13:35,C0221,Pune,Kothrud,Dosa Corner,South Indian,Delivered,UPI,853.53,42.68,49,40.54,900.39,56,10.1,15,2
+FD00552,2025-11-13,13:07,C0078,Delhi,Saket,The Biryani Co.,Indian,Delivered,UPI,348.84,17.44,29,16.57,376.97,75,10.7,34,4
+FD00553,2025-12-28,10:59,C0186,Hyderabad,Banjara Hills,Wok Express,Chinese,Delivered,Credit Card,929.47,139.42,39,39.5,868.55,47,1.5,27,5
+FD00554,2025-05-30,21:28,C0104,Delhi,Karol Bagh,Cafe Mocha,Cafe,Delivered,Cash,845.1,0.0,49,42.26,936.36,64,10.0,20,3
+FD00555,2025-08-01,22:49,C0078,Pune,Hinjawadi,The Biryani Co.,Indian,Delivered,Cash,416.47,62.47,25,17.7,396.7,43,5.1,18,5
+FD00556,2025-04-27,12:51,C0265,Hyderabad,Banjara Hills,Taco Town,Mexican,Delivered,UPI,867.43,130.11,49,36.87,823.19,33,5.9,10,5
+FD00557,2025-02-13,15:20,C0339,Hyderabad,Madhapur,Taco Town,Mexican,Refunded,Debit Card,189.79,0.0,49,9.49,248.28,63,10.9,14,5
+FD00558,2025-08-03,16:56,C0076,Chennai,OMR,Burger Barn,Fast Food,Delivered,Cash,724.46,36.22,29,34.41,751.65,63,10.9,18,5
+FD00559,2025-08-17,20:13,C0065,Delhi,Lajpat Nagar,Sushi Street,Japanese,Delivered,Debit Card,668.15,33.41,49,31.74,715.48,53,3.2,34,4
+FD00560,2025-04-20,11:32,C0156,Delhi,Rohini,Pasta House,Italian,Delivered,Cash,415.97,0.0,19,20.8,455.77,67,6.9,35,4
+FD00561,2025-09-16,11:46,C0233,Pune,Viman Nagar,Burger Barn,Fast Food,Delivered,Debit Card,647.86,32.39,19,30.77,665.24,72,8.2,34,5
+FD00562,2025-05-01,22:47,C0294,Delhi,Lajpat Nagar,Cafe Mocha,Cafe,Delivered,Credit Card,864.41,129.66,39,36.74,810.49,47,4.3,21,5
+FD00563,2025-07-13,18:47,C0218,Mumbai,Andheri,Dosa Corner,South Indian,Delivered,Credit Card,558.33,0.0,29,27.92,615.25,26,2.6,13,3
+FD00564,2025-09-01,13:28,C0256,Pune,Viman Nagar,Wrap & Roll,Fast Food,Cancelled,Cash,566.27,84.94,39,24.07,544.4,62,5.3,34,4
+FD00565,2025-08-14,21:59,C0109,Hyderabad,Banjara Hills,Pizza Planet,Italian,Refunded,Cash,256.92,0.0,35,12.85,304.77,38,2.4,24,3
+FD00566,2025-08-31,10:47,C0021,Mumbai,Borivali,Dosa Corner,South Indian,Delivered,Credit Card,886.57,0.0,39,44.33,969.9,20,2.3,13,5
+FD00567,2025-03-02,15:19,C0251,Bengaluru,Koramangala,Burger Barn,Fast Food,Cancelled,UPI,533.6,0.0,25,26.68,585.28,46,1.5,23,4
+FD00568,2025-03-04,18:22,C0311,Pune,Kothrud,Taco Town,Mexican,Delivered,Credit Card,529.75,26.49,39,25.16,567.42,52,9.6,20,4
+FD00569,2025-03-12,18:40,C0024,Hyderabad,Banjara Hills,Wrap & Roll,Fast Food,Cancelled,Cash,503.75,25.19,19,23.93,521.49,57,7.9,31,4
+FD00570,2025-05-23,20:05,C0317,Mumbai,Andheri,Sushi Street,Japanese,Refunded,UPI,650.39,32.52,39,30.89,687.76,54,8.1,13,2
+FD00571,2025-10-19,18:12,C0228,Hyderabad,Kukatpally,Spice Route,Indian,Delivered,UPI,237.43,35.61,25,10.09,236.91,57,9.7,18,5
+FD00572,2025-10-01,19:20,C0163,Hyderabad,Kukatpally,Spice Route,Indian,Delivered,Cash,538.09,0.0,29,26.9,593.99,50,5.6,15,5
+FD00573,2025-05-12,11:07,C0167,Pune,Wakad,Pizza Planet,Italian,Delivered,Credit Card,371.13,0.0,29,18.56,418.69,35,4.4,14,5
+FD00574,2025-01-14,21:03,C0027,Bengaluru,HSR Layout,Wok Express,Chinese,Delivered,Credit Card,399.23,39.92,29,17.97,406.28,68,11.4,22,5
+FD00575,2025-05-03,22:38,C0209,Delhi,Saket,The Biryani Co.,Indian,Delivered,Credit Card,551.98,82.8,35,23.46,527.64,28,1.7,18,4
+FD00576,2025-01-10,14:35,C0257,Delhi,Dwarka,Green Bowl,Healthy,Cancelled,Credit Card,758.01,0.0,29,37.9,824.91,52,5.9,23,5
+FD00577,2025-03-14,15:34,C0086,Mumbai,Bandra,Pasta House,Italian,Delivered,UPI,911.62,136.74,35,38.74,848.62,56,9.9,10,5
+FD00578,2025-01-31,17:17,C0083,Delhi,Rohini,Wrap & Roll,Fast Food,Delivered,UPI,447.92,22.4,49,21.28,495.8,67,10.2,28,4
+FD00579,2025-06-03,11:25,C0326,Chennai,Adyar,Pizza Planet,Italian,Delivered,Debit Card,727.31,36.37,35,34.55,760.49,62,6.6,29,5
+FD00580,2025-12-29,17:17,C0312,Mumbai,Powai,Dosa Corner,South Indian,Delivered,Cash,310.61,46.59,29,13.2,306.22,40,2.5,32,5
+FD00581,2025-01-03,10:43,C0344,Mumbai,Dadar,Pasta House,Italian,Cancelled,Cash,865.17,86.52,35,38.93,852.58,50,9.7,12,1
+FD00582,2025-12-11,11:22,C0114,Hyderabad,Kukatpally,Dosa Corner,South Indian,Delivered,UPI,453.27,0.0,19,22.66,494.93,63,11.3,21,4
+FD00583,2025-05-24,20:58,C0144,Chennai,Anna Nagar,Green Bowl,Healthy,Delivered,Cash,212.87,31.93,49,9.05,238.99,72,8.9,35,4
+FD00584,2025-12-27,21:38,C0100,Mumbai,Andheri,Green Bowl,Healthy,Delivered,Credit Card,937.25,93.73,19,42.18,904.7,63,6.5,28,3
+FD00585,2025-02-03,19:08,C0355,Chennai,Adyar,Pizza Planet,Italian,Cancelled,Debit Card,350.3,52.55,25,14.89,337.64,74,9.6,33,5
+FD00586,2025-12-15,18:56,C0239,Hyderabad,Gachibowli,Taco Town,Mexican,Delivered,Cash,659.18,0.0,29,32.96,721.14,52,4.0,23,5
+FD00587,2025-07-05,18:48,C0013,Pune,Hinjawadi,Spice Route,Indian,Delivered,Credit Card,365.13,36.51,39,16.43,384.05,34,1.1,20,5
+FD00588,2025-12-20,16:04,C0013,Mumbai,Bandra,Pizza Planet,Italian,Refunded,Debit Card,406.67,0.0,49,20.33,476.0,29,1.3,13,4
+FD00589,2025-05-09,13:06,C0297,Hyderabad,Madhapur,Dosa Corner,South Indian,Delivered,UPI,814.34,40.72,39,38.68,851.3,44,9.5,12,5
+FD00590,2025-02-13,10:58,C0321,Pune,Baner,Dosa Corner,South Indian,Delivered,Cash,860.97,0.0,25,43.05,929.02,57,5.9,35,4
+FD00591,2025-02-03,11:43,C0006,Pune,Wakad,Spice Route,Indian,Delivered,Cash,378.88,37.89,35,17.05,393.04,68,9.3,29,5
+FD00592,2025-07-16,17:50,C0007,Hyderabad,Kukatpally,Sushi Street,Japanese,Cancelled,UPI,222.04,0.0,35,11.1,268.14,59,7.5,20,3
+FD00593,2025-10-31,22:53,C0031,Mumbai,Borivali,Pizza Planet,Italian,Delivered,Credit Card,656.26,32.81,29,31.17,683.62,58,9.0,25,5
+FD00594,2025-06-09,19:27,C0189,Delhi,Rohini,Burger Barn,Fast Food,Delivered,UPI,612.77,91.92,25,26.04,571.89,49,4.4,25,4
+FD00595,2025-09-23,19:42,C0175,Chennai,Velachery,Spice Route,Indian,Delivered,Credit Card,332.28,49.84,19,14.12,315.56,44,3.1,21,5
+FD00596,2025-12-08,17:44,C0054,Chennai,T Nagar,Sushi Street,Japanese,Delivered,Cash,700.86,105.13,39,29.79,664.52,62,4.3,29,4
+FD00597,2025-01-22,17:14,C0106,Pune,Hinjawadi,Cafe Mocha,Cafe,Delivered,Cash,326.52,48.98,25,13.88,316.42,67,9.1,25,5
+FD00598,2025-04-05,10:23,C0185,Pune,Kothrud,Dosa Corner,South Indian,Delivered,UPI,164.31,0.0,25,8.22,197.53,42,3.1,24,5
+FD00599,2025-01-16,13:12,C0011,Bengaluru,Whitefield,Green Bowl,Healthy,Cancelled,Credit Card,857.16,0.0,29,42.86,929.02,46,3.0,17,5
+FD00600,2025-07-14,20:50,C0320,Pune,Viman Nagar,Green Bowl,Healthy,Delivered,Cash,387.11,0.0,29,19.36,435.47,51,2.9,31,5
+FD00601,2025-12-31,11:07,C0316,Mumbai,Bandra,Green Bowl,Healthy,Delivered,Credit Card,295.26,29.53,49,13.29,328.02,57,7.6,20,2
+FD00602,2025-10-02,14:50,C0042,Mumbai,Powai,Green Bowl,Healthy,Cancelled,Cash,183.14,9.16,25,8.7,207.68,70,10.7,28,3
+FD00603,2025-12-06,19:04,C0254,Mumbai,Borivali,Taco Town,Mexican,Delivered,Cash,748.56,112.28,29,31.81,697.09,52,6.1,26,5
+FD00604,2025-05-18,19:25,C0194,Chennai,OMR,Wrap & Roll,Fast Food,Delivered,Credit Card,169.65,0.0,25,8.48,203.13,48,5.4,17,4
+FD00605,2025-07-11,14:35,C0222,Pune,Hinjawadi,Wok Express,Chinese,Delivered,Cash,378.99,56.85,29,16.11,367.25,38,1.5,28,4
+FD00606,2025-07-08,22:31,C0151,Bengaluru,Koramangala,Taco Town,Mexican,Delivered,UPI,160.02,16.0,25,7.2,176.22,45,1.8,30,5
+FD00607,2025-05-22,13:06,C0141,Pune,Kothrud,Dosa Corner,South Indian,Delivered,Credit Card,171.01,0.0,29,8.55,208.56,52,4.6,31,5
+FD00608,2025-12-28,19:08,C0297,Chennai,OMR,Burger Barn,Fast Food,Delivered,UPI,146.91,7.35,29,6.98,175.54,90,12.0,35,5
+FD00609,2025-08-30,20:32,C0175,Mumbai,Dadar,Green Bowl,Healthy,Delivered,UPI,323.81,0.0,35,16.19,375.0,53,7.5,26,5
+FD00610,2025-06-10,13:27,C0005,Chennai,T Nagar,Green Bowl,Healthy,Delivered,Cash,495.33,74.3,19,21.05,461.08,44,7.4,14,3
+FD00611,2025-12-04,15:21,C0079,Mumbai,Dadar,Taco Town,Mexican,Cancelled,Debit Card,695.47,69.55,49,31.3,706.22,51,4.6,19,5
+FD00612,2025-10-18,20:51,C0056,Delhi,Lajpat Nagar,Sushi Street,Japanese,Delivered,Debit Card,842.23,84.22,25,37.9,820.91,44,6.9,12,3
+FD00613,2025-10-19,17:40,C0198,Bengaluru,Indiranagar,Pizza Planet,Italian,Delivered,Debit Card,224.49,33.67,25,9.54,225.36,68,7.6,32,5
+FD00614,2025-04-16,13:18,C0201,Chennai,OMR,Wok Express,Chinese,Delivered,Credit Card,508.28,25.41,39,24.14,546.01,39,4.6,15,5
+FD00615,2025-02-26,12:34,C0159,Hyderabad,Banjara Hills,Cafe Mocha,Cafe,Delivered,Credit Card,195.7,0.0,25,9.79,230.49,45,5.8,19,5
+FD00616,2025-09-15,21:43,C0169,Hyderabad,Kondapur,Green Bowl,Healthy,Delivered,Cash,146.03,0.0,35,7.3,188.33,50,7.7,22,4
+FD00617,2025-08-24,17:36,C0213,Pune,Kothrud,Burger Barn,Fast Food,Refunded,Credit Card,663.5,66.35,29,29.86,656.01,64,9.7,32,5
+FD00618,2025-04-02,19:46,C0123,Hyderabad,Banjara Hills,Taco Town,Mexican,Cancelled,Credit Card,877.77,0.0,49,43.89,970.66,45,5.3,13,5
+FD00619,2025-05-21,20:34,C0167,Bengaluru,Indiranagar,Cafe Mocha,Cafe,Delivered,Cash,728.5,0.0,35,36.43,799.93,67,7.1,34,3
+FD00620,2025-08-19,12:16,C0205,Mumbai,Borivali,Spice Route,Indian,Refunded,Credit Card,514.36,0.0,49,25.72,589.08,69,9.2,31,4
+FD00621,2025-07-23,10:00,C0225,Bengaluru,Indiranagar,Cafe Mocha,Cafe,Refunded,Credit Card,882.88,44.14,49,41.94,929.68,59,6.3,24,4
+FD00622,2025-08-30,14:53,C0344,Mumbai,Bandra,Spice Route,Indian,Delivered,UPI,631.66,0.0,29,31.58,692.24,67,9.2,27,3
+FD00623,2025-12-13,14:09,C0340,Hyderabad,Kondapur,Pizza Planet,Italian,Cancelled,UPI,315.5,0.0,49,15.78,380.28,50,5.9,16,5
+FD00624,2025-07-19,21:19,C0009,Hyderabad,Gachibowli,Sushi Street,Japanese,Delivered,Cash,143.78,14.38,25,6.47,160.87,66,11.0,21,3
+FD00625,2025-01-15,10:21,C0288,Mumbai,Andheri,Green Bowl,Healthy,Delivered,Credit Card,916.58,0.0,49,45.83,1011.41,49,2.8,33,4
+FD00626,2025-11-16,13:59,C0162,Delhi,Karol Bagh,Taco Town,Mexican,Delivered,UPI,237.85,0.0,19,11.89,268.74,40,2.9,20,4
+FD00627,2025-07-19,13:29,C0053,Mumbai,Andheri,Wrap & Roll,Fast Food,Delivered,Credit Card,800.22,120.03,29,34.01,743.2,47,10.7,12,4
+FD00628,2025-05-09,11:38,C0342,Bengaluru,HSR Layout,Wrap & Roll,Fast Food,Delivered,Cash,888.89,0.0,29,44.44,962.33,73,9.4,30,5
+FD00629,2025-02-04,15:01,C0159,Delhi,Lajpat Nagar,The Biryani Co.,Indian,Cancelled,Credit Card,449.72,0.0,39,22.49,511.21,78,11.9,32,5
+FD00630,2025-08-08,22:15,C0122,Delhi,Dwarka,Spice Route,Indian,Delivered,Cash,251.42,25.14,29,11.31,266.59,46,5.1,14,5
+FD00631,2025-06-18,12:17,C0277,Bengaluru,Indiranagar,Pasta House,Italian,Delivered,UPI,781.34,78.13,49,35.16,787.37,50,1.3,34,4
+FD00632,2025-12-07,13:51,C0252,Chennai,Velachery,Sushi Street,Japanese,Delivered,UPI,846.89,127.03,29,35.99,784.85,54,7.9,24,2
+FD00633,2025-04-09,10:40,C0102,Mumbai,Bandra,Pizza Planet,Italian,Delivered,Credit Card,214.33,32.15,39,9.11,230.29,42,6.6,17,3
+FD00634,2025-08-06,12:38,C0194,Mumbai,Powai,Burger Barn,Fast Food,Delivered,Credit Card,606.9,0.0,29,30.34,666.24,59,11.5,12,4
+FD00635,2025-08-30,17:27,C0305,Delhi,Lajpat Nagar,Cafe Mocha,Cafe,Delivered,Credit Card,491.08,0.0,35,24.55,550.63,65,5.2,34,5
+FD00636,2025-10-11,21:11,C0241,Bengaluru,HSR Layout,The Biryani Co.,Indian,Cancelled,Credit Card,387.74,19.39,35,18.42,421.77,51,6.3,29,4
+FD00637,2025-03-21,13:00,C0302,Pune,Wakad,Cafe Mocha,Cafe,Delivered,UPI,727.53,72.75,35,32.74,722.52,63,11.7,22,5
+FD00638,2025-07-29,10:58,C0353,Pune,Baner,Sushi Street,Japanese,Refunded,Debit Card,271.51,27.15,29,12.22,285.58,55,6.6,21,4
+FD00639,2025-12-23,10:41,C0310,Hyderabad,Banjara Hills,Cafe Mocha,Cafe,Delivered,Cash,339.9,33.99,19,15.3,340.21,74,8.8,30,3
+FD00640,2025-12-15,12:16,C0197,Mumbai,Borivali,Sushi Street,Japanese,Delivered,Cash,910.94,0.0,19,45.55,975.49,51,2.0,34,5
+FD00641,2025-12-28,19:57,C0158,Pune,Wakad,Green Bowl,Healthy,Delivered,Cash,849.56,0.0,35,42.48,927.04,62,4.3,32,4
+FD00642,2025-02-15,11:40,C0252,Delhi,Rohini,Pizza Planet,Italian,Delivered,UPI,357.91,0.0,49,17.9,424.81,54,4.4,32,5
+FD00643,2025-02-19,11:49,C0258,Chennai,T Nagar,Pasta House,Italian,Delivered,UPI,477.64,23.88,49,22.69,525.45,35,2.9,15,4
+FD00644,2025-08-19,19:52,C0056,Mumbai,Bandra,Green Bowl,Healthy,Delivered,Credit Card,187.78,0.0,25,9.39,222.17,53,5.8,23,5
+FD00645,2025-02-10,14:05,C0004,Hyderabad,Gachibowli,Burger Barn,Fast Food,Delivered,UPI,192.05,0.0,39,9.6,240.65,54,6.3,25,4
+FD00646,2025-02-19,13:33,C0190,Pune,Baner,Sushi Street,Japanese,Delivered,Debit Card,561.26,28.06,35,26.66,594.86,57,4.7,34,4
+FD00647,2025-06-11,13:23,C0072,Chennai,T Nagar,Taco Town,Mexican,Delivered,UPI,634.76,31.74,29,30.15,662.17,35,6.0,10,5
+FD00648,2025-11-05,11:55,C0264,Delhi,Rohini,Cafe Mocha,Cafe,Delivered,Cash,748.67,0.0,29,37.43,815.1,57,8.5,29,5
+FD00649,2025-12-05,13:00,C0042,Chennai,Anna Nagar,Spice Route,Indian,Delivered,Debit Card,653.36,0.0,49,32.67,735.03,55,5.9,31,5
+FD00650,2025-08-08,17:42,C0259,Chennai,Adyar,Cafe Mocha,Cafe,Refunded,UPI,451.74,67.76,25,19.2,428.18,53,10.6,14,5
+FD00651,2025-03-07,17:50,C0338,Pune,Viman Nagar,Wrap & Roll,Fast Food,Delivered,UPI,947.01,94.7,25,42.62,919.93,38,6.3,13,3
+FD00652,2025-02-24,16:45,C0344,Pune,Hinjawadi,Dosa Corner,South Indian,Refunded,UPI,871.15,43.56,25,41.38,893.97,52,8.3,18,5
+FD00653,2025-12-07,12:59,C0196,Delhi,Karol Bagh,Wok Express,Chinese,Cancelled,Cash,784.39,39.22,25,37.26,807.43,82,11.2,34,5
+FD00654,2025-04-30,13:16,C0189,Pune,Viman Nagar,Wok Express,Chinese,Cancelled,Credit Card,230.22,11.51,49,10.94,278.65,55,9.2,16,3
+FD00655,2025-06-10,16:36,C0267,Chennai,Adyar,Burger Barn,Fast Food,Delivered,Credit Card,190.13,28.52,25,8.08,194.69,42,4.5,23,5
+FD00656,2025-02-24,16:00,C0075,Delhi,Karol Bagh,Dosa Corner,South Indian,Delivered,UPI,257.21,12.86,25,12.22,281.57,65,6.0,31,5
+FD00657,2025-11-03,15:19,C0171,Delhi,Dwarka,Burger Barn,Fast Food,Refunded,Credit Card,947.45,142.12,35,40.27,880.6,44,6.4,16,5
+FD00658,2025-04-18,21:59,C0173,Mumbai,Andheri,Pizza Planet,Italian,Refunded,Cash,833.99,83.4,29,37.53,817.12,56,11.9,15,5
+FD00659,2025-12-14,17:22,C0298,Hyderabad,Banjara Hills,Wok Express,Chinese,Refunded,UPI,567.55,28.38,29,26.96,595.13,50,8.7,16,4
+FD00660,2025-12-30,14:29,C0334,Chennai,Velachery,Sushi Street,Japanese,Delivered,UPI,251.42,25.14,29,11.31,266.59,36,3.4,16,5
+FD00661,2025-07-05,21:54,C0092,Delhi,Dwarka,Wrap & Roll,Fast Food,Delivered,UPI,776.25,0.0,35,38.81,850.06,74,10.3,31,5
+FD00662,2025-03-02,18:41,C0353,Bengaluru,Jayanagar,Taco Town,Mexican,Delivered,Credit Card,925.48,92.55,25,41.65,899.58,33,3.6,13,4
+FD00663,2025-12-01,21:24,C0329,Chennai,Adyar,The Biryani Co.,Indian,Refunded,Credit Card,840.57,84.06,29,37.83,823.34,60,5.9,30,3
+FD00664,2025-01-12,19:36,C0223,Delhi,Karol Bagh,Burger Barn,Fast Food,Delivered,Debit Card,701.92,0.0,39,35.1,776.02,51,6.3,22,5
+FD00665,2025-10-20,12:06,C0251,Bengaluru,Indiranagar,Cafe Mocha,Cafe,Delivered,UPI,876.19,131.43,25,37.24,807.0,40,1.2,32,5
+FD00666,2025-09-23,19:34,C0161,Chennai,Adyar,Green Bowl,Healthy,Cancelled,UPI,922.2,0.0,25,46.11,993.31,49,3.0,32,5
+FD00667,2025-01-21,12:36,C0337,Mumbai,Bandra,Wok Express,Chinese,Delivered,UPI,595.62,0.0,19,29.78,644.4,52,4.3,26,5
+FD00668,2025-05-08,14:02,C0181,Delhi,Rohini,Wrap & Roll,Fast Food,Delivered,Credit Card,572.62,0.0,39,28.63,640.25,55,4.4,32,5
+FD00669,2025-12-19,11:42,C0217,Pune,Hinjawadi,Spice Route,Indian,Delivered,UPI,292.34,14.62,25,13.89,316.61,57,7.1,29,5
+FD00670,2025-10-09,14:16,C0323,Hyderabad,Madhapur,Taco Town,Mexican,Delivered,Debit Card,509.41,25.47,49,24.2,557.14,48,2.6,32,3
+FD00671,2025-11-21,21:41,C0310,Mumbai,Powai,Sushi Street,Japanese,Delivered,Credit Card,672.43,100.86,39,28.58,639.15,59,10.0,23,4
+FD00672,2025-02-09,14:07,C0140,Delhi,Dwarka,Wrap & Roll,Fast Food,Refunded,Credit Card,584.18,0.0,29,29.21,642.39,45,5.0,12,4
+FD00673,2025-04-26,14:00,C0271,Pune,Baner,Green Bowl,Healthy,Delivered,Debit Card,446.69,0.0,19,22.33,488.02,60,9.0,26,4
+FD00674,2025-12-25,19:55,C0348,Bengaluru,Jayanagar,Burger Barn,Fast Food,Delivered,Cash,632.05,0.0,25,31.6,688.65,69,5.3,34,4
+FD00675,2025-09-02,19:08,C0190,Bengaluru,Indiranagar,Wrap & Roll,Fast Food,Delivered,Credit Card,555.99,0.0,49,27.8,632.79,39,5.2,14,5
+FD00676,2025-12-14,19:26,C0118,Chennai,T Nagar,Pizza Planet,Italian,Cancelled,Debit Card,495.56,24.78,35,23.54,529.32,39,4.0,19,4
+FD00677,2025-11-22,11:19,C0253,Hyderabad,Kondapur,Wok Express,Chinese,Delivered,UPI,654.09,0.0,49,32.7,735.79,38,2.8,12,5
+FD00678,2025-08-06,20:32,C0004,Chennai,Velachery,The Biryani Co.,Indian,Delivered,Cash,543.22,81.48,49,23.09,533.83,39,1.2,22,3
+FD00679,2025-12-26,18:47,C0269,Bengaluru,Whitefield,Cafe Mocha,Cafe,Cancelled,Credit Card,675.55,101.33,49,28.71,651.93,51,7.7,11,5
+FD00680,2025-03-31,11:23,C0348,Mumbai,Borivali,Dosa Corner,South Indian,Delivered,Credit Card,911.51,91.15,35,41.02,896.38,39,5.1,15,3
+FD00681,2025-10-04,22:54,C0330,Pune,Viman Nagar,Burger Barn,Fast Food,Delivered,UPI,531.33,26.57,25,25.24,555.0,58,7.9,33,5
+FD00682,2025-08-26,19:54,C0096,Hyderabad,Gachibowli,Dosa Corner,South Indian,Delivered,Cash,144.77,14.48,29,6.51,165.8,45,2.2,21,4
+FD00683,2025-07-01,10:06,C0241,Hyderabad,Banjara Hills,Green Bowl,Healthy,Delivered,Cash,208.64,31.3,25,8.87,211.21,65,11.0,13,4
+FD00684,2025-07-11,14:23,C0223,Hyderabad,Madhapur,Pasta House,Italian,Refunded,UPI,797.35,0.0,35,39.87,872.22,43,2.8,24,4
+FD00685,2025-07-03,21:12,C0341,Pune,Hinjawadi,Burger Barn,Fast Food,Refunded,Debit Card,172.61,17.26,35,7.77,198.12,64,10.9,20,4
+FD00686,2025-03-02,16:31,C0200,Delhi,Karol Bagh,Wrap & Roll,Fast Food,Cancelled,Credit Card,718.6,35.93,35,34.13,751.8,79,11.2,33,5
+FD00687,2025-02-26,11:50,C0223,Pune,Hinjawadi,Pizza Planet,Italian,Delivered,Cash,418.74,0.0,49,20.94,488.68,39,8.5,11,5
+FD00688,2025-05-29,14:31,C0359,Pune,Baner,Green Bowl,Healthy,Delivered,Credit Card,640.27,96.04,25,27.21,596.44,68,9.4,18,5
+FD00689,2025-12-08,16:12,C0141,Hyderabad,Gachibowli,Cafe Mocha,Cafe,Delivered,Credit Card,731.67,109.75,25,31.1,678.02,63,7.9,28,4
+FD00690,2025-03-16,16:01,C0114,Delhi,Saket,Wok Express,Chinese,Cancelled,Debit Card,840.12,84.01,35,37.81,828.92,57,8.7,19,5
+FD00691,2025-08-07,17:03,C0094,Delhi,Karol Bagh,Wrap & Roll,Fast Food,Delivered,UPI,181.84,0.0,29,9.09,219.93,61,11.4,18,5
+FD00692,2025-01-01,10:42,C0187,Chennai,Anna Nagar,Green Bowl,Healthy,Delivered,Debit Card,371.11,18.56,39,17.63,409.18,38,3.0,23,5
+FD00693,2025-06-05,11:06,C0122,Chennai,Adyar,Wrap & Roll,Fast Food,Delivered,Debit Card,586.93,0.0,29,29.35,645.28,72,9.9,33,5
+FD00694,2025-04-18,19:24,C0098,Pune,Kothrud,Pizza Planet,Italian,Delivered,Credit Card,649.94,97.49,19,27.62,599.07,66,11.7,28,5
+FD00695,2025-12-27,17:59,C0282,Pune,Kothrud,Pasta House,Italian,Delivered,Debit Card,641.4,32.07,49,30.47,688.8,53,3.2,34,3
+FD00696,2025-10-14,15:57,C0012,Bengaluru,HSR Layout,Wrap & Roll,Fast Food,Delivered,Credit Card,721.03,72.1,19,32.45,700.38,52,6.8,23,5
+FD00697,2025-11-03,14:44,C0039,Mumbai,Powai,Spice Route,Indian,Delivered,Credit Card,914.2,0.0,49,45.71,1008.91,67,10.0,33,5
+FD00698,2025-08-13,22:32,C0357,Hyderabad,Kukatpally,Taco Town,Mexican,Delivered,UPI,464.69,23.23,25,22.07,488.53,29,2.8,10,4
+FD00699,2025-09-20,17:32,C0021,Chennai,OMR,Burger Barn,Fast Food,Refunded,Credit Card,385.76,0.0,29,19.29,434.05,50,7.1,18,4
+FD00700,2025-05-23,12:17,C0043,Pune,Hinjawadi,Green Bowl,Healthy,Delivered,Debit Card,573.02,0.0,49,28.65,650.67,64,7.7,30,4
+FD00701,2025-03-10,16:57,C0299,Delhi,Rohini,Dosa Corner,South Indian,Delivered,UPI,938.06,0.0,29,46.9,1013.96,84,11.6,33,5
+FD00702,2025-12-19,16:41,C0203,Bengaluru,Jayanagar,Pasta House,Italian,Delivered,Credit Card,306.99,30.7,25,13.81,315.1,50,3.2,18,5
+FD00703,2025-08-17,13:46,C0093,Chennai,T Nagar,Dosa Corner,South Indian,Delivered,Debit Card,260.15,26.02,19,11.71,264.84,45,6.1,15,5
+FD00704,2025-01-11,14:10,C0207,Mumbai,Dadar,Wrap & Roll,Fast Food,Delivered,UPI,632.34,0.0,25,31.62,688.96,41,3.7,23,5
+FD00705,2025-09-27,12:46,C0138,Pune,Wakad,Wok Express,Chinese,Delivered,Credit Card,446.08,0.0,19,22.3,487.38,77,10.1,34,5
+FD00706,2025-11-18,19:00,C0228,Pune,Kothrud,Pasta House,Italian,Delivered,Credit Card,736.27,36.81,49,34.97,783.43,32,2.5,16,5
+FD00707,2025-06-07,15:30,C0213,Mumbai,Bandra,Spice Route,Indian,Cancelled,Credit Card,580.26,29.01,49,27.56,627.81,33,1.2,13,3
+FD00708,2025-01-01,13:01,C0058,Mumbai,Dadar,Taco Town,Mexican,Refunded,Cash,259.37,12.97,25,12.32,283.72,60,8.6,22,5
+FD00709,2025-03-28,11:14,C0308,Pune,Viman Nagar,Dosa Corner,South Indian,Delivered,Credit Card,201.79,10.09,19,9.58,220.28,52,10.9,12,5
+FD00710,2025-12-14,16:09,C0040,Chennai,Anna Nagar,Sushi Street,Japanese,Delivered,UPI,802.23,40.11,19,38.11,819.23,58,8.3,25,5
+FD00711,2025-03-18,22:41,C0066,Mumbai,Powai,Pizza Planet,Italian,Delivered,Credit Card,456.39,45.64,19,20.54,450.29,55,5.7,28,4
+FD00712,2025-07-17,15:20,C0126,Hyderabad,Banjara Hills,The Biryani Co.,Indian,Refunded,Cash,701.67,70.17,39,31.58,702.08,35,2.5,20,5
+FD00713,2025-08-03,18:31,C0113,Delhi,Lajpat Nagar,The Biryani Co.,Indian,Delivered,UPI,571.3,0.0,35,28.56,634.86,56,8.9,28,5
+FD00714,2025-05-01,15:00,C0072,Mumbai,Andheri,Dosa Corner,South Indian,Delivered,Debit Card,592.28,0.0,19,29.61,640.89,45,5.0,21,5
+FD00715,2025-08-24,12:53,C0357,Delhi,Karol Bagh,Green Bowl,Healthy,Refunded,Cash,310.7,0.0,19,15.54,345.24,30,2.3,14,5
+FD00716,2025-07-10,10:44,C0040,Pune,Wakad,Wok Express,Chinese,Delivered,UPI,526.23,78.93,25,22.37,494.67,36,5.0,14,2
+FD00717,2025-10-19,16:09,C0147,Mumbai,Dadar,Cafe Mocha,Cafe,Delivered,UPI,253.49,38.02,49,10.77,275.24,47,5.5,25,5
+FD00718,2025-03-21,10:56,C0233,Chennai,Adyar,Sushi Street,Japanese,Delivered,Debit Card,748.42,112.26,25,31.81,692.97,70,10.2,22,5
+FD00719,2025-10-20,18:19,C0113,Chennai,Velachery,Taco Town,Mexican,Cancelled,Cash,894.47,44.72,19,42.49,911.24,70,11.8,22,5
+FD00720,2025-04-05,21:35,C0191,Delhi,Dwarka,Cafe Mocha,Cafe,Refunded,Cash,519.43,25.97,49,24.67,567.13,65,10.1,22,3
+FD00721,2025-04-10,14:06,C0159,Pune,Kothrud,Dosa Corner,South Indian,Delivered,Credit Card,628.58,31.43,19,29.86,646.01,40,2.8,19,1
+FD00722,2025-10-10,13:40,C0025,Pune,Hinjawadi,Burger Barn,Fast Food,Delivered,Debit Card,208.88,31.33,39,8.88,225.43,76,11.9,28,4
+FD00723,2025-02-17,14:00,C0258,Bengaluru,Koramangala,Taco Town,Mexican,Refunded,UPI,545.18,27.26,35,25.9,578.82,65,11.7,21,4
+FD00724,2025-09-15,22:49,C0041,Mumbai,Andheri,Sushi Street,Japanese,Delivered,UPI,784.82,78.48,39,35.32,780.66,35,2.8,19,5
+FD00725,2025-04-29,13:51,C0174,Chennai,Velachery,Cafe Mocha,Cafe,Refunded,Debit Card,270.45,40.57,39,11.49,280.37,68,8.2,29,5
+FD00726,2025-07-04,19:54,C0291,Hyderabad,Gachibowli,Cafe Mocha,Cafe,Delivered,Cash,767.08,76.71,25,34.52,749.89,60,7.7,29,5
+FD00727,2025-02-19,22:00,C0187,Mumbai,Powai,Pasta House,Italian,Delivered,Debit Card,842.7,0.0,35,42.14,919.84,50,4.5,24,4
+FD00728,2025-02-15,11:11,C0250,Chennai,T Nagar,Burger Barn,Fast Food,Refunded,UPI,938.78,46.94,35,44.59,971.43,57,11.3,14,5
+FD00729,2025-07-06,14:25,C0350,Hyderabad,Kukatpally,Wrap & Roll,Fast Food,Cancelled,UPI,244.48,12.22,39,11.61,282.87,43,5.1,20,4
+FD00730,2025-11-14,20:03,C0038,Chennai,Velachery,Cafe Mocha,Cafe,Delivered,Credit Card,805.2,0.0,25,40.26,870.46,39,5.1,19,5
+FD00731,2025-07-18,17:42,C0222,Pune,Viman Nagar,The Biryani Co.,Indian,Delivered,Credit Card,519.48,77.92,35,22.08,498.64,41,3.0,12,4
+FD00732,2025-07-25,15:04,C0241,Bengaluru,Koramangala,Sushi Street,Japanese,Delivered,Credit Card,533.9,53.39,19,24.03,523.54,46,1.4,24,3
+FD00733,2025-11-24,13:20,C0217,Delhi,Dwarka,Sushi Street,Japanese,Delivered,Debit Card,767.11,0.0,29,38.36,834.47,45,3.3,25,5
+FD00734,2025-05-10,20:11,C0343,Pune,Hinjawadi,Wok Express,Chinese,Refunded,Debit Card,361.86,0.0,29,18.09,408.95,67,10.6,24,5
+FD00735,2025-04-05,10:05,C0355,Hyderabad,Kondapur,Burger Barn,Fast Food,Delivered,Cash,273.27,13.66,35,12.98,307.59,58,6.9,25,4
+FD00736,2025-01-06,18:50,C0163,Delhi,Saket,Wok Express,Chinese,Delivered,UPI,725.41,108.81,39,30.83,686.43,42,8.3,20,5
+FD00737,2025-03-19,17:59,C0231,Mumbai,Dadar,Dosa Corner,South Indian,Cancelled,UPI,232.02,23.2,29,10.44,248.26,37,1.0,33,3
+FD00738,2025-01-19,13:47,C0348,Mumbai,Dadar,Cafe Mocha,Cafe,Delivered,UPI,582.33,0.0,39,29.12,650.45,43,4.8,16,5
+FD00739,2025-07-09,15:01,C0219,Bengaluru,Koramangala,Pasta House,Italian,Delivered,Debit Card,803.43,0.0,49,40.17,892.6,72,12.0,30,5
+FD00740,2025-02-28,12:29,C0349,Hyderabad,Kondapur,Pizza Planet,Italian,Delivered,Cash,587.73,0.0,39,29.39,656.12,47,4.1,22,5
+FD00741,2025-11-21,14:44,C0279,Delhi,Dwarka,Wok Express,Chinese,Refunded,UPI,792.81,0.0,19,39.64,851.45,38,7.8,10,5
+FD00742,2025-11-21,17:32,C0101,Delhi,Dwarka,Wrap & Roll,Fast Food,Delivered,Cash,374.82,37.48,25,16.87,379.21,65,6.0,34,4
+FD00743,2025-03-05,15:50,C0213,Hyderabad,Banjara Hills,Wrap & Roll,Fast Food,Delivered,Credit Card,710.11,71.01,19,31.96,690.06,53,3.5,35,4
+FD00744,2025-01-03,16:02,C0221,Pune,Kothrud,Pizza Planet,Italian,Cancelled,Credit Card,780.31,117.05,49,33.16,745.42,54,4.7,20,5
+FD00745,2025-10-12,16:12,C0082,Delhi,Karol Bagh,Spice Route,Indian,Delivered,Cash,789.08,118.36,35,33.54,739.26,55,5.3,30,4
+FD00746,2025-04-29,11:45,C0048,Mumbai,Borivali,Wok Express,Chinese,Delivered,UPI,651.47,65.15,49,29.32,664.64,40,2.7,27,4
+FD00747,2025-01-14,16:00,C0184,Chennai,OMR,Pizza Planet,Italian,Cancelled,Credit Card,162.53,24.38,19,6.91,164.06,34,1.3,22,5
+FD00748,2025-05-03,20:57,C0043,Mumbai,Powai,Green Bowl,Healthy,Delivered,Credit Card,573.69,0.0,49,28.68,651.37,41,3.9,34,2
+FD00749,2025-11-18,10:40,C0186,Delhi,Dwarka,Wok Express,Chinese,Delivered,Credit Card,511.89,76.78,19,21.76,475.87,38,4.1,14,4
+FD00750,2025-07-20,11:31,C0231,Pune,Baner,Wok Express,Chinese,Refunded,Credit Card,534.08,0.0,25,26.7,585.78,47,5.1,23,4
+FD00751,2025-04-03,14:00,C0131,Mumbai,Borivali,Wrap & Roll,Fast Food,Delivered,UPI,631.39,0.0,19,31.57,681.96,45,6.3,21,3
+FD00752,2025-04-09,19:01,C0071,Delhi,Dwarka,Pasta House,Italian,Delivered,Credit Card,554.51,0.0,25,27.73,607.24,52,10.9,13,1
+FD00753,2025-02-12,21:44,C0205,Mumbai,Powai,Burger Barn,Fast Food,Refunded,Credit Card,530.08,0.0,29,26.5,585.58,53,8.2,27,4
+FD00754,2025-05-09,12:12,C0222,Chennai,Anna Nagar,Taco Town,Mexican,Delivered,Cash,223.34,33.5,29,9.49,228.33,57,3.3,35,5
+FD00755,2025-08-05,19:47,C0018,Bengaluru,Koramangala,Sushi Street,Japanese,Delivered,Debit Card,227.12,22.71,35,10.22,249.63,60,4.9,28,4
+FD00756,2025-10-28,16:18,C0038,Delhi,Lajpat Nagar,Dosa Corner,South Indian,Delivered,Credit Card,462.63,0.0,25,23.13,510.76,57,9.7,23,4
+FD00757,2025-12-03,15:23,C0198,Mumbai,Powai,Wok Express,Chinese,Delivered,Debit Card,147.8,0.0,49,7.39,204.19,47,6.1,16,5
+FD00758,2025-11-05,13:33,C0223,Mumbai,Andheri,Pasta House,Italian,Delivered,Debit Card,365.22,54.78,49,15.52,374.96,60,10.8,28,4
+FD00759,2025-06-13,13:12,C0011,Pune,Baner,The Biryani Co.,Indian,Delivered,Debit Card,177.9,8.9,35,8.45,212.45,36,6.0,13,4
+FD00760,2025-01-10,20:50,C0036,Delhi,Dwarka,The Biryani Co.,Indian,Cancelled,Cash,370.34,37.03,19,16.67,368.98,36,1.4,26,5
+FD00761,2025-02-18,22:26,C0233,Chennai,Anna Nagar,Burger Barn,Fast Food,Delivered,Cash,396.92,19.85,35,18.85,430.92,64,9.5,27,4
+FD00762,2025-11-25,11:53,C0224,Bengaluru,Jayanagar,Wok Express,Chinese,Delivered,Credit Card,163.72,0.0,19,8.19,190.91,59,11.9,13,5
+FD00763,2025-03-29,11:12,C0195,Chennai,Anna Nagar,Pasta House,Italian,Delivered,Debit Card,941.55,0.0,29,47.08,1017.63,26,1.5,13,5
+FD00764,2025-12-24,12:59,C0268,Mumbai,Borivali,The Biryani Co.,Indian,Cancelled,Credit Card,237.12,11.86,25,11.26,261.52,61,8.0,23,5
+FD00765,2025-10-23,17:42,C0125,Hyderabad,Kondapur,Dosa Corner,South Indian,Delivered,Credit Card,765.84,76.58,25,34.46,748.72,55,9.4,18,5
+FD00766,2025-12-22,11:04,C0303,Hyderabad,Gachibowli,Green Bowl,Healthy,Delivered,Debit Card,150.63,0.0,35,7.53,193.16,41,6.4,16,4
+FD00767,2025-06-09,21:29,C0097,Chennai,Velachery,Pasta House,Italian,Delivered,UPI,225.58,0.0,25,11.28,261.86,71,11.7,22,5
+FD00768,2025-05-23,16:10,C0236,Chennai,Anna Nagar,Sushi Street,Japanese,Delivered,Credit Card,665.19,0.0,35,33.26,733.45,45,2.2,33,1
+FD00769,2025-05-17,10:30,C0028,Chennai,OMR,The Biryani Co.,Indian,Delivered,Cash,425.09,0.0,39,21.25,485.34,52,5.7,21,4
+FD00770,2025-05-20,15:06,C0312,Pune,Baner,Cafe Mocha,Cafe,Delivered,Cash,891.7,0.0,29,44.59,965.29,45,2.9,22,4
+FD00771,2025-09-23,16:06,C0142,Chennai,Adyar,Wrap & Roll,Fast Food,Delivered,Credit Card,341.64,0.0,25,17.08,383.72,50,10.8,11,5
+FD00772,2025-11-14,21:45,C0148,Hyderabad,Banjara Hills,Taco Town,Mexican,Delivered,Debit Card,222.06,11.1,35,10.55,256.51,52,9.6,15,4
+FD00773,2025-01-02,11:11,C0007,Delhi,Lajpat Nagar,The Biryani Co.,Indian,Delivered,Cash,738.66,0.0,25,36.93,800.59,51,1.8,31,3
+FD00774,2025-08-08,15:01,C0127,Mumbai,Powai,Wok Express,Chinese,Delivered,Cash,278.29,0.0,39,13.91,331.2,67,7.4,25,4
+FD00775,2025-02-26,10:52,C0172,Pune,Wakad,Wrap & Roll,Fast Food,Cancelled,Cash,942.23,0.0,39,47.11,1028.34,53,9.3,15,5
+FD00776,2025-09-09,21:22,C0266,Delhi,Rohini,Wrap & Roll,Fast Food,Delivered,Cash,534.06,26.7,35,25.37,567.73,42,4.3,21,4
+FD00777,2025-02-27,14:43,C0185,Delhi,Dwarka,Pizza Planet,Italian,Delivered,Credit Card,932.7,0.0,49,46.64,1028.34,51,6.5,21,5
+FD00778,2025-02-15,13:58,C0170,Hyderabad,Gachibowli,Burger Barn,Fast Food,Cancelled,Cash,850.49,127.57,35,36.15,794.07,45,3.9,15,5
+FD00779,2025-10-29,16:17,C0057,Bengaluru,Whitefield,Spice Route,Indian,Delivered,UPI,609.41,30.47,39,28.95,646.89,54,9.7,23,4
+FD00780,2025-09-13,20:09,C0151,Hyderabad,Madhapur,Pasta House,Italian,Refunded,UPI,923.0,138.45,39,39.23,862.78,34,4.3,15,4
+FD00781,2025-08-21,10:13,C0146,Bengaluru,Jayanagar,Wok Express,Chinese,Delivered,Credit Card,183.09,9.15,19,8.7,201.64,60,8.3,21,4
+FD00782,2025-02-14,21:17,C0348,Mumbai,Bandra,Taco Town,Mexican,Delivered,Cash,614.03,0.0,29,30.7,673.73,40,6.2,11,4
+FD00783,2025-08-05,16:57,C0129,Pune,Viman Nagar,Burger Barn,Fast Food,Delivered,Credit Card,623.6,0.0,39,31.18,693.78,74,10.6,31,5
+FD00784,2025-08-02,18:12,C0050,Bengaluru,Koramangala,Wok Express,Chinese,Delivered,Credit Card,380.84,38.08,39,17.14,398.9,58,9.6,22,5
+FD00785,2025-09-27,17:44,C0216,Bengaluru,Jayanagar,Wrap & Roll,Fast Food,Delivered,UPI,717.2,71.72,29,32.27,706.75,50,5.6,24,5
+FD00786,2025-03-13,19:58,C0202,Bengaluru,Whitefield,Sushi Street,Japanese,Cancelled,Credit Card,554.89,0.0,39,27.74,621.63,71,10.7,28,2
+FD00787,2025-07-26,20:00,C0354,Hyderabad,Kukatpally,The Biryani Co.,Indian,Delivered,Debit Card,819.75,0.0,19,40.99,879.74,39,2.2,30,5
+FD00788,2025-02-01,11:47,C0115,Delhi,Lajpat Nagar,Cafe Mocha,Cafe,Delivered,Credit Card,720.73,0.0,39,36.04,795.77,59,9.1,27,4
+FD00789,2025-06-04,20:19,C0054,Chennai,Adyar,The Biryani Co.,Indian,Delivered,Cash,645.17,0.0,19,32.26,696.43,33,2.7,10,4
+FD00790,2025-01-13,18:28,C0225,Hyderabad,Gachibowli,Wok Express,Chinese,Delivered,UPI,382.94,38.29,25,17.23,386.88,45,3.9,27,5
+FD00791,2025-08-10,12:40,C0052,Pune,Hinjawadi,Pizza Planet,Italian,Cancelled,Cash,803.03,0.0,25,40.15,868.18,71,8.7,33,4
+FD00792,2025-07-08,20:17,C0289,Hyderabad,Banjara Hills,Cafe Mocha,Cafe,Delivered,Cash,787.88,78.79,35,35.45,779.54,33,1.3,14,4
+FD00793,2025-01-06,19:19,C0258,Pune,Wakad,The Biryani Co.,Indian,Delivered,Credit Card,174.53,8.73,25,8.29,199.09,64,6.0,33,4
+FD00794,2025-06-28,21:33,C0072,Hyderabad,Kukatpally,Wok Express,Chinese,Refunded,Debit Card,281.34,0.0,29,14.07,324.41,65,7.2,33,4
+FD00795,2025-12-04,14:59,C0067,Hyderabad,Gachibowli,Wrap & Roll,Fast Food,Refunded,Debit Card,531.83,53.18,39,23.93,541.58,55,7.3,15,5
+FD00796,2025-10-29,19:22,C0348,Delhi,Lajpat Nagar,Taco Town,Mexican,Delivered,Cash,194.73,0.0,49,9.74,253.47,29,2.1,17,3
+FD00797,2025-06-15,22:14,C0020,Chennai,Velachery,Wok Express,Chinese,Delivered,UPI,868.83,0.0,49,43.44,961.27,81,11.7,34,4
+FD00798,2025-08-15,22:23,C0130,Delhi,Dwarka,Pizza Planet,Italian,Delivered,Cash,400.14,40.01,35,18.01,413.14,61,7.3,30,3
+FD00799,2025-08-13,20:18,C0072,Mumbai,Bandra,Cafe Mocha,Cafe,Delivered,UPI,271.29,40.69,25,11.53,267.13,44,1.3,28,1
+FD00800,2025-07-04,22:26,C0181,Delhi,Lajpat Nagar,Wok Express,Chinese,Delivered,Debit Card,415.98,62.4,35,17.68,406.26,47,7.3,16,4
+FD00801,2025-11-13,18:54,C0027,Mumbai,Andheri,The Biryani Co.,Indian,Cancelled,Debit Card,486.28,48.63,19,21.88,478.53,27,2.4,12,4
+FD00802,2025-01-12,13:52,C0266,Bengaluru,Koramangala,Taco Town,Mexican,Delivered,Debit Card,709.65,0.0,25,35.48,770.13,42,6.9,12,4
+FD00803,2025-07-24,19:03,C0072,Delhi,Dwarka,Sushi Street,Japanese,Delivered,Credit Card,521.49,26.07,49,24.77,569.19,35,4.7,11,5
+FD00804,2025-10-08,21:21,C0037,Chennai,Adyar,Green Bowl,Healthy,Refunded,Cash,539.78,80.97,39,22.94,520.75,78,9.9,34,4
+FD00805,2025-11-03,21:39,C0156,Pune,Wakad,The Biryani Co.,Indian,Delivered,Credit Card,906.75,45.34,49,43.07,953.48,20,1.4,13,4
+FD00806,2025-01-11,10:01,C0065,Mumbai,Borivali,Sushi Street,Japanese,Delivered,Cash,836.84,0.0,39,41.84,917.68,37,5.3,11,4
+FD00807,2025-12-26,16:35,C0006,Mumbai,Andheri,The Biryani Co.,Indian,Delivered,Credit Card,235.57,35.34,29,10.01,239.24,44,4.8,16,3
+FD00808,2025-07-31,21:48,C0093,Delhi,Lajpat Nagar,Spice Route,Indian,Delivered,Debit Card,942.66,0.0,49,47.13,1038.79,25,1.8,11,3
+FD00809,2025-01-23,15:22,C0183,Delhi,Saket,Burger Barn,Fast Food,Refunded,Credit Card,245.07,24.51,35,11.03,266.59,58,8.2,13,3
+FD00810,2025-08-16,21:19,C0028,Bengaluru,Jayanagar,Burger Barn,Fast Food,Delivered,Debit Card,843.87,0.0,39,42.19,925.06,62,8.7,20,4
+FD00811,2025-07-30,21:39,C0073,Hyderabad,Kondapur,Wok Express,Chinese,Delivered,UPI,304.88,0.0,39,15.24,359.12,58,9.2,19,5
+FD00812,2025-05-01,21:28,C0044,Chennai,T Nagar,Wok Express,Chinese,Delivered,UPI,157.24,0.0,29,7.86,194.1,58,5.2,28,5
+FD00813,2025-05-23,19:24,C0278,Hyderabad,Gachibowli,Taco Town,Mexican,Delivered,Debit Card,451.58,0.0,25,22.58,499.16,40,3.0,22,4
+FD00814,2025-01-14,19:48,C0030,Bengaluru,Koramangala,Sushi Street,Japanese,Refunded,UPI,315.4,0.0,29,15.77,360.17,57,5.8,29,4
+FD00815,2025-10-11,16:46,C0122,Chennai,Anna Nagar,Pasta House,Italian,Cancelled,Credit Card,515.44,77.32,49,21.91,509.03,67,6.7,34,5
+FD00816,2025-01-08,14:51,C0186,Chennai,Anna Nagar,Wok Express,Chinese,Delivered,Debit Card,949.03,142.35,29,40.33,876.01,58,5.3,28,5
+FD00817,2025-12-04,14:50,C0019,Chennai,OMR,Spice Route,Indian,Delivered,Debit Card,240.69,36.1,49,10.23,263.82,58,10.3,18,1
+FD00818,2025-09-03,20:54,C0093,Delhi,Saket,Taco Town,Mexican,Cancelled,Debit Card,187.45,0.0,29,9.37,225.82,51,4.5,27,2
+FD00819,2025-05-22,14:55,C0226,Hyderabad,Madhapur,Green Bowl,Healthy,Refunded,Debit Card,650.57,0.0,39,32.53,722.1,30,3.6,11,4
+FD00820,2025-01-22,18:45,C0121,Mumbai,Andheri,Cafe Mocha,Cafe,Refunded,Debit Card,943.5,47.18,19,44.82,960.14,49,6.9,21,2
+FD00821,2025-02-25,11:32,C0145,Hyderabad,Gachibowli,Pasta House,Italian,Cancelled,Credit Card,202.73,0.0,29,10.14,241.87,60,10.1,21,4
+FD00822,2025-01-13,15:38,C0149,Bengaluru,Koramangala,Taco Town,Mexican,Delivered,Credit Card,866.89,43.34,35,41.18,899.73,41,1.3,29,4
+FD00823,2025-10-30,10:06,C0077,Delhi,Saket,Dosa Corner,South Indian,Refunded,Cash,553.74,83.06,39,23.53,533.21,60,11.3,21,5
+FD00824,2025-11-29,11:04,C0271,Mumbai,Borivali,Pasta House,Italian,Delivered,UPI,948.23,142.23,49,40.3,895.3,69,9.1,27,5
+FD00825,2025-11-07,17:42,C0162,Delhi,Lajpat Nagar,The Biryani Co.,Indian,Delivered,UPI,396.72,0.0,39,19.84,455.56,45,4.6,17,4
+FD00826,2025-12-21,13:28,C0230,Chennai,T Nagar,Dosa Corner,South Indian,Delivered,Cash,204.55,30.68,39,8.69,221.56,42,8.2,21,5
+FD00827,2025-04-28,19:52,C0042,Mumbai,Borivali,Green Bowl,Healthy,Cancelled,Cash,768.92,76.89,49,34.6,775.63,48,2.5,31,4
+FD00828,2025-08-04,18:09,C0284,Delhi,Karol Bagh,Wrap & Roll,Fast Food,Delivered,Cash,853.97,0.0,25,42.7,921.67,33,2.8,10,4
+FD00829,2025-02-21,12:55,C0286,Pune,Baner,Spice Route,Indian,Cancelled,Credit Card,698.94,0.0,25,34.95,758.89,73,11.1,26,4
+FD00830,2025-12-31,14:07,C0230,Bengaluru,Koramangala,Sushi Street,Japanese,Delivered,Cash,633.09,0.0,49,31.65,713.74,47,9.1,12,4
+FD00831,2025-11-19,17:47,C0333,Hyderabad,Kondapur,The Biryani Co.,Indian,Cancelled,Cash,707.09,0.0,49,35.35,791.44,47,1.9,26,4
+FD00832,2025-07-14,15:28,C0269,Mumbai,Borivali,Cafe Mocha,Cafe,Delivered,Cash,616.35,0.0,25,30.82,672.17,45,4.8,25,5
+FD00833,2025-05-27,15:24,C0061,Bengaluru,Whitefield,Pizza Planet,Italian,Cancelled,Debit Card,173.97,0.0,35,8.7,217.67,48,7.3,18,4
+FD00834,2025-05-21,17:28,C0106,Mumbai,Bandra,Burger Barn,Fast Food,Delivered,Credit Card,900.76,45.04,39,42.79,937.51,50,8.3,17,3
+FD00835,2025-01-15,19:57,C0267,Pune,Wakad,Pasta House,Italian,Delivered,Credit Card,787.18,0.0,35,39.36,861.54,47,3.2,21,5
+FD00836,2025-08-21,14:58,C0060,Pune,Kothrud,The Biryani Co.,Indian,Delivered,Debit Card,859.99,86.0,29,38.7,841.69,57,11.9,14,5
+FD00837,2025-02-10,21:50,C0020,Mumbai,Andheri,Dosa Corner,South Indian,Delivered,Cash,266.95,13.35,29,12.68,295.28,66,9.1,30,5
+FD00838,2025-02-21,21:50,C0113,Delhi,Rohini,Green Bowl,Healthy,Refunded,Credit Card,821.56,0.0,49,41.08,911.64,29,3.7,10,5
+FD00839,2025-05-16,17:09,C0035,Hyderabad,Madhapur,Cafe Mocha,Cafe,Refunded,Cash,542.35,0.0,25,27.12,594.47,62,11.5,12,1
+FD00840,2025-10-13,19:13,C0248,Chennai,Velachery,Spice Route,Indian,Delivered,Credit Card,478.71,23.94,39,22.74,516.51,56,7.4,30,5
+FD00841,2025-06-03,13:56,C0148,Bengaluru,HSR Layout,The Biryani Co.,Indian,Delivered,Cash,785.36,78.54,39,35.34,781.16,58,6.3,27,5
+FD00842,2025-08-17,15:15,C0248,Chennai,T Nagar,Wok Express,Chinese,Delivered,Cash,282.72,14.14,49,13.43,331.01,58,8.7,21,5
+FD00843,2025-11-04,16:43,C0227,Mumbai,Andheri,Burger Barn,Fast Food,Delivered,Cash,357.02,0.0,35,17.85,409.87,65,9.5,27,4
+FD00844,2025-07-24,14:58,C0086,Pune,Viman Nagar,The Biryani Co.,Indian,Delivered,Credit Card,729.83,36.49,49,34.67,777.01,51,5.9,19,4
+FD00845,2025-11-17,11:39,C0284,Delhi,Rohini,Pizza Planet,Italian,Delivered,UPI,630.02,0.0,49,31.5,710.52,61,5.2,35,4
+FD00846,2025-12-02,10:33,C0192,Mumbai,Powai,Pasta House,Italian,Delivered,Debit Card,300.74,0.0,39,15.04,354.78,48,3.5,32,5
+FD00847,2025-07-31,13:35,C0118,Chennai,Velachery,Spice Route,Indian,Delivered,Credit Card,169.22,0.0,39,8.46,216.68,49,5.4,26,4
+FD00848,2025-01-18,14:47,C0213,Pune,Baner,Wrap & Roll,Fast Food,Delivered,UPI,464.61,23.23,19,22.07,482.45,42,6.5,12,5
+FD00849,2025-01-08,21:53,C0155,Delhi,Lajpat Nagar,Pizza Planet,Italian,Delivered,Debit Card,217.4,32.61,35,9.24,229.03,72,10.5,29,5
+FD00850,2025-08-23,13:06,C0360,Bengaluru,Jayanagar,The Biryani Co.,Indian,Delivered,Credit Card,445.03,44.5,19,20.03,439.56,49,7.2,23,4
+FD00851,2025-07-15,10:31,C0289,Chennai,T Nagar,Dosa Corner,South Indian,Delivered,UPI,757.79,0.0,35,37.89,830.68,70,11.7,28,4
+FD00852,2025-11-26,14:21,C0243,Mumbai,Andheri,Wok Express,Chinese,Cancelled,Credit Card,594.32,0.0,35,29.72,659.04,35,1.9,17,4
+FD00853,2025-01-31,22:31,C0288,Bengaluru,HSR Layout,Burger Barn,Fast Food,Delivered,Cash,739.81,0.0,19,36.99,795.8,63,7.2,32,5
+FD00854,2025-10-07,17:20,C0054,Chennai,Velachery,Dosa Corner,South Indian,Cancelled,Cash,513.71,51.37,39,23.12,524.46,79,11.9,33,2
+FD00855,2025-12-25,11:24,C0321,Mumbai,Andheri,Pizza Planet,Italian,Delivered,Cash,561.15,0.0,25,28.06,614.21,74,10.6,24,4
+FD00856,2025-03-13,21:55,C0268,Delhi,Karol Bagh,Taco Town,Mexican,Delivered,Debit Card,147.5,0.0,35,7.38,189.88,83,11.1,33,5
+FD00857,2025-11-11,15:36,C0070,Chennai,Velachery,Pizza Planet,Italian,Refunded,Credit Card,375.06,0.0,39,18.75,432.81,51,6.7,21,5
+FD00858,2025-09-26,21:53,C0356,Hyderabad,Gachibowli,Dosa Corner,South Indian,Delivered,UPI,477.21,0.0,35,23.86,536.07,39,4.4,10,3
+FD00859,2025-10-03,17:21,C0141,Pune,Kothrud,Sushi Street,Japanese,Delivered,Debit Card,519.64,0.0,19,25.98,564.62,63,7.2,30,5
+FD00860,2025-08-07,19:46,C0079,Bengaluru,Koramangala,Sushi Street,Japanese,Cancelled,UPI,761.26,38.06,39,36.16,798.36,72,8.3,30,2
+FD00861,2025-04-21,14:11,C0316,Bengaluru,Jayanagar,Wok Express,Chinese,Refunded,Cash,242.63,36.39,39,10.31,255.55,51,5.2,34,5
+FD00862,2025-04-18,12:00,C0040,Mumbai,Bandra,Wok Express,Chinese,Delivered,UPI,892.93,133.94,25,37.95,821.94,39,6.2,15,1
+FD00863,2025-03-12,18:51,C0160,Hyderabad,Banjara Hills,Wrap & Roll,Fast Food,Delivered,Debit Card,522.07,26.1,39,24.8,559.77,45,7.2,17,4
+FD00864,2025-09-29,11:56,C0129,Delhi,Saket,Pizza Planet,Italian,Delivered,UPI,905.85,45.29,49,43.03,952.59,58,7.2,23,4
+FD00865,2025-10-13,16:41,C0098,Bengaluru,Whitefield,Spice Route,Indian,Delivered,Cash,841.57,84.16,49,37.87,844.28,53,5.7,33,5
+FD00866,2025-07-11,12:59,C0189,Chennai,Adyar,Green Bowl,Healthy,Delivered,Debit Card,498.09,74.71,25,21.17,469.55,44,4.4,28,3
+FD00867,2025-09-15,10:38,C0016,Bengaluru,Indiranagar,Wrap & Roll,Fast Food,Delivered,Cash,362.71,36.27,35,16.32,377.76,68,8.7,32,5
+FD00868,2025-11-08,20:29,C0079,Hyderabad,Madhapur,The Biryani Co.,Indian,Delivered,Credit Card,747.45,112.12,19,31.77,686.1,37,1.3,21,5
+FD00869,2025-03-09,11:26,C0171,Pune,Kothrud,The Biryani Co.,Indian,Delivered,Debit Card,656.36,0.0,29,32.82,718.18,54,4.1,27,5
+FD00870,2025-12-30,12:57,C0257,Delhi,Rohini,Pasta House,Italian,Refunded,Credit Card,151.48,15.15,35,6.82,178.15,40,1.7,31,3
+FD00871,2025-05-17,11:11,C0180,Hyderabad,Gachibowli,Burger Barn,Fast Food,Delivered,UPI,632.91,94.94,35,26.9,599.87,68,9.2,30,4
+FD00872,2025-06-24,17:36,C0303,Chennai,Adyar,Sushi Street,Japanese,Delivered,UPI,893.52,0.0,19,44.68,957.2,52,9.0,15,3
+FD00873,2025-03-28,22:00,C0159,Mumbai,Powai,The Biryani Co.,Indian,Refunded,UPI,205.83,0.0,29,10.29,245.12,80,11.4,30,5
+FD00874,2025-07-14,21:18,C0152,Mumbai,Powai,Pizza Planet,Italian,Delivered,Debit Card,597.68,59.77,25,26.9,589.81,54,10.7,18,3
+FD00875,2025-12-24,17:16,C0300,Pune,Baner,Dosa Corner,South Indian,Cancelled,Cash,608.74,30.44,49,28.91,656.21,63,10.1,24,5
+FD00876,2025-03-21,18:36,C0138,Mumbai,Dadar,Dosa Corner,South Indian,Delivered,UPI,663.27,33.16,25,31.51,686.62,74,11.7,32,5
+FD00877,2025-09-20,22:13,C0194,Bengaluru,Whitefield,The Biryani Co.,Indian,Refunded,UPI,351.29,0.0,39,17.56,407.85,54,3.1,30,4
+FD00878,2025-06-15,21:06,C0184,Chennai,Anna Nagar,Spice Route,Indian,Delivered,Debit Card,268.59,26.86,29,12.09,282.82,78,10.9,30,3
+FD00879,2025-03-25,17:34,C0192,Mumbai,Andheri,The Biryani Co.,Indian,Cancelled,Debit Card,795.47,79.55,39,35.8,790.72,52,5.8,32,4
+FD00880,2025-09-05,20:25,C0206,Bengaluru,Indiranagar,Green Bowl,Healthy,Delivered,UPI,758.17,113.73,19,32.22,695.66,67,9.5,23,5
+FD00881,2025-03-25,18:10,C0073,Bengaluru,Jayanagar,Cafe Mocha,Cafe,Delivered,Debit Card,903.71,0.0,39,45.19,987.9,49,8.3,14,3
+FD00882,2025-08-23,16:10,C0224,Hyderabad,Gachibowli,Wrap & Roll,Fast Food,Delivered,UPI,259.47,0.0,29,12.97,301.44,29,3.0,12,5
+FD00883,2025-05-06,12:43,C0238,Delhi,Rohini,Spice Route,Indian,Delivered,Credit Card,526.65,26.33,19,25.02,544.34,59,8.6,27,5
+FD00884,2025-02-19,16:08,C0178,Bengaluru,Whitefield,Taco Town,Mexican,Refunded,Cash,766.34,38.32,49,36.4,813.42,45,7.6,23,5
+FD00885,2025-12-09,21:37,C0040,Pune,Hinjawadi,Sushi Street,Japanese,Delivered,Credit Card,284.31,0.0,29,14.22,327.53,56,6.5,20,4
+FD00886,2025-03-12,17:12,C0199,Pune,Hinjawadi,Burger Barn,Fast Food,Refunded,Cash,492.67,24.63,35,23.4,526.44,42,5.7,15,4
+FD00887,2025-01-18,14:26,C0007,Mumbai,Bandra,Taco Town,Mexican,Delivered,Credit Card,692.7,0.0,35,34.64,762.34,65,8.5,21,5
+FD00888,2025-06-13,12:36,C0218,Delhi,Karol Bagh,Wrap & Roll,Fast Food,Refunded,Debit Card,508.3,50.83,49,22.87,529.34,55,5.6,22,2
+FD00889,2025-11-21,11:38,C0346,Hyderabad,Kukatpally,Dosa Corner,South Indian,Delivered,UPI,772.61,38.63,39,36.7,809.68,58,9.6,13,4
+FD00890,2025-03-18,10:21,C0063,Chennai,OMR,Burger Barn,Fast Food,Delivered,Cash,300.07,45.01,49,12.75,316.81,37,1.5,23,4
+FD00891,2025-08-24,15:03,C0326,Delhi,Rohini,Burger Barn,Fast Food,Cancelled,UPI,484.82,24.24,19,23.03,502.61,36,3.0,18,4
+FD00892,2025-11-02,11:22,C0325,Chennai,Adyar,Pasta House,Italian,Delivered,Cash,738.33,0.0,25,36.92,800.25,44,2.0,27,5
+FD00893,2025-08-09,14:22,C0327,Hyderabad,Kukatpally,Green Bowl,Healthy,Delivered,UPI,884.21,132.63,39,37.58,828.16,24,1.8,11,5
+FD00894,2025-07-15,18:46,C0335,Pune,Viman Nagar,Wrap & Roll,Fast Food,Delivered,UPI,746.91,74.69,35,33.61,740.83,62,11.5,15,4
+FD00895,2025-08-10,11:50,C0224,Mumbai,Borivali,Burger Barn,Fast Food,Cancelled,Debit Card,945.88,141.88,39,40.2,883.2,58,3.7,35,4
+FD00896,2025-12-19,22:11,C0010,Bengaluru,Jayanagar,Wrap & Roll,Fast Food,Refunded,Cash,177.05,17.71,25,7.97,192.31,36,4.0,19,4
+FD00897,2025-12-03,12:17,C0312,Bengaluru,HSR Layout,Sushi Street,Japanese,Delivered,Cash,780.11,39.01,19,37.05,797.15,30,1.2,17,4
+FD00898,2025-10-29,16:40,C0078,Delhi,Rohini,Pasta House,Italian,Delivered,Cash,455.12,68.27,19,19.34,425.19,45,4.5,20,5
+FD00899,2025-09-13,13:34,C0107,Chennai,Velachery,Wrap & Roll,Fast Food,Refunded,Debit Card,455.95,45.59,19,20.52,449.88,68,11.6,28,4
+FD00900,2025-06-05,14:48,C0213,Bengaluru,HSR Layout,Wrap & Roll,Fast Food,Cancelled,UPI,518.58,0.0,39,25.93,583.51,44,7.9,15,5
+FD00901,2025-05-26,18:47,C0092,Hyderabad,Madhapur,Taco Town,Mexican,Cancelled,Credit Card,886.15,0.0,35,44.31,965.46,32,2.1,13,5
+FD00902,2025-07-25,18:26,C0325,Bengaluru,Whitefield,Taco Town,Mexican,Delivered,Debit Card,869.37,43.47,29,41.3,896.2,62,2.2,30,5
+FD00903,2025-09-15,18:34,C0172,Hyderabad,Madhapur,Taco Town,Mexican,Delivered,Cash,540.81,54.08,29,24.34,540.07,60,11.2,15,5
+FD00904,2025-12-02,12:43,C0313,Pune,Baner,Sushi Street,Japanese,Delivered,UPI,669.01,66.9,35,30.11,667.22,48,1.3,30,4
+FD00905,2025-11-03,19:46,C0335,Hyderabad,Gachibowli,Dosa Corner,South Indian,Refunded,Cash,633.95,0.0,39,31.7,704.65,62,8.5,25,5
+FD00906,2025-10-10,18:55,C0151,Mumbai,Bandra,The Biryani Co.,Indian,Delivered,UPI,438.94,0.0,25,21.95,485.89,75,11.1,32,4
+FD00907,2025-01-16,13:36,C0082,Hyderabad,Banjara Hills,Green Bowl,Healthy,Delivered,Credit Card,693.77,69.38,25,31.22,680.61,59,6.5,24,4
+FD00908,2025-08-25,21:04,C0276,Pune,Kothrud,Wrap & Roll,Fast Food,Delivered,UPI,688.27,103.24,35,29.25,649.28,55,9.6,12,5
+FD00909,2025-11-07,20:34,C0333,Chennai,Adyar,The Biryani Co.,Indian,Delivered,Cash,529.45,0.0,29,26.47,584.92,66,9.5,33,5
+FD00910,2025-08-08,22:07,C0073,Pune,Hinjawadi,Burger Barn,Fast Food,Refunded,Credit Card,753.93,113.09,19,32.04,691.88,46,5.0,15,5
+FD00911,2025-09-05,13:16,C0231,Pune,Viman Nagar,Wrap & Roll,Fast Food,Delivered,Debit Card,701.91,70.19,49,31.59,712.31,55,3.7,34,4
+FD00912,2025-10-18,14:38,C0082,Pune,Hinjawadi,Pizza Planet,Italian,Delivered,Debit Card,562.64,0.0,25,28.13,615.77,57,5.0,28,4
+FD00913,2025-09-01,21:28,C0299,Chennai,Anna Nagar,Pizza Planet,Italian,Cancelled,Debit Card,742.42,0.0,25,37.12,804.54,60,10.5,19,5
+FD00914,2025-03-17,19:00,C0330,Bengaluru,Koramangala,Cafe Mocha,Cafe,Delivered,Credit Card,551.96,82.79,35,23.46,527.63,75,10.9,29,5
+FD00915,2025-10-28,18:20,C0034,Delhi,Rohini,Taco Town,Mexican,Delivered,Debit Card,840.98,84.1,49,37.84,843.72,50,6.3,26,5
+FD00916,2025-04-26,14:13,C0327,Mumbai,Bandra,Burger Barn,Fast Food,Delivered,UPI,633.0,0.0,49,31.65,713.65,51,6.5,21,5
+FD00917,2025-09-26,13:47,C0041,Mumbai,Powai,Wrap & Roll,Fast Food,Cancelled,UPI,166.6,0.0,29,8.33,203.93,43,4.0,12,5
+FD00918,2025-08-17,19:33,C0091,Mumbai,Bandra,Burger Barn,Fast Food,Refunded,UPI,785.79,0.0,49,39.29,874.08,35,3.5,17,5
+FD00919,2025-11-08,14:35,C0238,Bengaluru,Indiranagar,Cafe Mocha,Cafe,Cancelled,UPI,293.91,0.0,25,14.7,333.61,35,1.7,19,5
+FD00920,2025-10-02,22:03,C0307,Bengaluru,Indiranagar,Green Bowl,Healthy,Delivered,Cash,527.42,52.74,19,23.73,517.41,39,2.1,16,5
+FD00921,2025-06-03,19:00,C0209,Delhi,Karol Bagh,Wok Express,Chinese,Delivered,Debit Card,723.18,72.32,49,32.54,732.4,64,9.9,28,1
+FD00922,2025-09-10,20:11,C0258,Bengaluru,Jayanagar,The Biryani Co.,Indian,Cancelled,Debit Card,556.5,27.83,29,26.43,584.1,38,4.8,17,5
+FD00923,2025-11-17,17:07,C0227,Mumbai,Dadar,Spice Route,Indian,Delivered,Debit Card,398.56,59.78,35,16.94,390.72,34,3.0,15,3
+FD00924,2025-11-23,20:34,C0053,Mumbai,Bandra,Wok Express,Chinese,Cancelled,Debit Card,757.91,0.0,29,37.9,824.81,35,4.5,19,5
+FD00925,2025-11-09,13:36,C0305,Chennai,Velachery,Dosa Corner,South Indian,Delivered,Cash,266.67,26.67,25,12.0,277.0,61,8.3,29,4
+FD00926,2025-05-18,13:59,C0158,Bengaluru,HSR Layout,Burger Barn,Fast Food,Refunded,Cash,440.34,22.02,29,20.92,468.24,67,10.1,21,4
+FD00927,2025-10-16,16:48,C0104,Hyderabad,Gachibowli,Taco Town,Mexican,Refunded,Credit Card,184.8,18.48,29,8.32,203.64,49,2.5,35,5
+FD00928,2025-12-05,21:16,C0317,Bengaluru,Koramangala,Spice Route,Indian,Cancelled,Cash,400.7,40.07,29,18.03,407.66,65,9.1,27,5
+FD00929,2025-05-21,11:04,C0144,Mumbai,Bandra,Dosa Corner,South Indian,Delivered,Cash,725.51,108.83,35,30.83,682.51,65,8.3,34,4
+FD00930,2025-01-31,11:03,C0167,Chennai,Anna Nagar,Burger Barn,Fast Food,Delivered,Cash,575.7,57.57,29,25.91,573.04,32,2.5,25,5
+FD00931,2025-03-19,12:37,C0354,Bengaluru,Jayanagar,Green Bowl,Healthy,Delivered,UPI,595.09,59.51,25,26.78,587.36,56,7.0,28,5
+FD00932,2025-03-13,22:49,C0186,Pune,Viman Nagar,Dosa Corner,South Indian,Delivered,Debit Card,873.13,87.31,49,39.29,874.11,33,4.5,15,4
+FD00933,2025-04-12,20:45,C0271,Bengaluru,Koramangala,Sushi Street,Japanese,Delivered,UPI,745.6,0.0,25,37.28,807.88,52,5.5,30,2
+FD00934,2025-09-20,15:01,C0039,Delhi,Karol Bagh,Spice Route,Indian,Delivered,UPI,917.43,45.87,39,43.58,954.14,54,7.3,19,5
+FD00935,2025-10-13,22:07,C0142,Delhi,Saket,Pasta House,Italian,Delivered,Cash,825.5,0.0,39,41.28,905.78,64,8.2,29,5
+FD00936,2025-08-20,21:09,C0222,Chennai,Anna Nagar,Wok Express,Chinese,Delivered,UPI,287.16,43.07,29,12.2,285.29,67,9.6,26,5
+FD00937,2025-07-25,19:18,C0235,Pune,Wakad,Taco Town,Mexican,Delivered,Credit Card,155.29,0.0,29,7.76,192.05,37,3.8,14,4
+FD00938,2025-10-22,15:57,C0021,Chennai,OMR,Pizza Planet,Italian,Delivered,Credit Card,292.97,0.0,25,14.65,332.62,39,2.1,15,5
+FD00939,2025-10-04,15:04,C0014,Bengaluru,Koramangala,Green Bowl,Healthy,Delivered,Credit Card,673.12,0.0,29,33.66,735.78,70,11.9,23,5
+FD00940,2025-08-14,11:53,C0195,Hyderabad,Gachibowli,The Biryani Co.,Indian,Delivered,UPI,842.7,0.0,35,42.14,919.84,63,5.8,24,3
+FD00941,2025-02-17,12:32,C0047,Delhi,Lajpat Nagar,Wok Express,Chinese,Delivered,Debit Card,271.94,0.0,19,13.6,304.54,66,7.7,33,3
+FD00942,2025-09-02,14:32,C0034,Pune,Baner,Spice Route,Indian,Delivered,Cash,145.88,14.59,35,6.56,172.85,42,5.0,21,4
+FD00943,2025-11-30,14:14,C0091,Chennai,Adyar,Wrap & Roll,Fast Food,Delivered,UPI,661.3,66.13,35,29.76,659.93,56,9.0,18,5
+FD00944,2025-03-07,18:09,C0081,Mumbai,Dadar,Spice Route,Indian,Refunded,Cash,189.56,0.0,49,9.48,248.04,43,5.1,19,4
+FD00945,2025-03-30,12:59,C0136,Delhi,Saket,Cafe Mocha,Cafe,Delivered,Debit Card,795.63,0.0,29,39.78,864.41,49,2.8,35,5
+FD00946,2025-01-15,22:01,C0269,Bengaluru,Indiranagar,The Biryani Co.,Indian,Delivered,Credit Card,167.72,0.0,35,8.39,211.11,52,5.1,27,5
+FD00947,2025-03-22,11:00,C0309,Bengaluru,Whitefield,Wok Express,Chinese,Delivered,UPI,480.11,0.0,19,24.01,523.12,73,11.8,24,3
+FD00948,2025-06-09,17:30,C0293,Bengaluru,Whitefield,Dosa Corner,South Indian,Refunded,Credit Card,671.66,33.58,39,31.9,708.98,43,2.1,32,4
+FD00949,2025-03-06,13:32,C0338,Mumbai,Bandra,Green Bowl,Healthy,Delivered,Debit Card,673.96,0.0,49,33.7,756.66,64,10.8,19,3
+FD00950,2025-06-18,21:29,C0018,Chennai,OMR,Pasta House,Italian,Delivered,Cash,558.69,27.93,25,26.54,582.3,50,5.1,23,3
+FD00951,2025-11-20,10:50,C0322,Mumbai,Bandra,Spice Route,Indian,Delivered,Cash,255.79,0.0,25,12.79,293.58,40,4.5,22,4
+FD00952,2025-08-20,13:29,C0131,Delhi,Rohini,Pasta House,Italian,Cancelled,Debit Card,496.29,24.81,49,23.57,544.05,42,4.7,20,5
+FD00953,2025-09-07,22:35,C0117,Hyderabad,Gachibowli,Wrap & Roll,Fast Food,Delivered,Cash,833.53,125.03,29,35.43,772.93,52,5.0,35,3
+FD00954,2025-02-26,11:35,C0259,Chennai,Anna Nagar,Pizza Planet,Italian,Delivered,Credit Card,847.38,42.37,35,40.25,880.26,62,11.8,27,2
+FD00955,2025-07-23,18:12,C0186,Mumbai,Bandra,Spice Route,Indian,Cancelled,Credit Card,300.93,15.05,39,14.29,339.17,56,2.7,34,5
+FD00956,2025-12-22,18:10,C0218,Bengaluru,Whitefield,Wok Express,Chinese,Refunded,Credit Card,691.12,103.67,25,29.37,641.82,40,6.9,14,5
+FD00957,2025-05-23,10:25,C0343,Bengaluru,HSR Layout,Pasta House,Italian,Delivered,Debit Card,927.33,92.73,35,41.73,911.33,50,8.9,14,5
+FD00958,2025-04-17,21:39,C0125,Delhi,Dwarka,Spice Route,Indian,Delivered,Cash,751.69,0.0,25,37.58,814.27,55,9.4,15,5
+FD00959,2025-03-23,20:26,C0345,Hyderabad,Kukatpally,Green Bowl,Healthy,Delivered,Credit Card,341.34,17.07,19,16.21,359.48,29,2.5,18,5
+FD00960,2025-04-16,17:09,C0242,Chennai,Anna Nagar,Dosa Corner,South Indian,Delivered,Credit Card,148.72,0.0,39,7.44,195.16,47,2.1,26,5
+FD00961,2025-12-05,17:19,C0131,Pune,Wakad,Cafe Mocha,Cafe,Refunded,UPI,634.13,0.0,19,31.71,684.84,63,10.6,20,5
+FD00962,2025-11-17,17:27,C0309,Delhi,Saket,Cafe Mocha,Cafe,Delivered,Debit Card,700.06,70.01,29,31.5,690.55,42,2.1,26,5
+FD00963,2025-05-04,20:31,C0129,Chennai,T Nagar,Taco Town,Mexican,Refunded,Debit Card,185.89,0.0,29,9.29,224.18,55,4.0,33,4
+FD00964,2025-02-12,10:06,C0250,Chennai,T Nagar,Green Bowl,Healthy,Delivered,Cash,614.49,0.0,39,30.72,684.21,59,3.9,31,5
+FD00965,2025-11-07,18:55,C0310,Chennai,T Nagar,Spice Route,Indian,Delivered,Cash,627.35,94.1,49,26.66,608.91,48,2.0,28,5
+FD00966,2025-07-21,21:47,C0322,Pune,Viman Nagar,Wrap & Roll,Fast Food,Cancelled,Cash,778.39,77.84,39,35.03,774.58,54,11.3,11,5
+FD00967,2025-12-09,10:13,C0350,Delhi,Saket,Spice Route,Indian,Delivered,Debit Card,650.72,32.54,19,30.91,668.09,61,9.8,23,4
+FD00968,2025-06-30,13:17,C0165,Hyderabad,Gachibowli,Dosa Corner,South Indian,Delivered,Cash,511.15,25.56,25,24.28,534.87,56,9.5,27,5
+FD00969,2025-06-28,22:52,C0047,Mumbai,Dadar,Wok Express,Chinese,Refunded,Cash,410.35,61.55,39,17.44,405.24,77,10.2,35,3
+FD00970,2025-06-10,19:31,C0082,Chennai,Velachery,Taco Town,Mexican,Delivered,Credit Card,303.74,30.37,29,13.67,316.04,72,5.8,35,4
+FD00971,2025-06-15,10:07,C0307,Mumbai,Borivali,Burger Barn,Fast Food,Cancelled,Cash,876.15,131.42,29,37.24,810.97,45,3.0,27,3
+FD00972,2025-05-15,12:45,C0043,Bengaluru,Jayanagar,Dosa Corner,South Indian,Refunded,Debit Card,461.37,46.14,19,20.76,454.99,56,4.2,35,5
+FD00973,2025-04-26,17:52,C0332,Pune,Hinjawadi,Pasta House,Italian,Delivered,Credit Card,265.56,13.28,19,12.61,283.89,61,10.2,17,4
+FD00974,2025-03-16,10:18,C0096,Mumbai,Andheri,Sushi Street,Japanese,Cancelled,Cash,531.45,53.15,35,23.92,537.22,73,12.0,27,3
+FD00975,2025-11-18,19:56,C0040,Hyderabad,Kondapur,Cafe Mocha,Cafe,Delivered,Credit Card,785.41,39.27,29,37.31,812.45,49,5.0,21,5
+FD00976,2025-06-14,21:15,C0310,Delhi,Lajpat Nagar,Pizza Planet,Italian,Delivered,Credit Card,218.26,32.74,49,9.28,243.8,49,4.4,27,5
+FD00977,2025-06-28,21:44,C0012,Chennai,OMR,Green Bowl,Healthy,Delivered,Cash,516.88,77.53,19,21.97,480.32,55,5.8,29,5
+FD00978,2025-10-14,20:03,C0015,Bengaluru,HSR Layout,Cafe Mocha,Cafe,Refunded,Cash,259.78,12.99,19,12.34,278.13,49,7.3,18,5
+FD00979,2025-08-09,21:48,C0209,Mumbai,Dadar,Green Bowl,Healthy,Refunded,Credit Card,676.06,33.8,39,32.11,713.37,55,4.4,31,4
+FD00980,2025-10-04,20:37,C0272,Bengaluru,Indiranagar,Sushi Street,Japanese,Delivered,Cash,182.91,9.15,39,8.69,221.45,88,11.8,34,5
+FD00981,2025-03-24,21:12,C0351,Mumbai,Borivali,Pizza Planet,Italian,Delivered,Cash,816.95,0.0,49,40.85,906.8,60,2.3,33,5
+FD00982,2025-07-28,16:44,C0047,Hyderabad,Madhapur,Dosa Corner,South Indian,Delivered,Credit Card,288.22,14.41,29,13.69,316.5,66,5.7,32,4
+FD00983,2025-05-14,16:12,C0350,Mumbai,Powai,Wrap & Roll,Fast Food,Delivered,Debit Card,652.74,32.64,35,31.01,686.11,49,3.8,26,5
+FD00984,2025-02-18,12:00,C0089,Delhi,Dwarka,Spice Route,Indian,Cancelled,Credit Card,404.76,20.24,19,19.23,422.75,52,5.1,28,2
+FD00985,2025-11-22,19:31,C0091,Mumbai,Borivali,Green Bowl,Healthy,Delivered,Credit Card,930.38,0.0,49,46.52,1025.9,57,5.1,29,5
+FD00986,2025-08-16,10:39,C0086,Pune,Wakad,Wok Express,Chinese,Delivered,UPI,793.84,39.69,29,37.71,820.86,61,8.5,21,5
+FD00987,2025-09-12,13:38,C0252,Mumbai,Borivali,Dosa Corner,South Indian,Delivered,Credit Card,899.63,134.94,35,38.23,837.92,52,8.4,13,3
+FD00988,2025-07-26,10:22,C0270,Pune,Baner,Wrap & Roll,Fast Food,Cancelled,Cash,713.19,106.98,19,30.31,655.52,48,8.3,12,4
+FD00989,2025-10-07,20:12,C0165,Bengaluru,Koramangala,Pizza Planet,Italian,Refunded,Cash,502.8,0.0,29,25.14,556.94,45,5.4,23,4
+FD00990,2025-11-09,16:19,C0293,Hyderabad,Kondapur,Wrap & Roll,Fast Food,Delivered,Credit Card,706.11,105.92,19,30.01,649.2,39,4.4,12,5
+FD00991,2025-11-25,15:47,C0261,Pune,Wakad,Spice Route,Indian,Delivered,Credit Card,178.24,8.91,35,8.47,212.8,75,11.6,21,5
+FD00992,2025-09-18,15:43,C0106,Chennai,Adyar,Green Bowl,Healthy,Refunded,UPI,219.91,0.0,25,11.0,255.91,38,1.8,20,3
+FD00993,2025-01-24,16:13,C0023,Chennai,Adyar,Burger Barn,Fast Food,Delivered,Credit Card,143.84,0.0,49,7.19,200.03,63,11.9,15,5
+FD00994,2025-03-14,19:15,C0006,Delhi,Rohini,Taco Town,Mexican,Refunded,Cash,691.12,34.56,25,32.83,714.39,72,11.1,33,4
+FD00995,2025-07-31,16:17,C0060,Mumbai,Dadar,Burger Barn,Fast Food,Refunded,Credit Card,626.1,62.61,19,28.17,610.66,60,5.9,34,5
+FD00996,2025-09-08,11:11,C0146,Delhi,Rohini,Pizza Planet,Italian,Refunded,Debit Card,904.24,45.21,49,42.95,950.98,55,5.4,32,5
+FD00997,2025-02-25,22:07,C0199,Hyderabad,Madhapur,Wok Express,Chinese,Delivered,Credit Card,589.35,58.94,25,26.52,581.93,70,12.0,26,4
+FD00998,2025-02-12,22:44,C0258,Pune,Hinjawadi,Taco Town,Mexican,Delivered,Credit Card,638.41,63.84,49,28.73,652.3,57,7.6,24,2
+FD00999,2025-04-18,21:20,C0150,Pune,Wakad,Spice Route,Indian,Delivered,UPI,908.36,45.42,29,43.15,935.09,51,6.1,21,4
+FD01000,2025-04-26,12:40,C0083,Mumbai,Powai,Wrap & Roll,Fast Food,Delivered,Credit Card,724.16,0.0,35,36.21,795.37,49,7.6,17,4
+FD01001,2025-10-08,15:03,C0351,Pune,Kothrud,Taco Town,Mexican,Refunded,Credit Card,559.62,0.0,39,27.98,626.6,51,9.0,15,5
+FD01002,2025-01-04,16:00,C0333,Delhi,Dwarka,Taco Town,Mexican,Refunded,Cash,762.64,0.0,25,38.13,825.77,44,7.2,11,2
+FD01003,2025-10-20,20:24,C0079,Bengaluru,Jayanagar,Taco Town,Mexican,Delivered,Cash,504.23,0.0,49,25.21,578.44,57,3.8,29,4
+FD01004,2025-10-02,15:14,C0154,Mumbai,Powai,Wrap & Roll,Fast Food,Delivered,Credit Card,732.09,73.21,29,32.94,720.82,57,9.1,21,4
+FD01005,2025-01-22,17:26,C0228,Chennai,OMR,Green Bowl,Healthy,Delivered,Cash,939.87,0.0,49,46.99,1035.86,56,11.4,16,5
+FD01006,2025-08-26,15:21,C0338,Bengaluru,HSR Layout,Pizza Planet,Italian,Delivered,Debit Card,725.88,0.0,25,36.29,787.17,54,3.1,32,3
+FD01007,2025-08-26,18:55,C0320,Hyderabad,Kondapur,Wrap & Roll,Fast Food,Delivered,Cash,388.59,38.86,25,17.49,392.22,34,7.0,13,5
+FD01008,2025-01-27,13:13,C0291,Bengaluru,Jayanagar,Pizza Planet,Italian,Delivered,Credit Card,674.32,101.15,35,28.66,636.83,41,1.3,24,3
+FD01009,2025-05-20,21:43,C0162,Delhi,Saket,Wrap & Roll,Fast Food,Delivered,UPI,465.52,0.0,25,23.28,513.8,50,6.2,20,5
+FD01010,2025-12-13,11:50,C0078,Pune,Kothrud,Spice Route,Indian,Delivered,Credit Card,147.02,0.0,29,7.35,183.37,62,11.2,20,4
+FD01011,2025-06-07,11:23,C0078,Delhi,Rohini,Sushi Street,Japanese,Delivered,Credit Card,872.66,87.27,35,39.27,859.66,48,2.9,32,3
+FD01012,2025-08-01,11:34,C0059,Delhi,Karol Bagh,Pizza Planet,Italian,Delivered,Credit Card,594.95,59.5,49,26.77,611.22,81,10.3,32,4
+FD01013,2025-08-16,11:48,C0094,Pune,Hinjawadi,Taco Town,Mexican,Delivered,Cash,522.98,52.3,25,23.53,519.21,69,8.6,28,5
+FD01014,2025-01-11,17:42,C0077,Delhi,Rohini,Dosa Corner,South Indian,Delivered,UPI,940.13,47.01,19,44.66,956.78,37,7.9,14,5
+FD01015,2025-12-09,13:40,C0187,Bengaluru,Koramangala,Cafe Mocha,Cafe,Cancelled,Debit Card,782.15,0.0,29,39.11,850.26,59,6.4,35,5
+FD01016,2025-04-09,18:17,C0222,Delhi,Dwarka,The Biryani Co.,Indian,Refunded,Debit Card,398.04,0.0,19,19.9,436.94,48,8.7,17,4
+FD01017,2025-01-21,14:47,C0241,Chennai,T Nagar,Wrap & Roll,Fast Food,Delivered,Cash,205.0,30.75,19,8.71,201.96,39,1.1,29,3
+FD01018,2025-07-18,10:44,C0178,Chennai,Anna Nagar,Cafe Mocha,Cafe,Delivered,Debit Card,443.86,22.19,39,21.08,481.75,58,8.8,23,3
+FD01019,2025-10-10,13:31,C0125,Bengaluru,Koramangala,Wok Express,Chinese,Delivered,UPI,879.82,0.0,49,43.99,972.81,71,10.9,26,5
+FD01020,2025-04-01,15:04,C0317,Mumbai,Borivali,Green Bowl,Healthy,Refunded,UPI,770.89,0.0,19,38.54,828.43,48,9.1,10,4
+FD01021,2025-03-21,19:40,C0047,Hyderabad,Kondapur,Wrap & Roll,Fast Food,Refunded,UPI,225.72,0.0,19,11.29,256.01,34,3.2,14,3
+FD01022,2025-08-10,22:43,C0254,Mumbai,Bandra,Spice Route,Indian,Refunded,Credit Card,720.75,72.08,29,32.43,710.1,43,3.1,26,5
+FD01023,2025-08-29,14:46,C0097,Chennai,OMR,Spice Route,Indian,Delivered,UPI,498.44,74.77,19,21.18,463.85,59,11.7,15,5
+FD01024,2025-12-26,22:04,C0212,Mumbai,Bandra,Dosa Corner,South Indian,Delivered,Debit Card,752.59,0.0,25,37.63,815.22,81,10.2,30,4
+FD01025,2025-04-22,16:16,C0221,Bengaluru,Whitefield,Pasta House,Italian,Delivered,UPI,145.66,7.28,29,6.92,174.3,16,1.7,12,2
+FD01026,2025-12-12,22:57,C0349,Chennai,T Nagar,Spice Route,Indian,Cancelled,UPI,931.51,0.0,29,46.58,1007.09,78,11.1,34,4
+FD01027,2025-10-19,14:46,C0301,Bengaluru,HSR Layout,Dosa Corner,South Indian,Delivered,Credit Card,741.18,74.12,29,33.35,729.41,50,9.4,19,3
+FD01028,2025-01-22,21:22,C0198,Hyderabad,Banjara Hills,The Biryani Co.,Indian,Delivered,Cash,402.74,40.27,35,18.12,415.59,59,2.7,24,5
+FD01029,2025-01-13,12:50,C0112,Bengaluru,HSR Layout,Wrap & Roll,Fast Food,Delivered,UPI,261.0,13.05,19,12.4,279.35,77,10.0,35,5
+FD01030,2025-01-09,16:30,C0143,Mumbai,Powai,Dosa Corner,South Indian,Delivered,Credit Card,300.18,30.02,35,13.51,318.67,58,10.1,19,5
+FD01031,2025-04-08,17:38,C0312,Chennai,T Nagar,Taco Town,Mexican,Refunded,Debit Card,492.44,0.0,35,24.62,552.06,45,4.9,11,5
+FD01032,2025-03-14,13:33,C0220,Hyderabad,Madhapur,Taco Town,Mexican,Delivered,UPI,537.31,26.87,49,25.52,584.96,61,7.9,20,5
+FD01033,2025-11-03,12:33,C0168,Bengaluru,Koramangala,Cafe Mocha,Cafe,Cancelled,Credit Card,442.42,0.0,29,22.12,493.54,35,1.7,25,3
+FD01034,2025-06-10,20:58,C0294,Hyderabad,Kondapur,Pasta House,Italian,Delivered,Credit Card,416.01,20.8,49,19.76,463.97,60,11.6,14,5
+FD01035,2025-12-29,19:39,C0237,Mumbai,Bandra,The Biryani Co.,Indian,Cancelled,Debit Card,596.27,0.0,29,29.81,655.08,41,5.2,13,5
+FD01036,2025-02-04,17:24,C0318,Mumbai,Powai,Cafe Mocha,Cafe,Delivered,Cash,255.9,0.0,35,12.8,303.7,55,8.0,17,4
+FD01037,2025-10-15,12:50,C0032,Bengaluru,Koramangala,The Biryani Co.,Indian,Delivered,Credit Card,938.08,140.71,39,39.87,876.24,76,8.1,35,3
+FD01038,2025-09-26,22:32,C0334,Bengaluru,Whitefield,Taco Town,Mexican,Delivered,Cash,482.62,0.0,29,24.13,535.75,32,2.6,16,1
+FD01039,2025-02-10,15:29,C0311,Mumbai,Dadar,Wrap & Roll,Fast Food,Delivered,Cash,449.44,0.0,39,22.47,510.91,63,4.5,34,3
+FD01040,2025-05-26,12:37,C0193,Mumbai,Powai,Spice Route,Indian,Delivered,UPI,240.37,12.02,39,11.42,278.77,37,2.6,21,5
+FD01041,2025-11-18,16:41,C0068,Bengaluru,HSR Layout,Pizza Planet,Italian,Delivered,Cash,404.55,0.0,49,20.23,473.78,42,7.2,20,2
+FD01042,2025-02-02,11:08,C0036,Mumbai,Andheri,Pasta House,Italian,Delivered,Cash,272.34,0.0,19,13.62,304.96,41,4.7,21,4
+FD01043,2025-07-25,18:03,C0123,Delhi,Karol Bagh,Wrap & Roll,Fast Food,Delivered,UPI,779.68,0.0,39,38.98,857.66,52,5.9,16,4
+FD01044,2025-11-27,20:35,C0079,Pune,Kothrud,Wrap & Roll,Fast Food,Delivered,Credit Card,822.74,0.0,35,41.14,898.88,38,3.4,11,4
+FD01045,2025-09-14,15:20,C0019,Hyderabad,Banjara Hills,Spice Route,Indian,Delivered,Credit Card,553.3,27.66,35,26.28,586.92,66,8.9,31,3
+FD01046,2025-04-28,19:31,C0322,Pune,Viman Nagar,Cafe Mocha,Cafe,Delivered,Debit Card,205.31,10.27,39,9.75,243.79,43,3.3,22,5
+FD01047,2025-05-17,18:23,C0015,Delhi,Karol Bagh,Pizza Planet,Italian,Delivered,Cash,816.21,122.43,29,34.69,757.47,40,4.6,16,4
+FD01048,2025-11-05,20:42,C0292,Delhi,Karol Bagh,Green Bowl,Healthy,Delivered,Debit Card,289.71,0.0,35,14.49,339.2,79,11.3,33,3
+FD01049,2025-12-20,20:13,C0171,Delhi,Rohini,Dosa Corner,South Indian,Delivered,Credit Card,515.66,0.0,39,25.78,580.44,45,6.6,16,3
+FD01050,2025-09-13,21:24,C0342,Chennai,Anna Nagar,The Biryani Co.,Indian,Delivered,Credit Card,937.23,140.58,25,39.83,861.48,60,7.2,25,4
+FD01051,2025-02-09,19:06,C0189,Pune,Kothrud,Sushi Street,Japanese,Delivered,Credit Card,180.52,0.0,29,9.03,218.55,45,5.9,19,3
+FD01052,2025-11-27,13:27,C0105,Chennai,Anna Nagar,Wok Express,Chinese,Delivered,UPI,366.78,0.0,29,18.34,414.12,23,4.3,13,4
+FD01053,2025-11-22,21:43,C0360,Pune,Baner,Pizza Planet,Italian,Delivered,Cash,151.62,0.0,49,7.58,208.2,60,10.6,24,4
+FD01054,2025-02-02,21:44,C0090,Mumbai,Bandra,Wok Express,Chinese,Delivered,UPI,462.01,46.2,19,20.79,455.6,49,5.8,25,4
+FD01055,2025-10-23,10:42,C0001,Pune,Viman Nagar,Cafe Mocha,Cafe,Delivered,UPI,368.07,36.81,25,16.56,372.82,48,8.4,10,5
+FD01056,2025-10-16,16:35,C0242,Chennai,T Nagar,Green Bowl,Healthy,Delivered,Credit Card,719.61,0.0,29,35.98,784.59,44,7.6,12,4
+FD01057,2025-07-11,20:57,C0345,Bengaluru,Jayanagar,Pasta House,Italian,Delivered,Cash,258.01,12.9,35,12.26,292.37,50,5.4,28,4
+FD01058,2025-12-12,18:26,C0349,Bengaluru,HSR Layout,Wok Express,Chinese,Delivered,Credit Card,627.74,0.0,29,31.39,688.13,59,6.1,30,5
+FD01059,2025-01-22,15:32,C0058,Chennai,Velachery,Sushi Street,Japanese,Delivered,UPI,416.74,0.0,39,20.84,476.58,54,3.3,35,4
+FD01060,2025-09-24,11:36,C0060,Pune,Viman Nagar,Pasta House,Italian,Delivered,Debit Card,678.36,0.0,49,33.92,761.28,65,8.8,31,4
+FD01061,2025-07-11,18:59,C0233,Hyderabad,Kukatpally,Wrap & Roll,Fast Food,Delivered,Credit Card,803.68,0.0,39,40.18,882.86,60,5.5,33,5
+FD01062,2025-12-22,22:12,C0208,Chennai,Adyar,Pasta House,Italian,Delivered,Debit Card,787.95,78.8,25,35.46,769.61,74,11.5,32,4
+FD01063,2025-04-18,18:40,C0061,Pune,Hinjawadi,Spice Route,Indian,Delivered,Cash,153.14,7.66,19,7.27,171.75,55,10.1,15,4
+FD01064,2025-07-03,20:25,C0326,Pune,Wakad,Burger Barn,Fast Food,Delivered,UPI,417.97,20.9,25,19.85,441.92,55,7.8,23,5
+FD01065,2025-12-14,17:02,C0351,Hyderabad,Kondapur,Dosa Corner,South Indian,Cancelled,Cash,165.14,16.51,35,7.43,191.06,48,2.1,34,4
+FD01066,2025-01-14,16:02,C0049,Hyderabad,Gachibowli,The Biryani Co.,Indian,Delivered,Cash,344.25,0.0,19,17.21,380.46,67,10.1,33,5
+FD01067,2025-07-14,21:21,C0346,Mumbai,Borivali,The Biryani Co.,Indian,Refunded,UPI,167.82,8.39,39,7.97,206.4,44,3.4,24,3
+FD01068,2025-09-17,17:04,C0061,Delhi,Saket,The Biryani Co.,Indian,Cancelled,Cash,362.54,54.38,35,15.41,358.57,67,9.0,30,4
+FD01069,2025-03-31,17:18,C0199,Mumbai,Andheri,Burger Barn,Fast Food,Refunded,Credit Card,626.91,62.69,19,28.21,611.43,64,11.7,14,4
+FD01070,2025-07-12,10:19,C0060,Mumbai,Bandra,Dosa Corner,South Indian,Delivered,UPI,841.11,126.17,35,35.75,785.69,62,5.9,32,5
+FD01071,2025-03-26,12:08,C0055,Chennai,OMR,Sushi Street,Japanese,Refunded,Cash,159.18,15.92,29,7.16,179.42,29,1.2,23,5
+FD01072,2025-08-31,10:17,C0125,Hyderabad,Kukatpally,Cafe Mocha,Cafe,Delivered,Credit Card,482.03,0.0,19,24.1,525.13,54,4.9,31,4
+FD01073,2025-03-03,10:10,C0299,Pune,Wakad,Pizza Planet,Italian,Cancelled,Cash,678.36,67.84,49,30.53,690.05,39,7.1,21,5
+FD01074,2025-03-01,18:02,C0269,Mumbai,Bandra,Pizza Planet,Italian,Delivered,Debit Card,383.28,38.33,19,17.25,381.2,43,6.6,11,1
+FD01075,2025-10-27,18:00,C0325,Bengaluru,Whitefield,Dosa Corner,South Indian,Delivered,UPI,885.79,88.58,25,39.86,862.07,57,6.2,31,4
+FD01076,2025-03-16,20:08,C0321,Delhi,Saket,Wok Express,Chinese,Delivered,Debit Card,526.93,0.0,39,26.35,592.28,51,7.9,17,4
+FD01077,2025-04-26,14:26,C0116,Pune,Baner,Spice Route,Indian,Delivered,Credit Card,845.24,84.52,19,38.04,817.76,64,9.0,31,5
+FD01078,2025-09-03,19:50,C0222,Delhi,Karol Bagh,Wrap & Roll,Fast Food,Cancelled,UPI,846.22,0.0,25,42.31,913.53,52,4.2,26,5
+FD01079,2025-08-02,11:35,C0310,Pune,Hinjawadi,Wrap & Roll,Fast Food,Delivered,Debit Card,172.36,8.62,35,8.19,206.93,63,8.2,24,5
+FD01080,2025-06-07,17:32,C0241,Hyderabad,Banjara Hills,Cafe Mocha,Cafe,Cancelled,Debit Card,617.54,92.63,49,26.25,600.16,64,8.3,29,5
+FD01081,2025-02-16,21:31,C0166,Bengaluru,Jayanagar,Pasta House,Italian,Refunded,Credit Card,639.26,0.0,29,31.96,700.22,67,11.3,18,4
+FD01082,2025-10-17,13:22,C0314,Bengaluru,Whitefield,Dosa Corner,South Indian,Delivered,Credit Card,559.31,55.93,29,25.17,557.55,51,5.7,29,5
+FD01083,2025-12-19,14:12,C0127,Chennai,Anna Nagar,Cafe Mocha,Cafe,Delivered,Credit Card,579.65,28.98,25,27.53,603.2,64,6.7,28,4
+FD01084,2025-11-03,22:40,C0236,Bengaluru,Whitefield,Wrap & Roll,Fast Food,Delivered,Debit Card,795.76,39.79,25,37.8,818.77,67,8.9,25,5
+FD01085,2025-03-16,14:38,C0282,Pune,Viman Nagar,Wok Express,Chinese,Delivered,Debit Card,922.88,138.43,35,39.22,858.67,42,3.1,12,4
+FD01086,2025-09-19,19:26,C0072,Mumbai,Powai,Spice Route,Indian,Delivered,Credit Card,935.08,93.51,39,42.08,922.65,48,5.8,25,4
+FD01087,2025-03-04,15:48,C0339,Pune,Kothrud,Wok Express,Chinese,Delivered,UPI,364.66,54.7,39,15.5,364.46,60,9.6,14,3
+FD01088,2025-01-06,11:21,C0283,Delhi,Rohini,Burger Barn,Fast Food,Cancelled,Debit Card,488.14,0.0,25,24.41,537.55,57,7.3,29,4
+FD01089,2025-05-02,12:01,C0139,Delhi,Lajpat Nagar,Dosa Corner,South Indian,Delivered,Cash,757.5,0.0,35,37.88,830.38,62,7.8,27,5
+FD01090,2025-03-05,11:15,C0158,Hyderabad,Madhapur,Green Bowl,Healthy,Delivered,Cash,512.2,0.0,25,25.61,562.81,34,2.2,18,4
+FD01091,2025-10-24,19:54,C0195,Hyderabad,Banjara Hills,Green Bowl,Healthy,Refunded,UPI,328.07,0.0,35,16.4,379.47,51,5.9,24,5
+FD01092,2025-10-05,22:17,C0227,Mumbai,Dadar,Taco Town,Mexican,Delivered,Credit Card,779.57,116.94,29,33.13,724.76,35,6.5,10,5
+FD01093,2025-07-10,12:45,C0119,Pune,Wakad,Cafe Mocha,Cafe,Delivered,Cash,693.46,0.0,35,34.67,763.13,36,4.5,16,4
+FD01094,2025-11-04,17:01,C0185,Chennai,OMR,Green Bowl,Healthy,Refunded,Cash,662.84,0.0,35,33.14,730.98,51,1.2,35,5
+FD01095,2025-01-11,17:27,C0300,Chennai,T Nagar,Taco Town,Mexican,Delivered,Credit Card,212.46,10.62,29,10.09,240.93,49,5.0,18,3
+FD01096,2025-01-19,16:23,C0269,Pune,Hinjawadi,Wok Express,Chinese,Cancelled,Debit Card,712.75,0.0,19,35.64,767.39,63,7.1,32,4
+FD01097,2025-08-20,12:18,C0294,Mumbai,Dadar,Burger Barn,Fast Food,Delivered,Credit Card,845.52,0.0,25,42.28,912.8,47,2.8,19,5
+FD01098,2025-05-28,18:30,C0092,Hyderabad,Madhapur,Green Bowl,Healthy,Refunded,UPI,153.92,0.0,39,7.7,200.62,31,1.7,12,3
+FD01099,2025-08-25,18:48,C0259,Bengaluru,Whitefield,Pizza Planet,Italian,Delivered,UPI,572.26,0.0,25,28.61,625.87,62,10.4,20,1
+FD01100,2025-07-21,12:10,C0233,Pune,Baner,Pizza Planet,Italian,Delivered,Credit Card,825.7,0.0,39,41.29,905.99,61,9.6,28,4
+FD01101,2025-12-30,11:45,C0203,Mumbai,Bandra,Wrap & Roll,Fast Food,Delivered,Cash,630.87,0.0,19,31.54,681.41,18,1.0,14,5
+FD01102,2025-09-26,17:41,C0065,Delhi,Rohini,Sushi Street,Japanese,Cancelled,UPI,607.75,60.78,29,27.35,603.32,44,2.8,23,5
+FD01103,2025-04-16,11:38,C0223,Bengaluru,Koramangala,Wok Express,Chinese,Delivered,Credit Card,629.56,62.96,35,28.33,629.93,43,5.1,19,1
+FD01104,2025-08-19,19:50,C0130,Chennai,Velachery,Wrap & Roll,Fast Food,Delivered,Cash,782.95,78.3,25,35.23,764.88,56,10.9,10,5
+FD01105,2025-07-24,17:45,C0239,Hyderabad,Kondapur,Green Bowl,Healthy,Delivered,Cash,515.27,51.53,19,23.19,505.93,60,10.9,14,2
+FD01106,2025-12-01,16:04,C0159,Delhi,Rohini,Dosa Corner,South Indian,Delivered,Credit Card,805.09,120.76,35,34.22,753.55,38,1.7,25,4
+FD01107,2025-01-06,11:09,C0178,Chennai,OMR,Burger Barn,Fast Food,Refunded,Debit Card,188.51,28.28,25,8.01,193.24,47,5.1,26,5
+FD01108,2025-05-26,15:03,C0290,Delhi,Lajpat Nagar,Wok Express,Chinese,Cancelled,UPI,855.66,85.57,35,38.5,843.59,47,8.3,11,5
+FD01109,2025-03-20,16:21,C0022,Chennai,T Nagar,Cafe Mocha,Cafe,Delivered,UPI,725.26,36.26,25,34.45,748.45,81,11.1,34,4
+FD01110,2025-06-05,10:08,C0001,Mumbai,Dadar,Sushi Street,Japanese,Cancelled,UPI,296.87,0.0,35,14.84,346.71,52,3.8,28,5
+FD01111,2025-03-25,10:16,C0191,Chennai,T Nagar,Wok Express,Chinese,Delivered,Cash,317.47,0.0,49,15.87,382.34,18,1.9,13,5
+FD01112,2025-05-13,19:35,C0350,Delhi,Rohini,Wrap & Roll,Fast Food,Refunded,Debit Card,678.6,101.79,25,28.84,630.65,74,10.2,31,5
+FD01113,2025-11-01,22:57,C0154,Mumbai,Bandra,Spice Route,Indian,Cancelled,Debit Card,491.44,24.57,29,23.34,519.21,48,6.5,19,5
+FD01114,2025-02-24,12:35,C0205,Mumbai,Bandra,Green Bowl,Healthy,Refunded,Cash,516.12,0.0,19,25.81,560.93,52,6.6,27,4
+FD01115,2025-10-18,15:19,C0171,Pune,Hinjawadi,Pizza Planet,Italian,Delivered,Debit Card,644.68,0.0,29,32.23,705.91,45,5.5,23,5
+FD01116,2025-03-02,14:15,C0173,Hyderabad,Banjara Hills,Taco Town,Mexican,Delivered,Credit Card,616.62,61.66,35,27.75,617.71,42,3.7,19,5
+FD01117,2025-11-03,15:37,C0332,Hyderabad,Gachibowli,Wok Express,Chinese,Cancelled,Credit Card,206.5,0.0,25,10.33,241.83,63,6.4,23,5
+FD01118,2025-01-27,10:30,C0021,Mumbai,Andheri,Pizza Planet,Italian,Refunded,Credit Card,376.05,18.8,49,17.86,424.11,64,4.9,32,5
+FD01119,2025-06-08,15:06,C0304,Pune,Wakad,Wok Express,Chinese,Delivered,Debit Card,940.43,141.06,19,39.97,858.34,41,2.9,35,3
+FD01120,2025-11-12,18:04,C0255,Delhi,Rohini,Pizza Planet,Italian,Delivered,Credit Card,192.6,28.89,29,8.19,200.9,79,9.5,30,5
+FD01121,2025-12-19,14:02,C0121,Hyderabad,Kondapur,Wrap & Roll,Fast Food,Delivered,Debit Card,271.87,27.19,35,12.23,291.91,44,4.4,26,4
+FD01122,2025-12-08,15:13,C0230,Mumbai,Dadar,Pizza Planet,Italian,Delivered,Credit Card,709.62,0.0,19,35.48,764.1,62,10.6,28,3
+FD01123,2025-03-18,21:04,C0301,Bengaluru,Koramangala,Cafe Mocha,Cafe,Delivered,Debit Card,399.16,0.0,49,19.96,468.12,56,5.5,23,5
+FD01124,2025-12-30,13:57,C0130,Hyderabad,Gachibowli,Dosa Corner,South Indian,Delivered,Cash,266.79,0.0,29,13.34,309.13,22,1.3,11,5
+FD01125,2025-04-06,17:29,C0291,Chennai,T Nagar,Cafe Mocha,Cafe,Delivered,Credit Card,838.69,83.87,25,37.74,817.56,74,11.6,33,5
+FD01126,2025-01-04,22:10,C0143,Bengaluru,HSR Layout,Wok Express,Chinese,Delivered,Credit Card,534.38,26.72,25,25.38,558.04,37,3.6,14,5
+FD01127,2025-04-03,16:02,C0076,Pune,Viman Nagar,Cafe Mocha,Cafe,Delivered,Debit Card,417.8,62.67,29,17.76,401.89,28,2.2,10,3
+FD01128,2025-12-15,20:54,C0021,Chennai,OMR,Burger Barn,Fast Food,Cancelled,Cash,570.0,85.5,39,24.23,547.73,36,3.2,29,5
+FD01129,2025-10-30,18:18,C0238,Delhi,Karol Bagh,Spice Route,Indian,Cancelled,Credit Card,370.43,0.0,35,18.52,423.95,83,11.6,30,4
+FD01130,2025-06-11,19:14,C0272,Hyderabad,Kondapur,Burger Barn,Fast Food,Refunded,Credit Card,862.13,0.0,25,43.11,930.24,53,3.8,28,4
+FD01131,2025-01-21,13:52,C0328,Hyderabad,Madhapur,Taco Town,Mexican,Delivered,Debit Card,141.82,0.0,19,7.09,167.91,62,10.0,27,4
+FD01132,2025-11-04,20:03,C0169,Hyderabad,Kukatpally,Green Bowl,Healthy,Delivered,Credit Card,572.61,85.89,29,24.34,540.06,59,11.2,17,4
+FD01133,2025-10-07,20:12,C0344,Pune,Baner,Wok Express,Chinese,Delivered,Debit Card,406.31,0.0,35,20.32,461.63,30,2.4,13,5
+FD01134,2025-08-01,12:57,C0040,Hyderabad,Madhapur,Cafe Mocha,Cafe,Delivered,Credit Card,272.76,0.0,29,13.64,315.4,59,8.6,27,5
+FD01135,2025-03-04,10:15,C0343,Pune,Viman Nagar,Pizza Planet,Italian,Delivered,Debit Card,231.83,23.18,29,10.43,248.08,65,9.4,26,3
+FD01136,2025-02-12,15:50,C0045,Pune,Viman Nagar,Pizza Planet,Italian,Delivered,UPI,454.18,0.0,39,22.71,515.89,41,1.2,33,5
+FD01137,2025-03-25,12:21,C0263,Mumbai,Borivali,Cafe Mocha,Cafe,Delivered,Cash,573.2,57.32,49,25.79,590.67,28,4.7,10,3
+FD01138,2025-04-19,12:12,C0286,Delhi,Karol Bagh,Sushi Street,Japanese,Delivered,Cash,745.66,0.0,49,37.28,831.94,80,11.3,31,5
+FD01139,2025-07-18,15:41,C0004,Bengaluru,Whitefield,Spice Route,Indian,Cancelled,Debit Card,169.47,0.0,19,8.47,196.94,32,1.2,21,4
+FD01140,2025-08-26,11:08,C0175,Pune,Wakad,Pasta House,Italian,Delivered,UPI,594.74,0.0,39,29.74,663.48,50,6.4,25,5
+FD01141,2025-11-16,22:02,C0133,Chennai,Anna Nagar,Green Bowl,Healthy,Delivered,Cash,392.77,39.28,29,17.67,400.16,24,1.6,13,3
+FD01142,2025-03-20,14:21,C0146,Hyderabad,Gachibowli,Pasta House,Italian,Refunded,Debit Card,434.67,43.47,29,19.56,439.76,58,5.5,19,1
+FD01143,2025-04-05,21:05,C0296,Mumbai,Borivali,Sushi Street,Japanese,Delivered,Credit Card,625.63,0.0,29,31.28,685.91,59,11.7,13,3
+FD01144,2025-10-26,22:05,C0354,Mumbai,Andheri,Burger Barn,Fast Food,Delivered,Debit Card,392.31,58.85,39,16.67,389.13,67,8.8,35,5
+FD01145,2025-10-10,20:19,C0302,Pune,Baner,Spice Route,Indian,Refunded,UPI,392.63,39.26,19,17.67,390.04,44,4.0,20,5
+FD01146,2025-02-24,17:02,C0172,Hyderabad,Kondapur,Taco Town,Mexican,Cancelled,Credit Card,578.99,28.95,25,27.5,602.54,70,10.8,27,4
+FD01147,2025-04-05,20:58,C0123,Delhi,Dwarka,Wrap & Roll,Fast Food,Refunded,Cash,797.92,79.79,25,35.91,779.04,48,2.4,32,5
+FD01148,2025-01-03,20:33,C0342,Bengaluru,Jayanagar,Cafe Mocha,Cafe,Cancelled,Cash,768.77,0.0,35,38.44,842.21,23,1.7,17,4
+FD01149,2025-04-09,18:18,C0332,Bengaluru,Whitefield,Taco Town,Mexican,Delivered,Cash,928.71,92.87,39,41.79,916.63,41,3.7,18,4
+FD01150,2025-01-01,11:25,C0128,Delhi,Saket,Cafe Mocha,Cafe,Delivered,Credit Card,344.88,0.0,39,17.24,401.12,60,7.4,30,5
+FD01151,2025-12-31,10:14,C0357,Mumbai,Andheri,Cafe Mocha,Cafe,Delivered,UPI,198.48,19.85,25,8.93,212.56,56,11.6,18,5
+FD01152,2025-07-31,11:21,C0141,Mumbai,Dadar,Pizza Planet,Italian,Delivered,Cash,259.06,0.0,29,12.95,301.01,45,5.2,23,5
+FD01153,2025-12-06,13:54,C0222,Chennai,Velachery,Green Bowl,Healthy,Refunded,Cash,455.26,0.0,49,22.76,527.02,51,6.4,17,4
+FD01154,2025-03-23,10:50,C0008,Pune,Baner,Pasta House,Italian,Delivered,Cash,374.15,37.41,19,16.84,372.58,35,4.1,14,3
+FD01155,2025-09-29,11:37,C0225,Hyderabad,Kondapur,Burger Barn,Fast Food,Refunded,Credit Card,661.84,66.18,25,29.78,650.44,62,10.2,18,4
+FD01156,2025-01-09,22:15,C0268,Chennai,T Nagar,Taco Town,Mexican,Refunded,Debit Card,317.29,47.59,39,13.49,322.19,30,2.2,14,5
+FD01157,2025-12-20,11:17,C0343,Chennai,OMR,Burger Barn,Fast Food,Cancelled,Credit Card,744.59,0.0,19,37.23,800.82,32,3.7,13,5
+FD01158,2025-11-18,17:33,C0056,Pune,Hinjawadi,Spice Route,Indian,Cancelled,Debit Card,405.18,60.78,35,17.22,396.62,42,1.0,20,3
+FD01159,2025-08-06,14:44,C0024,Bengaluru,Jayanagar,Green Bowl,Healthy,Cancelled,Debit Card,649.37,97.41,39,27.6,618.56,34,2.1,21,4
+FD01160,2025-07-02,17:48,C0071,Mumbai,Borivali,Dosa Corner,South Indian,Delivered,Credit Card,539.45,53.95,39,24.28,548.78,48,1.8,32,5
+FD01161,2025-07-30,10:13,C0050,Hyderabad,Banjara Hills,Pasta House,Italian,Refunded,UPI,946.72,0.0,19,47.34,1013.06,60,5.9,27,4
+FD01162,2025-05-12,10:58,C0061,Delhi,Karol Bagh,Wok Express,Chinese,Delivered,UPI,942.97,141.45,35,40.08,876.6,42,4.7,12,4
+FD01163,2025-05-09,22:38,C0111,Delhi,Saket,Spice Route,Indian,Delivered,Cash,525.57,26.28,39,24.96,563.25,67,9.3,31,4
+FD01164,2025-06-19,11:05,C0232,Delhi,Lajpat Nagar,Green Bowl,Healthy,Delivered,Credit Card,889.1,44.46,19,42.23,905.87,45,4.8,32,4
+FD01165,2025-01-14,21:06,C0068,Chennai,OMR,Spice Route,Indian,Delivered,Debit Card,680.51,0.0,25,34.03,739.54,54,9.1,17,3
+FD01166,2025-08-24,10:42,C0154,Hyderabad,Madhapur,Sushi Street,Japanese,Refunded,Cash,248.96,0.0,49,12.45,310.41,38,5.0,16,5
+FD01167,2025-03-20,21:04,C0109,Mumbai,Dadar,Taco Town,Mexican,Cancelled,UPI,146.17,7.31,19,6.94,164.8,52,8.5,15,5
+FD01168,2025-03-20,16:06,C0303,Hyderabad,Madhapur,Cafe Mocha,Cafe,Cancelled,Debit Card,798.21,39.91,49,37.92,845.22,62,7.1,32,5
+FD01169,2025-08-20,12:53,C0011,Delhi,Lajpat Nagar,Wrap & Roll,Fast Food,Delivered,Credit Card,599.51,59.95,35,26.98,601.54,66,10.2,29,5
+FD01170,2025-07-27,14:24,C0058,Delhi,Karol Bagh,Wok Express,Chinese,Delivered,Cash,848.53,0.0,49,42.43,939.96,33,3.5,11,5
+FD01171,2025-07-22,20:37,C0124,Chennai,Velachery,Spice Route,Indian,Delivered,UPI,559.54,83.93,25,23.78,524.39,53,11.0,17,5
+FD01172,2025-06-23,18:34,C0072,Pune,Viman Nagar,Burger Barn,Fast Food,Delivered,Credit Card,408.98,0.0,25,20.45,454.43,52,6.4,23,5
+FD01173,2025-12-24,20:05,C0173,Delhi,Saket,Sushi Street,Japanese,Refunded,UPI,498.3,49.83,49,22.42,519.89,43,1.9,27,5
+FD01174,2025-01-17,22:00,C0353,Pune,Kothrud,Cafe Mocha,Cafe,Refunded,Credit Card,164.58,8.23,25,7.82,189.17,63,8.0,35,2
+FD01175,2025-09-04,22:06,C0259,Hyderabad,Kukatpally,Wrap & Roll,Fast Food,Refunded,Debit Card,440.95,66.14,19,18.74,412.55,57,11.9,14,5
+FD01176,2025-05-30,14:10,C0040,Pune,Wakad,Pizza Planet,Italian,Delivered,Credit Card,626.28,93.94,39,26.62,597.96,55,6.4,19,5
+FD01177,2025-03-31,22:18,C0126,Delhi,Lajpat Nagar,Spice Route,Indian,Cancelled,Cash,394.43,39.44,19,17.75,391.74,53,6.1,23,5
+FD01178,2025-06-26,20:21,C0077,Pune,Viman Nagar,Cafe Mocha,Cafe,Delivered,Debit Card,557.87,83.68,25,23.71,522.9,54,7.2,22,4
+FD01179,2025-09-19,13:20,C0107,Bengaluru,Indiranagar,Dosa Corner,South Indian,Delivered,Credit Card,391.2,0.0,39,19.56,449.76,46,1.5,33,2
+FD01180,2025-07-30,19:54,C0138,Delhi,Lajpat Nagar,The Biryani Co.,Indian,Refunded,UPI,640.65,0.0,39,32.03,711.68,38,3.0,26,2
+FD01181,2025-03-04,16:16,C0256,Delhi,Dwarka,Pasta House,Italian,Refunded,Credit Card,881.34,0.0,29,44.07,954.41,56,3.8,33,5
+FD01182,2025-09-22,13:24,C0205,Chennai,Velachery,Pasta House,Italian,Delivered,Debit Card,664.67,66.47,29,29.91,657.11,47,8.4,14,3
+FD01183,2025-03-29,18:36,C0110,Chennai,Anna Nagar,Taco Town,Mexican,Delivered,UPI,381.05,0.0,25,19.05,425.1,65,8.9,34,5
+FD01184,2025-06-08,22:16,C0149,Pune,Baner,Spice Route,Indian,Delivered,UPI,805.85,40.29,49,38.28,852.84,46,4.9,15,5
+FD01185,2025-04-06,16:50,C0144,Mumbai,Powai,Dosa Corner,South Indian,Delivered,Debit Card,580.21,0.0,29,29.01,638.22,51,1.3,33,4
+FD01186,2025-09-20,19:52,C0142,Delhi,Lajpat Nagar,Spice Route,Indian,Delivered,Debit Card,765.35,0.0,29,38.27,832.62,66,8.7,27,5
+FD01187,2025-03-10,17:39,C0107,Chennai,Adyar,Wrap & Roll,Fast Food,Refunded,Debit Card,697.49,0.0,29,34.87,761.36,47,1.6,30,5
+FD01188,2025-04-10,18:16,C0270,Delhi,Rohini,Cafe Mocha,Cafe,Delivered,Cash,238.97,0.0,25,11.95,275.92,25,2.0,12,5
+FD01189,2025-03-05,18:03,C0018,Delhi,Saket,Green Bowl,Healthy,Delivered,UPI,620.59,0.0,35,31.03,686.62,39,5.5,14,5
+FD01190,2025-02-12,22:39,C0269,Delhi,Karol Bagh,Dosa Corner,South Indian,Cancelled,UPI,943.05,0.0,35,47.15,1025.2,65,9.6,23,5
+FD01191,2025-01-06,12:13,C0171,Pune,Kothrud,Sushi Street,Japanese,Cancelled,Cash,226.46,22.65,19,10.19,233.0,54,10.2,14,5
+FD01192,2025-11-23,21:31,C0178,Bengaluru,Koramangala,Sushi Street,Japanese,Cancelled,Credit Card,236.96,23.7,19,10.66,242.92,51,3.4,31,4
+FD01193,2025-01-30,11:19,C0014,Delhi,Dwarka,Wok Express,Chinese,Delivered,Credit Card,845.38,126.81,29,35.93,783.5,50,4.2,27,4
+FD01194,2025-07-28,13:10,C0215,Chennai,Velachery,Green Bowl,Healthy,Delivered,UPI,631.32,94.7,25,26.83,588.45,51,6.0,17,4
+FD01195,2025-02-17,14:59,C0203,Pune,Viman Nagar,Pizza Planet,Italian,Delivered,Cash,560.94,56.09,49,25.24,579.09,55,7.9,21,4
+FD01196,2025-08-11,22:47,C0029,Pune,Wakad,Cafe Mocha,Cafe,Delivered,Credit Card,217.75,0.0,35,10.89,263.64,51,11.4,11,5
+FD01197,2025-07-04,16:25,C0175,Delhi,Dwarka,Spice Route,Indian,Delivered,Debit Card,452.89,45.29,19,20.38,446.98,61,3.3,33,4
+FD01198,2025-01-27,16:32,C0074,Delhi,Saket,Taco Town,Mexican,Delivered,Credit Card,603.35,60.34,49,27.15,619.16,59,9.4,23,5
+FD01199,2025-09-26,14:18,C0282,Chennai,Adyar,Wok Express,Chinese,Cancelled,Credit Card,336.1,50.41,19,14.28,318.97,61,9.6,24,5
+FD01200,2025-07-28,10:13,C0311,Mumbai,Powai,Sushi Street,Japanese,Refunded,UPI,726.32,0.0,19,36.32,781.64,52,6.0,21,5

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Delivery | Business Analytics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">f</span><span>food<span class="brand-light">lytics</span></span></div>
+    <div class="side-label">WORKSPACE</div>
+    <a class="nav active" href="/"><span>▦</span> Overview</a>
+    <div class="side-label">INSIGHTS</div>
+    <a class="nav" href="#performance"><span>↗</span> Performance</a>
+    <a class="nav" href="#orders"><span>▤</span> Recent orders</a>
+    <div class="sidebar-bottom"><div class="live-dot"></div><span>Analytics engine online</span><small>DEMO DATA · 2025</small></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div><div class="eyebrow">BUSINESS INTELLIGENCE / OVERVIEW</div><h1>Food delivery analytics</h1><p class="sub">A clear view of orders, revenue and customer experience.</p></div>
+      <div class="top-right"><span class="period-pill"><i></i> Dataset · Jan–Dec 2025</span><div class="avatar">FA</div></div>
+    </header>
+
+    <section class="filter-panel">
+      <div class="filter-heading"><div><b>Explore your data</b><span>Refine the dashboard using filters</span></div><button id="resetBtn" class="reset">↺ Reset filters</button></div>
+      <div class="filters">
+        <label> CITY <select id="city"><option>All</option>{% for c in cities %}<option>{{c}}</option>{% endfor %}</select></label>
+        <label> CUISINE <select id="cuisine"><option>All</option>{% for c in cuisines %}<option>{{c}}</option>{% endfor %}</select></label>
+        <label> ORDER STATUS <select id="status"><option>All</option><option>Delivered</option><option>Cancelled</option><option>Refunded</option></select></label>
+        <label> FROM <input type="date" id="start" value="2025-01-01"></label>
+        <label> TO <input type="date" id="end" value="2025-12-31"></label>
+      </div>
+    </section>
+
+    <section class="section-head"><div><h2>Performance snapshot</h2><p>Key metrics update with your selected filters.</p></div><span class="updated"><span class="live-dot"></span> LIVE FILTERS</span></section>
+    <section class="kpi-grid">
+      <article class="kpi"><div class="kpi-top"><span>Total orders</span><span class="kpi-icon purple">▤</span></div><strong id="orders">—</strong><small>All order statuses</small></article>
+      <article class="kpi"><div class="kpi-top"><span>Delivered revenue</span><span class="kpi-icon green">₹</span></div><strong id="revenue">—</strong><small>Revenue from completed orders</small></article>
+      <article class="kpi"><div class="kpi-top"><span>Unique customers</span><span class="kpi-icon orange">♙</span></div><strong id="customers">—</strong><small>Distinct customer IDs</small></article>
+      <article class="kpi"><div class="kpi-top"><span>Average order value</span><span class="kpi-icon blue">◈</span></div><strong id="aov">—</strong><small>Per delivered order</small></article>
+      <article class="kpi"><div class="kpi-top"><span>Avg. delivery time</span><span class="kpi-icon yellow">◷</span></div><strong id="delivery">—</strong><small>Minutes · delivered orders</small></article>
+      <article class="kpi"><div class="kpi-top"><span>Customer rating</span><span class="kpi-icon pink">★</span></div><strong id="rating">—</strong><small>Out of 5 · delivered orders</small></article>
+    </section>
+    <div class="completion-line"><span>Order completion rate</span><b id="completion">—</b><div class="progress"><span id="completionBar"></span></div></div>
+
+    <section id="performance" class="section-head chart-title"><div><h2>Business performance</h2><p>Understand what is driving your business.</p></div></section>
+    <section class="chart-grid">
+      <article class="panel wide"><div class="panel-head"><div><h3>Revenue trend</h3><p>Monthly delivered revenue</p></div><span class="tag">₹ INR</span></div><div class="chart-wrap"><canvas id="revenueChart"></canvas></div></article>
+      <article class="panel"><div class="panel-head"><div><h3>Revenue by cuisine</h3><p>Contribution by category</p></div></div><div class="chart-wrap"><canvas id="cuisineChart"></canvas></div></article>
+      <article class="panel"><div class="panel-head"><div><h3>Revenue by city</h3><p>Where sales are generated</p></div></div><div class="chart-wrap"><canvas id="cityChart"></canvas></div></article>
+      <article class="panel"><div class="panel-head"><div><h3>Order status mix</h3><p>Operational order outcomes</p></div></div><div class="chart-wrap"><canvas id="statusChart"></canvas></div></article>
+      <article class="panel"><div class="panel-head"><div><h3>Payment methods</h3><p>Customer payment preferences</p></div></div><div class="chart-wrap"><canvas id="paymentChart"></canvas></div></article>
+    </section>
+
+    <section id="orders" class="panel orders-panel"><div class="panel-head"><div><h3>Recent orders</h3><p>Latest 12 records in the filtered dataset</p></div><span class="tag">ORDER LOG</span></div>
+      <div class="table-scroll"><table><thead><tr><th>ORDER ID</th><th>DATE</th><th>CITY</th><th>RESTAURANT</th><th>STATUS</th><th>ORDER VALUE</th><th>DELIVERY</th><th>RATING</th></tr></thead><tbody id="orderRows"></tbody></table></div>
+    </section>
+    <footer>FOODLYTICS <span>·</span> Business Analytics Demo · Built with Python, Flask, SQL & Chart.js</footer>
+  </main>
+</div>
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+</body></html>
