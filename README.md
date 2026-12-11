@@ -16,16 +16,17 @@ This project provides a centralized analytics dashboard that converts raw order 
 
 ---
 
-## Dashboard Preview
+## 🖥️ Dashboard Preview
 
-https://github.com/Cyphercall/Food-Delivery-Analytics/blob/main/Screenshots/fdascreenshot1.png
+![Food Delivery Analytics Dashboard](screenshots/fdascreenshot1.png)
 
-C:\Users\Raman Zanwar\Desktop\Food Delivery Analytics\Screenshots\fdascreenshot2.png
+![Food Delivery Analytics Dashboard](screenshots/fdascreenshot2.png)
 
-C:\Users\Raman Zanwar\Desktop\Food Delivery Analytics\Screenshots\fdascreenshot3.png
+![Food Delivery Analytics Dashboard](screenshots/fdascreenshot3.png)
 
-C:\Users\Raman Zanwar\Desktop\Food Delivery Analytics\Screenshots\fdascreenshot4.png
+![Food Delivery Analytics Dashboard](screenshots/fdascreenshot4.png)
 
+---
 
 ## ✨ Key Features
 
