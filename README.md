@@ -245,25 +245,15 @@ Potential improvements include:
 - ☁️ Cloud deployment.
 - 🔐 User authentication and role-based access.
 
----
-
-## 💼 Resume Description
-
-**Food Delivery Business Analytics & Interactive Web Dashboard**
-
-Developed an interactive business analytics web application using Python, Pandas, Flask, SQLite, HTML, CSS, and JavaScript. Analyzed food delivery data to track key business KPIs, revenue trends, customer behavior, cuisine performance, and operational metrics. Implemented dynamic filters, SQL database integration, and interactive visualizations to support data-driven business decisions.
-
-**Skills:** Python | SQL | Pandas | Flask | SQLite | Data Analytics | EDA | KPI Analysis | Dashboard Development
 
 ---
 
 ## 👨‍💻 Author
 
 Raman Zanwar
+🎓 Computer Science Engineering Student
+💻 Interested in Data Analytics, Python, Machine Learning, and Business Intelligence.
 
-GitHub: [Your GitHub Profile](https://github.com/YOUR-USERNAME)
-
-LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/)
 
 ---
 
