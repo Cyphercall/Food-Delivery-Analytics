@@ -16,6 +16,17 @@ This project provides a centralized analytics dashboard that converts raw order 
 
 ---
 
+## Dashboard Preview
+
+C:\Users\Raman Zanwar\Desktop\Food Delivery Analytics\Screenshots\fdascreenshot1.png
+
+C:\Users\Raman Zanwar\Desktop\Food Delivery Analytics\Screenshots\fdascreenshot2.png
+
+C:\Users\Raman Zanwar\Desktop\Food Delivery Analytics\Screenshots\fdascreenshot3.png
+
+C:\Users\Raman Zanwar\Desktop\Food Delivery Analytics\Screenshots\fdascreenshot4.png
+
+
 ## ✨ Key Features
 
 ### 📊 1. Business Performance KPIs
