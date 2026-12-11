@@ -18,13 +18,13 @@ This project provides a centralized analytics dashboard that converts raw order 
 
 ## 🖥️ Dashboard Preview
 
-![Food Delivery Analytics Dashboard](screenshots/fdascreenshot1.png)
+![Food Delivery Analytics Dashboard](Screenshots/fdascreenshot1.png)
 
-![Food Delivery Analytics Dashboard](screenshots/fdascreenshot2.png)
+![Food Delivery Analytics Dashboard](Screenshots/fdascreenshot2.png)
 
-![Food Delivery Analytics Dashboard](screenshots/fdascreenshot3.png)
+![Food Delivery Analytics Dashboard](Screenshots/fdascreenshot3.png)
 
-![Food Delivery Analytics Dashboard](screenshots/fdascreenshot4.png)
+![Food Delivery Analytics Dashboard](Screenshots/fdascreenshot4.png)
 
 ---
 
