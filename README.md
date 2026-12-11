@@ -121,7 +121,7 @@ Follow these steps to run the project locally using **Visual Studio Code**.
 Open your VS Code terminal and execute:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Food-Delivery-Business-Analytics.git
+git clone https://github.com/Cyphercall/Food-Delivery-Analytics
 ```
 
 Navigate to the project directory:
